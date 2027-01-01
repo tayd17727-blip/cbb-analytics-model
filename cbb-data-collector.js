@@ -183,11 +183,21 @@ function findBoxscoreTeams(summary, homeId, awayId) {
     name: t.team?.displayName || t.team?.name || t.displayName || t.name || null,
     stats: extractTeamStats(t)
   }));
+  // Match only by ESPN team ID. Never infer home/away from response order.
+  const home = normalized.find(t => t.id === String(homeId || ""));
+  const away = normalized.find(t => t.id === String(awayId || ""));
   return {
-    home: normalized.find(t => t.id === homeId) || normalized[0] || null,
-    away: normalized.find(t => t.id === awayId) || normalized[1] || null
+    home: home || null,
+    away: away || null
   };
 }
+function hasPossessionStats(stats) {
+  return Boolean(stats) &&
+    [stats.fga, stats.fta, stats.orb, stats.turnovers].every(v =>
+      v !== null && v !== undefined && Number.isFinite(Number(v))
+    );
+}
+
 function makeOutcome(event, teams, box) {
   const homeScore = score(teams.home), awayScore = score(teams.away);
   const status = event.status?.type || teams.comp?.status?.type || {};
@@ -316,6 +326,7 @@ async function main() {
   const outcomes = [];
   const engine = [];
   const missingBoxscores = [];
+  const incompleteBoxscoreEventIds = [];
   let gamesWithSummary = 0;
 
   for (const event of finals) {
@@ -336,6 +347,11 @@ async function main() {
 
     if (!box.home || !box.away) {
       missingBoxscores.push(String(event.id));
+    } else if (
+      !hasPossessionStats(box.home.stats) ||
+      !hasPossessionStats(box.away.stats)
+    ) {
+      incompleteBoxscoreEventIds.push(String(event.id));
     }
 
     const outcome = makeOutcome(event, teams, box);
@@ -362,11 +378,13 @@ async function main() {
     gamesBetweenDiscoveredDivisionITeams: d1OutcomeCount,
     engineRows: engine.length,
     missingBoxscoreEventIds: missingBoxscores,
+    incompleteBoxscoreEventIds,
     scoreboardErrors: scoreboardErrors.map(x => x.__error),
     summaryErrors: summaryErrors.map(x => x.__error),
     coverageWarnings: [
       ...(d1Teams.length === 0 ? ["Division I membership was not confirmed."] : []),
       ...(missingBoxscores.length ? [`${missingBoxscores.length} completed games had no matching team box-score rows.`] : []),
+      ...(incompleteBoxscoreEventIds.length ? [`${incompleteBoxscoreEventIds.length} completed games had incomplete possession statistics and were excluded from efficiency calculations.`] : []),
       ...(summaryErrors.length ? [`${summaryErrors.length} game summaries failed and can be retried on the next run.`] : []),
       ...(scoreboardErrors.length ? [`${scoreboardErrors.length} daily scoreboard requests failed.`] : [])
     ]
