@@ -1,0 +1,1520 @@
+{
+  "model": "CBB Model",
+  "version": "1.1.0",
+  "seasonEndingYear": 2027,
+  "generatedAt": "2027-01-01T16:20:01.748Z",
+  "divisionITeamsInMembershipFile": 365,
+  "completedOutcomesArchived": 2971,
+  "teamGameRowsCollected": 5942,
+  "divisionIvsDivisionIGameRowsUsed": 4768,
+  "lowerDivisionOpponentRowsRetainedAsContext": 587,
+  "lowerDivisionOpponents": [
+    {
+      "id": "2890",
+      "name": "Reinhardt Eagles"
+    },
+    {
+      "id": "126972",
+      "name": "Miami (OH) Middletown ThunderHawks"
+    },
+    {
+      "id": "2225",
+      "name": "Fisk Bulldogs"
+    },
+    {
+      "id": "3196",
+      "name": "St. Joseph's Long Island Golden Eagles"
+    },
+    {
+      "id": "571",
+      "name": "Morris Hornets"
+    },
+    {
+      "id": "126750",
+      "name": "North American Stallions"
+    },
+    {
+      "id": "2102",
+      "name": "Carnegie Mellon Tartans"
+    },
+    {
+      "id": "2595",
+      "name": "St. Francis (IL) Fighting Saints"
+    },
+    {
+      "id": "573",
+      "name": "Mount Marty Lancers"
+    },
+    {
+      "id": "3229",
+      "name": "Virginia Lynchburg Dragons"
+    },
+    {
+      "id": "16231",
+      "name": "SUNY Old Westbury Panthers"
+    },
+    {
+      "id": "226",
+      "name": "Rhode Island College Anchormen"
+    },
+    {
+      "id": "2937",
+      "name": "Dallas Christian Crusaders"
+    },
+    {
+      "id": "3077",
+      "name": "Kentucky Christian Knights"
+    },
+    {
+      "id": "2129",
+      "name": "Cheyney (PA) Wolves"
+    },
+    {
+      "id": "128550",
+      "name": "New College Mighty Banyans"
+    },
+    {
+      "id": "2614",
+      "name": "Saint Vincent Bearcats"
+    },
+    {
+      "id": "2418",
+      "name": "Mount Olive Trojans"
+    },
+    {
+      "id": "111166",
+      "name": "Midway Eagles"
+    },
+    {
+      "id": "101",
+      "name": "Eureka Red Devils"
+    },
+    {
+      "id": "2491",
+      "name": "Paul Quinn Tigers"
+    },
+    {
+      "id": "2557",
+      "name": "Coast Guard Bears"
+    },
+    {
+      "id": "111913",
+      "name": "Rivier Raiders"
+    },
+    {
+      "id": "111951",
+      "name": "Southeastern Baptist Chargers"
+    },
+    {
+      "id": "128342",
+      "name": "Notre Dame (MD) Gators"
+    },
+    {
+      "id": "3174",
+      "name": "Trinity College of Jacksonville Eagles"
+    },
+    {
+      "id": "109",
+      "name": "MIT Engineers"
+    },
+    {
+      "id": "40",
+      "name": "Curry Colonels"
+    },
+    {
+      "id": "2079",
+      "name": "Bridgewater Eagles"
+    },
+    {
+      "id": "2576",
+      "name": "Southern Wesleyan Warriors"
+    },
+    {
+      "id": "268",
+      "name": "Lawrence Vikings"
+    },
+    {
+      "id": "2757",
+      "name": "Berry Vikings"
+    },
+    {
+      "id": "2358",
+      "name": "Lyon Scots"
+    },
+    {
+      "id": "2945",
+      "name": "Pfeiffer Falcons"
+    },
+    {
+      "id": "2650",
+      "name": "Tougaloo Bulldogs"
+    },
+    {
+      "id": "3126",
+      "name": "Mid America Christian Evangels"
+    },
+    {
+      "id": "2772",
+      "name": "Crookston (MN) Golden Eagles"
+    },
+    {
+      "id": "2096",
+      "name": "Cameron Aggies"
+    },
+    {
+      "id": "126794",
+      "name": "UNT Dallas Trailblazers"
+    },
+    {
+      "id": "3192",
+      "name": "IU Kokomo Cougars"
+    },
+    {
+      "id": "2919",
+      "name": "Monmouth (IL) Fighting Scots"
+    },
+    {
+      "id": "131784",
+      "name": "Regent Regent Royals"
+    },
+    {
+      "id": "2775",
+      "name": "Ottawa (KS) Braves"
+    },
+    {
+      "id": "310",
+      "name": "Maryville (MO) Saints"
+    },
+    {
+      "id": "112694",
+      "name": "Western Colorado Mountaineers"
+    },
+    {
+      "id": "2001",
+      "name": "Adams State Grizzlies"
+    },
+    {
+      "id": "6371",
+      "name": "Lane College Dragons"
+    },
+    {
+      "id": "2930",
+      "name": "Willamette Bearcats"
+    },
+    {
+      "id": "548",
+      "name": "LaGrange Panthers"
+    },
+    {
+      "id": "3083",
+      "name": "Oakwood Ambassadors"
+    },
+    {
+      "id": "2658",
+      "name": "Texas A&M-Kingsville Javelinas"
+    },
+    {
+      "id": "2544",
+      "name": "Schreiner Mountaineers"
+    },
+    {
+      "id": "2235",
+      "name": "Fresno Pacific Sunbirds"
+    },
+    {
+      "id": "22",
+      "name": "San Francisco State Gators"
+    },
+    {
+      "id": "3238",
+      "name": "Southwestern Christian U Eagles"
+    },
+    {
+      "id": "2144",
+      "name": "Colorado College Tigers"
+    },
+    {
+      "id": "2067",
+      "name": "Biola Eagles"
+    },
+    {
+      "id": "2318",
+      "name": "La Verne Leopards"
+    },
+    {
+      "id": "110418",
+      "name": "West Coast Baptist Eagles"
+    },
+    {
+      "id": "415",
+      "name": "George Fox Bruins"
+    },
+    {
+      "id": "2850",
+      "name": "Whittier Poets"
+    },
+    {
+      "id": "3078",
+      "name": "Jessup Warriors"
+    },
+    {
+      "id": "3182",
+      "name": "Cal State San Marcos Cougars"
+    },
+    {
+      "id": "2397",
+      "name": "Milligan Buffaloes"
+    },
+    {
+      "id": "2684",
+      "name": "Warren Wilson Owls"
+    },
+    {
+      "id": "2876",
+      "name": "Lincoln (MO) Blue Tigers"
+    },
+    {
+      "id": "2155",
+      "name": "Cornell (IA) Rams"
+    },
+    {
+      "id": "2347",
+      "name": "Louisiana Christian Wildcats"
+    },
+    {
+      "id": "2703",
+      "name": "Western New Mexico Mustangs"
+    },
+    {
+      "id": "2518",
+      "name": "Regis University Rangers"
+    },
+    {
+      "id": "411",
+      "name": "Chapman Panthers"
+    },
+    {
+      "id": "2333",
+      "name": "Lewis & Clark River Otters"
+    },
+    {
+      "id": "3246",
+      "name": "Bethesda Flames"
+    },
+    {
+      "id": "126956",
+      "name": "Framingham State Rams"
+    },
+    {
+      "id": "2151",
+      "name": "Concordia Chicago Cougars"
+    },
+    {
+      "id": "2215",
+      "name": "Erskine Flying Fleet"
+    },
+    {
+      "id": "111180",
+      "name": "Christendom Crusaders"
+    },
+    {
+      "id": "2964",
+      "name": "Central College Dutch"
+    },
+    {
+      "id": "494",
+      "name": "Blue Mountain Christian Toppers"
+    },
+    {
+      "id": "2693",
+      "name": "Webster Gorloks"
+    },
+    {
+      "id": "3243",
+      "name": "Bob Jones Bruins"
+    },
+    {
+      "id": "3134",
+      "name": "Champion Christian Tigers"
+    },
+    {
+      "id": "3153",
+      "name": "Randolph Wildcats"
+    },
+    {
+      "id": "126824",
+      "name": "Saint Mary of the Woods Pomeroys"
+    },
+    {
+      "id": "134743",
+      "name": "Grace (CA) Talons"
+    },
+    {
+      "id": "131858",
+      "name": "Salish Kootenai Bison"
+    },
+    {
+      "id": "247",
+      "name": "King's Monarchs"
+    },
+    {
+      "id": "289",
+      "name": "Mount St Mary Knights"
+    },
+    {
+      "id": "2232",
+      "name": "Fort Valley State Wildcats"
+    },
+    {
+      "id": "2758",
+      "name": "Howard Payne Yellow Jackets"
+    },
+    {
+      "id": "131616",
+      "name": "Central Bible Saints"
+    },
+    {
+      "id": "126",
+      "name": "Kalamazoo Hornets"
+    },
+    {
+      "id": "2896",
+      "name": "Southern Virginia Knights"
+    },
+    {
+      "id": "128256",
+      "name": "College of Biblical Studies Ambassadors"
+    },
+    {
+      "id": "3242",
+      "name": "Columbia International Rams"
+    },
+    {
+      "id": "237",
+      "name": "Union (TN) Bulldogs"
+    },
+    {
+      "id": "2316",
+      "name": "Kentucky Wesleyan Panthers"
+    },
+    {
+      "id": "2028",
+      "name": "Arkansas Monticello Boll Weevils"
+    },
+    {
+      "id": "2121",
+      "name": "Centre Colonels"
+    },
+    {
+      "id": "2119",
+      "name": "Central State Marauders"
+    },
+    {
+      "id": "3107",
+      "name": "East West Phantoms"
+    },
+    {
+      "id": "502",
+      "name": "Calumet St. Joseph Crimson Wave"
+    },
+    {
+      "id": "2381",
+      "name": "Menlo Oaks"
+    },
+    {
+      "id": "128501",
+      "name": "Stanton Elks"
+    },
+    {
+      "id": "3167",
+      "name": "La Sierra Golden Eagles"
+    },
+    {
+      "id": "128531",
+      "name": "Roberts Wesleyan Redhawks"
+    },
+    {
+      "id": "2444",
+      "name": "Newberry Wolves"
+    },
+    {
+      "id": "2391",
+      "name": "Michigan Dearborn Wolves"
+    },
+    {
+      "id": "2800",
+      "name": "Alma Scots"
+    },
+    {
+      "id": "2639",
+      "name": "Texas Lutheran Bulldogs"
+    },
+    {
+      "id": "2654",
+      "name": "Truman State Bulldogs"
+    },
+    {
+      "id": "126826",
+      "name": "Mississippi U for Women Owls"
+    },
+    {
+      "id": "3065",
+      "name": "Briar Cliff Chargers"
+    },
+    {
+      "id": "124946",
+      "name": "Lincoln (CA) Oaklanders"
+    },
+    {
+      "id": "170",
+      "name": "City College NY Beavers"
+    },
+    {
+      "id": "134851",
+      "name": "Andrew Fighting Tigers"
+    },
+    {
+      "id": "109700",
+      "name": "Boyce Bulldogs"
+    },
+    {
+      "id": "100",
+      "name": "Loyola New Orleans Wolfpack"
+    },
+    {
+      "id": "130195",
+      "name": "Penn State Shenango Nittany Lions"
+    },
+    {
+      "id": "2790",
+      "name": "Albion Britons"
+    },
+    {
+      "id": "2823",
+      "name": "Northwestern (OK) Rangers"
+    },
+    {
+      "id": "2891",
+      "name": "Ripon Red Hawks"
+    },
+    {
+      "id": "3164",
+      "name": "Central Penn Knights"
+    },
+    {
+      "id": "2019",
+      "name": "Allen Yellow Jackets"
+    },
+    {
+      "id": "6319",
+      "name": "Keuka Storm"
+    },
+    {
+      "id": "80",
+      "name": "Chicago Maroons"
+    },
+    {
+      "id": "14632",
+      "name": "McDaniel Green Terror"
+    },
+    {
+      "id": "2274",
+      "name": "Hiram Terriers"
+    },
+    {
+      "id": "128344",
+      "name": "Penn State Schuylkill Nittany Lions"
+    },
+    {
+      "id": "2564",
+      "name": "Simpson (IA) Storm"
+    },
+    {
+      "id": "332",
+      "name": "Muskingum Fighting Muskies"
+    },
+    {
+      "id": "134891",
+      "name": "Georgia Gwinnett Grizzlies"
+    },
+    {
+      "id": "132013",
+      "name": "Baptist (Fl) Eagles"
+    },
+    {
+      "id": "2689",
+      "name": "Washington Maryland Shoremen"
+    },
+    {
+      "id": "2157",
+      "name": "Covenant Fighting Scots"
+    },
+    {
+      "id": "347",
+      "name": "Elmira Soaring Eagles"
+    },
+    {
+      "id": "2855",
+      "name": "Brescia Bearcats"
+    },
+    {
+      "id": "2573",
+      "name": "Southern New Orleans Knights"
+    },
+    {
+      "id": "3111",
+      "name": "Apprentice School Builders"
+    },
+    {
+      "id": "135043",
+      "name": "Penn State Lehigh Valley Nittany Lions"
+    },
+    {
+      "id": "117",
+      "name": "St. Mary's (MD) Seahawks"
+    },
+    {
+      "id": "2398",
+      "name": "Millsaps Majors"
+    },
+    {
+      "id": "3120",
+      "name": "Ecclesia Royals"
+    },
+    {
+      "id": "109998",
+      "name": "York (NE) Panthers"
+    },
+    {
+      "id": "2905",
+      "name": "UT Dallas Comets"
+    },
+    {
+      "id": "580",
+      "name": "Newman Jets"
+    },
+    {
+      "id": "3141",
+      "name": "Northern New Mexico Eagles"
+    },
+    {
+      "id": "2940",
+      "name": "Livingstone Blue Bears"
+    },
+    {
+      "id": "2679",
+      "name": "Voorhees Tigers"
+    },
+    {
+      "id": "2645",
+      "name": "Thomas College Terriers"
+    },
+    {
+      "id": "131625",
+      "name": "Great Lakes Christian Crusaders"
+    },
+    {
+      "id": "2327",
+      "name": "Lees McRae Bobcats"
+    },
+    {
+      "id": "131603",
+      "name": "Bryant & Stratton-Albany Bobcats"
+    },
+    {
+      "id": "2824",
+      "name": "Oklahoma Panhandle PANHANDLE ST"
+    },
+    {
+      "id": "2113",
+      "name": "Centenary (LA) Ladies"
+    },
+    {
+      "id": "2970",
+      "name": "William Paterson Pioneers"
+    },
+    {
+      "id": "2233",
+      "name": "Franklin Grizzlies"
+    },
+    {
+      "id": "2965",
+      "name": "Clarke Pride"
+    },
+    {
+      "id": "2098",
+      "name": "Campbellsville Tigers"
+    },
+    {
+      "id": "128218",
+      "name": "Friends Falcons"
+    },
+    {
+      "id": "111902",
+      "name": "Misericordia Cougars"
+    },
+    {
+      "id": "2070",
+      "name": "Blackburn Beavers"
+    },
+    {
+      "id": "2359",
+      "name": "Macalester Scots"
+    },
+    {
+      "id": "353",
+      "name": "Johnson & Wales Griffins"
+    },
+    {
+      "id": "2677",
+      "name": "Viterbo V-Hawks"
+    },
+    {
+      "id": "2310",
+      "name": "Kentucky State Thorobreds"
+    },
+    {
+      "id": "124942",
+      "name": "Mary Baldwin Fighting Squirrels"
+    },
+    {
+      "id": "3106",
+      "name": "Corban Warriors"
+    },
+    {
+      "id": "2465",
+      "name": "Northwest University Eagles"
+    },
+    {
+      "id": "177",
+      "name": "Plattsburgh Cardinals"
+    },
+    {
+      "id": "3189",
+      "name": "Coastal Georgia Mariner"
+    },
+    {
+      "id": "2828",
+      "name": "Shenandoah Hornets"
+    },
+    {
+      "id": "2410",
+      "name": "Montreat Cavaliers"
+    },
+    {
+      "id": "2189",
+      "name": "Earlham Quakers"
+    },
+    {
+      "id": "2176",
+      "name": "Dillard Blue Devils"
+    },
+    {
+      "id": "2481",
+      "name": "Oklahoma City Okies"
+    },
+    {
+      "id": "134875",
+      "name": "Abraham Baldwin Agricultural Stallions"
+    },
+    {
+      "id": "424",
+      "name": "Capital Crusaders"
+    },
+    {
+      "id": "2211",
+      "name": "Emmanuel (MA) Lions"
+    },
+    {
+      "id": "134850",
+      "name": "Wright State-Lake Lakers"
+    },
+    {
+      "id": "3185",
+      "name": "UC Merced Bobcats"
+    },
+    {
+      "id": "2178",
+      "name": "Doane Tigers"
+    },
+    {
+      "id": "2948",
+      "name": "Stillman Tigers"
+    },
+    {
+      "id": "124809",
+      "name": "Miami (OH) Hamilton Harriers"
+    },
+    {
+      "id": "366",
+      "name": "Ferrum Panthers"
+    },
+    {
+      "id": "2227",
+      "name": "Florida Memorial Lions"
+    },
+    {
+      "id": "111949",
+      "name": "DeSales Bulldogs"
+    },
+    {
+      "id": "561",
+      "name": "Mayville State Comets"
+    },
+    {
+      "id": "2145",
+      "name": "Colorado Colorado Springs Mountain Lions"
+    },
+    {
+      "id": "111914",
+      "name": "Wilson Phoenix"
+    },
+    {
+      "id": "182",
+      "name": "SUNY Potsdam SUNY-POTSDAM"
+    },
+    {
+      "id": "126890",
+      "name": "Maine Augusta Moose"
+    },
+    {
+      "id": "2590",
+      "name": "Spring Hill Badgers"
+    },
+    {
+      "id": "551",
+      "name": "Vermont State Lyndon Hornets"
+    },
+    {
+      "id": "123362",
+      "name": "Fort Lauderdale Eagles"
+    },
+    {
+      "id": "111226",
+      "name": "Embry Riddle (AZ) Eagles"
+    },
+    {
+      "id": "124721",
+      "name": "Life University Running Eagles"
+    },
+    {
+      "id": "2829",
+      "name": "Simon Fraser Red Leafs"
+    },
+    {
+      "id": "594",
+      "name": "Pacific Union Pioneers"
+    },
+    {
+      "id": "343",
+      "name": "MCLA Mohawks"
+    },
+    {
+      "id": "190",
+      "name": "Defiance Yellow Jackets"
+    },
+    {
+      "id": "2990",
+      "name": "St. Joseph's Brooklyn Bears"
+    },
+    {
+      "id": "390",
+      "name": "Utica Pioneers"
+    },
+    {
+      "id": "130401",
+      "name": "Columbia (SC) Fighting Koalas"
+    },
+    {
+      "id": "556",
+      "name": "Malone Pioneers"
+    },
+    {
+      "id": "2841",
+      "name": "Union Commonwealth (KY) Bulldogs"
+    },
+    {
+      "id": "2877",
+      "name": "Lindsey Wilson Blue Raiders"
+    },
+    {
+      "id": "241",
+      "name": "McMurry War Hawks"
+    },
+    {
+      "id": "2061",
+      "name": "Berea Mountaineers"
+    },
+    {
+      "id": "75",
+      "name": "North Park Vikings"
+    },
+    {
+      "id": "2839",
+      "name": "Tusculum Pioneers"
+    },
+    {
+      "id": "3218",
+      "name": "Northwest Indian RedHawks"
+    },
+    {
+      "id": "2047",
+      "name": "Averett Cougars"
+    },
+    {
+      "id": "2854",
+      "name": "Bloomfield Deacons"
+    },
+    {
+      "id": "402",
+      "name": "Worcester State Lancers"
+    },
+    {
+      "id": "2706",
+      "name": "WVU Tech Golden Bears"
+    },
+    {
+      "id": "3079",
+      "name": "Central Baptist Mustangs"
+    },
+    {
+      "id": "2488",
+      "name": "Paine Lions"
+    },
+    {
+      "id": "422",
+      "name": "Neumann Knights"
+    },
+    {
+      "id": "2944",
+      "name": "Penn State Behrend Lions"
+    },
+    {
+      "id": "126954",
+      "name": "Clinton Golden Bears"
+    },
+    {
+      "id": "130183",
+      "name": "Justice Lions"
+    },
+    {
+      "id": "2903",
+      "name": "Southwestern Adventist Knights"
+    },
+    {
+      "id": "123306",
+      "name": "Lancaster Bible Chargers"
+    },
+    {
+      "id": "484",
+      "name": "Alice Lloyd Eagles"
+    },
+    {
+      "id": "2288",
+      "name": "IU South Bend Titans"
+    },
+    {
+      "id": "178",
+      "name": "RIT Tigers"
+    },
+    {
+      "id": "2589",
+      "name": "Spalding Pelicans"
+    },
+    {
+      "id": "111199",
+      "name": "Penn State Brandywine Lions"
+    },
+    {
+      "id": "2365",
+      "name": "Mansfield Mountaineers"
+    },
+    {
+      "id": "108942",
+      "name": "Carolina University Bruins"
+    },
+    {
+      "id": "2744",
+      "name": "Wisconsin Stout Blue Devils"
+    },
+    {
+      "id": "316",
+      "name": "Dickinson State Blue Hawks"
+    },
+    {
+      "id": "2104",
+      "name": "Carroll (MT) Fighting Saints"
+    },
+    {
+      "id": "130189",
+      "name": "Vermont State Randolph Knights"
+    },
+    {
+      "id": "124686",
+      "name": "Penn State Berks Nittany Lions"
+    },
+    {
+      "id": "2071",
+      "name": "Bloomsburg Huskies"
+    },
+    {
+      "id": "108842",
+      "name": "Emerson Lions"
+    },
+    {
+      "id": "128326",
+      "name": "Carolina Christian Centurions"
+    },
+    {
+      "id": "2902",
+      "name": "SUNY Fredonia Blue Devils"
+    },
+    {
+      "id": "3166",
+      "name": "Arlington Baptist Patriots"
+    },
+    {
+      "id": "2027",
+      "name": "Arkansas Baptist Buffaloes"
+    },
+    {
+      "id": "2384",
+      "name": "Mercy Mavericks"
+    },
+    {
+      "id": "3183",
+      "name": "Penn State Abington Nittany Lions"
+    },
+    {
+      "id": "2022",
+      "name": "American International Yellow Jackets"
+    },
+    {
+      "id": "126822",
+      "name": "Grace Christian Tigers"
+    },
+    {
+      "id": "2683",
+      "name": "Warner Royals"
+    },
+    {
+      "id": "2963",
+      "name": "Case Western Reserve Spartans"
+    },
+    {
+      "id": "131761",
+      "name": "Bryant & Stratton (OH) Bobcats"
+    },
+    {
+      "id": "2040",
+      "name": "Auburn Montgomery Senators"
+    },
+    {
+      "id": "286",
+      "name": "North Carolina Wesleyan Battling Bishops"
+    },
+    {
+      "id": "130262",
+      "name": "IU Columbus Crimson Pride"
+    },
+    {
+      "id": "5305",
+      "name": "Azusa Pacific Cougars"
+    },
+    {
+      "id": "6183",
+      "name": "Cal Poly Humboldt Lumberjacks"
+    },
+    {
+      "id": "2648",
+      "name": "Toccoa Falls Eagles"
+    },
+    {
+      "id": "2779",
+      "name": "St. Lawrence Saints"
+    },
+    {
+      "id": "2163",
+      "name": "Dallas Crusaders"
+    },
+    {
+      "id": "108838",
+      "name": "Mitchell Mariners"
+    },
+    {
+      "id": "134948",
+      "name": "Georgia Southern-East Georgia Golden Eagles"
+    },
+    {
+      "id": "2932",
+      "name": "Point Skyhawks"
+    },
+    {
+      "id": "173",
+      "name": "Hartwick Hawks"
+    },
+    {
+      "id": "596",
+      "name": "Peru State Bobcats"
+    },
+    {
+      "id": "50024",
+      "name": "Washington Adventist Shock"
+    },
+    {
+      "id": "185",
+      "name": "Vassar Brewers"
+    },
+    {
+      "id": "2315",
+      "name": "Kutztown Golden Bears"
+    },
+    {
+      "id": "2736",
+      "name": "Winston-Salem State Rams"
+    },
+    {
+      "id": "3080",
+      "name": "Waldorf Warriors"
+    },
+    {
+      "id": "263",
+      "name": "Loras Duhawks"
+    },
+    {
+      "id": "2496",
+      "name": "Piedmont Lions"
+    },
+    {
+      "id": "112706",
+      "name": "Penn State York Nittany Lions"
+    },
+    {
+      "id": "130198",
+      "name": "Penn State Scranton Nittany Lions"
+    },
+    {
+      "id": "3090",
+      "name": "Randall Saints"
+    },
+    {
+      "id": "535",
+      "name": "Haskell Jayhawks"
+    },
+    {
+      "id": "2202",
+      "name": "Eastern Oregon Mountaineers"
+    },
+    {
+      "id": "405",
+      "name": "Mission Patriots"
+    },
+    {
+      "id": "121894",
+      "name": "North Central (MN) Rams"
+    },
+    {
+      "id": "2299",
+      "name": "Jarvis Christian Bulldogs"
+    },
+    {
+      "id": "2042",
+      "name": "Augustana (IL) Vikings"
+    },
+    {
+      "id": "2685",
+      "name": "Wartburg Knights"
+    },
+    {
+      "id": "2304",
+      "name": "Johnson C. Smith Golden Bulls"
+    },
+    {
+      "id": "3173",
+      "name": "Pensacola Christian PENSACOLA CHRISTIAN"
+    },
+    {
+      "id": "134752",
+      "name": "Florida Polytechnic Phoenix"
+    },
+    {
+      "id": "123410",
+      "name": "Kansas Christian Falcons"
+    },
+    {
+      "id": "108820",
+      "name": "Alfred State Pioneers"
+    },
+    {
+      "id": "2519",
+      "name": "Rhodes Lynx"
+    },
+    {
+      "id": "108807",
+      "name": "William Peace Pacers"
+    },
+    {
+      "id": "274",
+      "name": "Maine Maritime Mariners"
+    },
+    {
+      "id": "2380",
+      "name": "Medgar Evers Cougars"
+    },
+    {
+      "id": "122196",
+      "name": "York (NY) Cardinals"
+    },
+    {
+      "id": "111922",
+      "name": "Welch Flames"
+    },
+    {
+      "id": "111947",
+      "name": "SUNY Canton Roos"
+    },
+    {
+      "id": "2591",
+      "name": "St. Ambrose Fighting Bees"
+    },
+    {
+      "id": "2615",
+      "name": "Saint Xavier Cougars"
+    },
+    {
+      "id": "2866",
+      "name": "Evergreen State Geoducks"
+    },
+    {
+      "id": "111242",
+      "name": "Wheaton (MA) WHEATON (MA)"
+    },
+    {
+      "id": "131614",
+      "name": "Bryant & Stratton-Syracuse Bobcats"
+    },
+    {
+      "id": "508",
+      "name": "Cornerstone CORNERSTNE"
+    },
+    {
+      "id": "2053",
+      "name": "Barry Buccaneers"
+    },
+    {
+      "id": "2810",
+      "name": "Hardin Simmons Cowboys"
+    },
+    {
+      "id": "2848",
+      "name": "Western Oregon Wolves"
+    },
+    {
+      "id": "2267",
+      "name": "Hawaiʻi Hilo Vulcans"
+    },
+    {
+      "id": "495",
+      "name": "Bluefield Ramblin' Rams"
+    },
+    {
+      "id": "131646",
+      "name": "Nelson American Indian Warriors"
+    },
+    {
+      "id": "2161",
+      "name": "Cumberland Phoenix"
+    },
+    {
+      "id": "355",
+      "name": "SUNY Oneonta Red Dragons"
+    },
+    {
+      "id": "2508",
+      "name": "Puget Sound Loggers"
+    },
+    {
+      "id": "341",
+      "name": "Frostburg State Bobcats"
+    },
+    {
+      "id": "478",
+      "name": "Penn State Altoona Nittany Lions"
+    },
+    {
+      "id": "134939",
+      "name": "Kent State Tuscarawas Golden Eagles"
+    },
+    {
+      "id": "128438",
+      "name": "Cleary University Cougars"
+    },
+    {
+      "id": "2880",
+      "name": "Missouri Baptist Spartans"
+    },
+    {
+      "id": "111943",
+      "name": "Mount Aloysius Mounties"
+    },
+    {
+      "id": "2657",
+      "name": "Tuskegee Golden Tigers"
+    },
+    {
+      "id": "63",
+      "name": "Buena Vista Beavers"
+    },
+    {
+      "id": "2517",
+      "name": "Regis College Pride"
+    },
+    {
+      "id": "2326",
+      "name": "LeTourneau Yellow Jackets"
+    },
+    {
+      "id": "2081",
+      "name": "Bryan Lions"
+    },
+    {
+      "id": "2637",
+      "name": "Texas College Steers"
+    },
+    {
+      "id": "433",
+      "name": "Westminster (MO) Blue Jays"
+    },
+    {
+      "id": "477",
+      "name": "Lesley Lynx"
+    },
+    {
+      "id": "3158",
+      "name": "Our Lady of the Lake Saints"
+    },
+    {
+      "id": "2917",
+      "name": "LeMoyne-Owen Magicians"
+    },
+    {
+      "id": "524",
+      "name": "Fisher Eagles"
+    },
+    {
+      "id": "2632",
+      "name": "Tennessee Wesleyan Bulldogs"
+    },
+    {
+      "id": "108806",
+      "name": "Mid Atlantic Christian Mustangs"
+    },
+    {
+      "id": "3081",
+      "name": "UT Permian Basin Falcons"
+    },
+    {
+      "id": "2862",
+      "name": "Colorado Christian Cougars"
+    },
+    {
+      "id": "546",
+      "name": "Judson Eagles"
+    },
+    {
+      "id": "3154",
+      "name": "Southwest Mustangs"
+    },
+    {
+      "id": "2548",
+      "name": "Seattle Pacific Falcons"
+    },
+    {
+      "id": "2808",
+      "name": "Delaware Valley Aggies"
+    },
+    {
+      "id": "107554",
+      "name": "Immaculata Mighty Macs"
+    },
+    {
+      "id": "144",
+      "name": "Franklin Pierce Ravens"
+    },
+    {
+      "id": "131630",
+      "name": "Kuyper Cougars"
+    },
+    {
+      "id": "2062",
+      "name": "Bethany (WV) Bison"
+    },
+    {
+      "id": "2370",
+      "name": "UT Southern Firehawks"
+    },
+    {
+      "id": "2660",
+      "name": "UMass Boston Beacons"
+    },
+    {
+      "id": "2730",
+      "name": "William Carey Crusaders"
+    },
+    {
+      "id": "134253",
+      "name": "Ozarks (MO) Bobcats"
+    },
+    {
+      "id": "531",
+      "name": "Providence (MT) Argonauts"
+    },
+    {
+      "id": "2281",
+      "name": "Huston Tillotson Rams"
+    },
+    {
+      "id": "2871",
+      "name": "Kean Cougars"
+    },
+    {
+      "id": "3168",
+      "name": "Crowley's Ridge Pioneers"
+    },
+    {
+      "id": "429",
+      "name": "Cairn Highlanders"
+    },
+    {
+      "id": "2879",
+      "name": "Manhattanville Valiants"
+    },
+    {
+      "id": "606",
+      "name": "St. Thomas (FL) Bobcats"
+    },
+    {
+      "id": "3245",
+      "name": "Truett McConnell Bears"
+    },
+    {
+      "id": "53",
+      "name": "Florida Tech Panthers"
+    },
+    {
+      "id": "2355",
+      "name": "Lynchburg Hornets"
+    },
+    {
+      "id": "118",
+      "name": "Johns Hopkins Blue Jays"
+    },
+    {
+      "id": "2920",
+      "name": "Mobile Rams"
+    },
+    {
+      "id": "2064",
+      "name": "Bethel (TN) Wildcats"
+    },
+    {
+      "id": "110031",
+      "name": "Benedictine Mesa Redhawks"
+    },
+    {
+      "id": "130241",
+      "name": "Spartanburg Methodist Pioneers"
+    },
+    {
+      "id": "111179",
+      "name": "Georgian Court Lions"
+    },
+    {
+      "id": "66786",
+      "name": "Saint Elizabeth Eagles"
+    },
+    {
+      "id": "130174",
+      "name": "Texas A&M-San Antonio Jaguars"
+    },
+    {
+      "id": "2374",
+      "name": "Marywood Pacers"
+    },
+    {
+      "id": "486",
+      "name": "Aquinas Saints"
+    },
+    {
+      "id": "2404",
+      "name": "Molloy Lions"
+    },
+    {
+      "id": "111948",
+      "name": "Elms Blazers"
+    },
+    {
+      "id": "224",
+      "name": "Westminster (UT) Griffins"
+    },
+    {
+      "id": "7933",
+      "name": "Western New England Golden Bears"
+    },
+    {
+      "id": "131649",
+      "name": "SUNY ESF Mighty Oaks"
+    },
+    {
+      "id": "2957",
+      "name": "Dominican (CA) Penguins"
+    },
+    {
+      "id": "2424",
+      "name": "New Mexico Highlands Cowboys"
+    },
+    {
+      "id": "510",
+      "name": "Culver Stockton Wildcats"
+    },
+    {
+      "id": "7639",
+      "name": "Thomas Night Hawks"
+    },
+    {
+      "id": "2625",
+      "name": "Talladega Tornadoes"
+    },
+    {
+      "id": "2399",
+      "name": "Minnesota Morris Cougars"
+    },
+    {
+      "id": "2075",
+      "name": "Bowie State Bulldogs"
+    },
+    {
+      "id": "108862",
+      "name": "Sarah Lawrence Gryphons"
+    },
+    {
+      "id": "123350",
+      "name": "Park University Gilbert Buccaneers"
+    },
+    {
+      "id": "507",
+      "name": "Concordia (NE) Clippers"
+    },
+    {
+      "id": "109670",
+      "name": "Life Pacific Warriors"
+    }
+  ],
+  "ratedDivisionITeams": 365,
+  "ratingPolicy": "Only confirmed D-I vs D-I games feed the main D-I ratings. All completed outcomes remain archived.",
+  "limitations": [
+    "Teams without qualifying box-score data will not receive a rating.",
+    "Lower-division opponents are retained in the outcome archive but excluded from D-I strength calculations.",
+    "Player availability and injury data are not yet integrated."
+  ]
+}

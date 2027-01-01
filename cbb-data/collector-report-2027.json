@@ -1,0 +1,20 @@
+{
+  "collector": "CBB Data Collector",
+  "version": "1.0.0",
+  "seasonEndingYear": 2027,
+  "requestedFrom": "2026-11-01",
+  "requestedThrough": "2027-01-01",
+  "collectedAt": "2027-01-01T16:20:00.823Z",
+  "source": "ESPN public scoreboard, summary, and standings endpoints",
+  "sourceContract": "Unofficial public endpoints; response shapes and availability may change.",
+  "discoveredDivisionITeams": 365,
+  "discoveredEvents": 2991,
+  "completedGamesWithScores": 2971,
+  "gamesWithSummary": 2971,
+  "gamesBetweenDiscoveredDivisionITeams": 2384,
+  "engineRows": 5942,
+  "missingBoxscoreEventIds": [],
+  "scoreboardErrors": [],
+  "summaryErrors": [],
+  "coverageWarnings": []
+}

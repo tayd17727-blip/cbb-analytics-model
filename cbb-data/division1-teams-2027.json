@@ -1,0 +1,2561 @@
+{
+  "seasonEndingYear": 2027,
+  "source": "ESPN standings",
+  "teams": [
+    {
+      "id": "2066",
+      "name": "Binghamton Bearcats",
+      "abbreviation": "BING",
+      "location": "Binghamton",
+      "conference": null
+    },
+    {
+      "id": "2349",
+      "name": "UMass Lowell River Hawks",
+      "abbreviation": "UML",
+      "location": "UMass Lowell",
+      "conference": null
+    },
+    {
+      "id": "2803",
+      "name": "Bryant Bulldogs",
+      "abbreviation": "BRY",
+      "location": "Bryant",
+      "conference": null
+    },
+    {
+      "id": "160",
+      "name": "New Hampshire Wildcats",
+      "abbreviation": "UNH",
+      "location": "New Hampshire",
+      "conference": null
+    },
+    {
+      "id": "2378",
+      "name": "UMBC Retrievers",
+      "abbreviation": "UMBC",
+      "location": "UMBC",
+      "conference": null
+    },
+    {
+      "id": "261",
+      "name": "Vermont Catamounts",
+      "abbreviation": "UVM",
+      "location": "Vermont",
+      "conference": null
+    },
+    {
+      "id": "311",
+      "name": "Maine Black Bears",
+      "abbreviation": "ME",
+      "location": "Maine",
+      "conference": null
+    },
+    {
+      "id": "2885",
+      "name": "NJIT Highlanders",
+      "abbreviation": "NJIT",
+      "location": "NJIT",
+      "conference": null
+    },
+    {
+      "id": "399",
+      "name": "UAlbany Great Danes",
+      "abbreviation": "UALB",
+      "location": "UAlbany",
+      "conference": null
+    },
+    {
+      "id": "2429",
+      "name": "Charlotte 49ers",
+      "abbreviation": "CLT",
+      "location": "Charlotte",
+      "conference": null
+    },
+    {
+      "id": "202",
+      "name": "Tulsa Golden Hurricane",
+      "abbreviation": "TLSA",
+      "location": "Tulsa",
+      "conference": null
+    },
+    {
+      "id": "249",
+      "name": "North Texas Mean Green",
+      "abbreviation": "UNT",
+      "location": "North Texas",
+      "conference": null
+    },
+    {
+      "id": "218",
+      "name": "Temple Owls",
+      "abbreviation": "TEM",
+      "location": "Temple",
+      "conference": null
+    },
+    {
+      "id": "5",
+      "name": "UAB Blazers",
+      "abbreviation": "UAB",
+      "location": "UAB",
+      "conference": null
+    },
+    {
+      "id": "151",
+      "name": "East Carolina Pirates",
+      "abbreviation": "ECU",
+      "location": "East Carolina",
+      "conference": null
+    },
+    {
+      "id": "2636",
+      "name": "UTSA Roadrunners",
+      "abbreviation": "UTSA",
+      "location": "UTSA",
+      "conference": null
+    },
+    {
+      "id": "2724",
+      "name": "Wichita State Shockers",
+      "abbreviation": "WICH",
+      "location": "Wichita State",
+      "conference": null
+    },
+    {
+      "id": "242",
+      "name": "Rice Owls",
+      "abbreviation": "RICE",
+      "location": "Rice",
+      "conference": null
+    },
+    {
+      "id": "58",
+      "name": "South Florida Bulls",
+      "abbreviation": "USF",
+      "location": "South Florida",
+      "conference": null
+    },
+    {
+      "id": "235",
+      "name": "Memphis Tigers",
+      "abbreviation": "MEM",
+      "location": "Memphis",
+      "conference": null
+    },
+    {
+      "id": "2226",
+      "name": "Florida Atlantic Owls",
+      "abbreviation": "FAU",
+      "location": "Florida Atlantic",
+      "conference": null
+    },
+    {
+      "id": "2655",
+      "name": "Tulane Green Wave",
+      "abbreviation": "TULN",
+      "location": "Tulane",
+      "conference": null
+    },
+    {
+      "id": "227",
+      "name": "Rhode Island Rams",
+      "abbreviation": "URI",
+      "location": "Rhode Island",
+      "conference": null
+    },
+    {
+      "id": "2670",
+      "name": "VCU Rams",
+      "abbreviation": "VCU",
+      "location": "VCU",
+      "conference": null
+    },
+    {
+      "id": "139",
+      "name": "Saint Louis Billikens",
+      "abbreviation": "SLU",
+      "location": "Saint Louis",
+      "conference": null
+    },
+    {
+      "id": "2184",
+      "name": "Duquesne Dukes",
+      "abbreviation": "DUQ",
+      "location": "Duquesne",
+      "conference": null
+    },
+    {
+      "id": "257",
+      "name": "Richmond Spiders",
+      "abbreviation": "RICH",
+      "location": "Richmond",
+      "conference": null
+    },
+    {
+      "id": "2350",
+      "name": "Loyola Chicago Ramblers",
+      "abbreviation": "LUC",
+      "location": "Loyola Chicago",
+      "conference": null
+    },
+    {
+      "id": "2325",
+      "name": "La Salle Explorers",
+      "abbreviation": "LAS",
+      "location": "La Salle",
+      "conference": null
+    },
+    {
+      "id": "2166",
+      "name": "Davidson Wildcats",
+      "abbreviation": "DAV",
+      "location": "Davidson",
+      "conference": null
+    },
+    {
+      "id": "2230",
+      "name": "Fordham Rams",
+      "abbreviation": "FOR",
+      "location": "Fordham",
+      "conference": null
+    },
+    {
+      "id": "2244",
+      "name": "George Mason Patriots",
+      "abbreviation": "GMU",
+      "location": "George Mason",
+      "conference": null
+    },
+    {
+      "id": "45",
+      "name": "George Washington Revolutionaries",
+      "abbreviation": "GW",
+      "location": "George Washington",
+      "conference": null
+    },
+    {
+      "id": "2603",
+      "name": "Saint Joseph's Hawks",
+      "abbreviation": "JOES",
+      "location": "Saint Joseph's",
+      "conference": null
+    },
+    {
+      "id": "179",
+      "name": "St. Bonaventure Bonnies",
+      "abbreviation": "SBU",
+      "location": "St. Bonaventure",
+      "conference": null
+    },
+    {
+      "id": "2168",
+      "name": "Dayton Flyers",
+      "abbreviation": "DAY",
+      "location": "Dayton",
+      "conference": null
+    },
+    {
+      "id": "183",
+      "name": "Syracuse Orange",
+      "abbreviation": "SYR",
+      "location": "Syracuse",
+      "conference": null
+    },
+    {
+      "id": "25",
+      "name": "California Golden Bears",
+      "abbreviation": "CAL",
+      "location": "California",
+      "conference": null
+    },
+    {
+      "id": "259",
+      "name": "Virginia Tech Hokies",
+      "abbreviation": "VT",
+      "location": "Virginia Tech",
+      "conference": null
+    },
+    {
+      "id": "152",
+      "name": "NC State Wolfpack",
+      "abbreviation": "NCSU",
+      "location": "NC State",
+      "conference": null
+    },
+    {
+      "id": "24",
+      "name": "Stanford Cardinal",
+      "abbreviation": "STAN",
+      "location": "Stanford",
+      "conference": null
+    },
+    {
+      "id": "59",
+      "name": "Georgia Tech Yellow Jackets",
+      "abbreviation": "GT",
+      "location": "Georgia Tech",
+      "conference": null
+    },
+    {
+      "id": "228",
+      "name": "Clemson Tigers",
+      "abbreviation": "CLEM",
+      "location": "Clemson",
+      "conference": null
+    },
+    {
+      "id": "221",
+      "name": "Pittsburgh Panthers",
+      "abbreviation": "PITT",
+      "location": "Pittsburgh",
+      "conference": null
+    },
+    {
+      "id": "2567",
+      "name": "SMU Mustangs",
+      "abbreviation": "SMU",
+      "location": "SMU",
+      "conference": null
+    },
+    {
+      "id": "103",
+      "name": "Boston College Eagles",
+      "abbreviation": "BC",
+      "location": "Boston College",
+      "conference": null
+    },
+    {
+      "id": "154",
+      "name": "Wake Forest Demon Deacons",
+      "abbreviation": "WAKE",
+      "location": "Wake Forest",
+      "conference": null
+    },
+    {
+      "id": "258",
+      "name": "Virginia Cavaliers",
+      "abbreviation": "UVA",
+      "location": "Virginia",
+      "conference": null
+    },
+    {
+      "id": "150",
+      "name": "Duke Blue Devils",
+      "abbreviation": "DUKE",
+      "location": "Duke",
+      "conference": null
+    },
+    {
+      "id": "2390",
+      "name": "Miami Hurricanes",
+      "abbreviation": "MIA",
+      "location": "Miami",
+      "conference": null
+    },
+    {
+      "id": "87",
+      "name": "Notre Dame Fighting Irish",
+      "abbreviation": "ND",
+      "location": "Notre Dame",
+      "conference": null
+    },
+    {
+      "id": "52",
+      "name": "Florida State Seminoles",
+      "abbreviation": "FSU",
+      "location": "Florida State",
+      "conference": null
+    },
+    {
+      "id": "97",
+      "name": "Louisville Cardinals",
+      "abbreviation": "LOU",
+      "location": "Louisville",
+      "conference": null
+    },
+    {
+      "id": "153",
+      "name": "North Carolina Tar Heels",
+      "abbreviation": "UNC",
+      "location": "North Carolina",
+      "conference": null
+    },
+    {
+      "id": "2454",
+      "name": "North Florida Ospreys",
+      "abbreviation": "UNF",
+      "location": "North Florida",
+      "conference": null
+    },
+    {
+      "id": "91",
+      "name": "Bellarmine Knights",
+      "abbreviation": "BELL",
+      "location": "Bellarmine",
+      "conference": null
+    },
+    {
+      "id": "2511",
+      "name": "Queens University Royals",
+      "abbreviation": "QUC",
+      "location": "Queens University",
+      "conference": null
+    },
+    {
+      "id": "526",
+      "name": "Florida Gulf Coast Eagles",
+      "abbreviation": "FGCU",
+      "location": "Florida Gulf Coast",
+      "conference": null
+    },
+    {
+      "id": "294",
+      "name": "Jacksonville Dolphins",
+      "abbreviation": "JAX",
+      "location": "Jacksonville",
+      "conference": null
+    },
+    {
+      "id": "288",
+      "name": "Lipscomb Bisons",
+      "abbreviation": "LIP",
+      "location": "Lipscomb",
+      "conference": null
+    },
+    {
+      "id": "56",
+      "name": "Stetson Hatters",
+      "abbreviation": "STET",
+      "location": "Stetson",
+      "conference": null
+    },
+    {
+      "id": "2697",
+      "name": "West Florida Argonauts",
+      "abbreviation": "UWF",
+      "location": "West Florida",
+      "conference": null
+    },
+    {
+      "id": "248",
+      "name": "Houston Cougars",
+      "abbreviation": "HOU",
+      "location": "Houston",
+      "conference": null
+    },
+    {
+      "id": "2132",
+      "name": "Cincinnati Bearcats",
+      "abbreviation": "CIN",
+      "location": "Cincinnati",
+      "conference": null
+    },
+    {
+      "id": "2305",
+      "name": "Kansas Jayhawks",
+      "abbreviation": "KU",
+      "location": "Kansas",
+      "conference": null
+    },
+    {
+      "id": "2628",
+      "name": "TCU Horned Frogs",
+      "abbreviation": "TCU",
+      "location": "TCU",
+      "conference": null
+    },
+    {
+      "id": "12",
+      "name": "Arizona Wildcats",
+      "abbreviation": "ARIZ",
+      "location": "Arizona",
+      "conference": null
+    },
+    {
+      "id": "277",
+      "name": "West Virginia Mountaineers",
+      "abbreviation": "WVU",
+      "location": "West Virginia",
+      "conference": null
+    },
+    {
+      "id": "9",
+      "name": "Arizona State Sun Devils",
+      "abbreviation": "ASU",
+      "location": "Arizona State",
+      "conference": null
+    },
+    {
+      "id": "252",
+      "name": "BYU Cougars",
+      "abbreviation": "BYU",
+      "location": "BYU",
+      "conference": null
+    },
+    {
+      "id": "66",
+      "name": "Iowa State Cyclones",
+      "abbreviation": "ISU",
+      "location": "Iowa State",
+      "conference": null
+    },
+    {
+      "id": "197",
+      "name": "Oklahoma State Cowboys",
+      "abbreviation": "OKST",
+      "location": "Oklahoma State",
+      "conference": null
+    },
+    {
+      "id": "239",
+      "name": "Baylor Bears",
+      "abbreviation": "BAY",
+      "location": "Baylor",
+      "conference": null
+    },
+    {
+      "id": "2641",
+      "name": "Texas Tech Red Raiders",
+      "abbreviation": "TTU",
+      "location": "Texas Tech",
+      "conference": null
+    },
+    {
+      "id": "38",
+      "name": "Colorado Buffaloes",
+      "abbreviation": "COLO",
+      "location": "Colorado",
+      "conference": null
+    },
+    {
+      "id": "2306",
+      "name": "Kansas State Wildcats",
+      "abbreviation": "KSU",
+      "location": "Kansas State",
+      "conference": null
+    },
+    {
+      "id": "2116",
+      "name": "UCF Knights",
+      "abbreviation": "UCF",
+      "location": "UCF",
+      "conference": null
+    },
+    {
+      "id": "254",
+      "name": "Utah Utes",
+      "abbreviation": "UTAH",
+      "location": "Utah",
+      "conference": null
+    },
+    {
+      "id": "2086",
+      "name": "Butler Bulldogs",
+      "abbreviation": "BTLR",
+      "location": "Butler",
+      "conference": null
+    },
+    {
+      "id": "2550",
+      "name": "Seton Hall Pirates",
+      "abbreviation": "HALL",
+      "location": "Seton Hall",
+      "conference": null
+    },
+    {
+      "id": "46",
+      "name": "Georgetown Hoyas",
+      "abbreviation": "GTWN",
+      "location": "Georgetown",
+      "conference": null
+    },
+    {
+      "id": "2752",
+      "name": "Xavier Musketeers",
+      "abbreviation": "XAV",
+      "location": "Xavier",
+      "conference": null
+    },
+    {
+      "id": "305",
+      "name": "DePaul Blue Demons",
+      "abbreviation": "DEP",
+      "location": "DePaul",
+      "conference": null
+    },
+    {
+      "id": "222",
+      "name": "Villanova Wildcats",
+      "abbreviation": "VILL",
+      "location": "Villanova",
+      "conference": null
+    },
+    {
+      "id": "2599",
+      "name": "St. John's Red Storm",
+      "abbreviation": "SJU",
+      "location": "St. John's",
+      "conference": null
+    },
+    {
+      "id": "156",
+      "name": "Creighton Bluejays",
+      "abbreviation": "CREI",
+      "location": "Creighton",
+      "conference": null
+    },
+    {
+      "id": "269",
+      "name": "Marquette Golden Eagles",
+      "abbreviation": "MARQ",
+      "location": "Marquette",
+      "conference": null
+    },
+    {
+      "id": "2507",
+      "name": "Providence Friars",
+      "abbreviation": "PROV",
+      "location": "Providence",
+      "conference": null
+    },
+    {
+      "id": "41",
+      "name": "UConn Huskies",
+      "abbreviation": "CONN",
+      "location": "UConn",
+      "conference": null
+    },
+    {
+      "id": "253",
+      "name": "Southern Utah Thunderbirds",
+      "abbreviation": "SUU",
+      "location": "Southern Utah",
+      "conference": null
+    },
+    {
+      "id": "70",
+      "name": "Idaho Vandals",
+      "abbreviation": "IDHO",
+      "location": "Idaho",
+      "conference": null
+    },
+    {
+      "id": "331",
+      "name": "Eastern Washington Eagles",
+      "abbreviation": "EWU",
+      "location": "Eastern Washington",
+      "conference": null
+    },
+    {
+      "id": "2692",
+      "name": "Weber State Wildcats",
+      "abbreviation": "WEB",
+      "location": "Weber State",
+      "conference": null
+    },
+    {
+      "id": "147",
+      "name": "Montana State Bobcats",
+      "abbreviation": "MTST",
+      "location": "Montana State",
+      "conference": null
+    },
+    {
+      "id": "304",
+      "name": "Idaho State Bengals",
+      "abbreviation": "IDST",
+      "location": "Idaho State",
+      "conference": null
+    },
+    {
+      "id": "2502",
+      "name": "Portland State Vikings",
+      "abbreviation": "PRST",
+      "location": "Portland State",
+      "conference": null
+    },
+    {
+      "id": "2464",
+      "name": "Northern Arizona Lumberjacks",
+      "abbreviation": "NAU",
+      "location": "Northern Arizona",
+      "conference": null
+    },
+    {
+      "id": "2458",
+      "name": "Northern Colorado Bears",
+      "abbreviation": "UNCO",
+      "location": "Northern Colorado",
+      "conference": null
+    },
+    {
+      "id": "3101",
+      "name": "Utah Tech Trailblazers",
+      "abbreviation": "UTU",
+      "location": "Utah Tech",
+      "conference": null
+    },
+    {
+      "id": "149",
+      "name": "Montana Grizzlies",
+      "abbreviation": "MONT",
+      "location": "Montana",
+      "conference": null
+    },
+    {
+      "id": "2272",
+      "name": "High Point Panthers",
+      "abbreviation": "HPU",
+      "location": "High Point",
+      "conference": null
+    },
+    {
+      "id": "2344",
+      "name": "Longwood Lancers",
+      "abbreviation": "LONG",
+      "location": "Longwood",
+      "conference": null
+    },
+    {
+      "id": "2506",
+      "name": "Presbyterian Blue Hose",
+      "abbreviation": "PRES",
+      "location": "Presbyterian",
+      "conference": null
+    },
+    {
+      "id": "2127",
+      "name": "Charleston Southern Buccaneers",
+      "abbreviation": "CHSO",
+      "location": "Charleston Southern",
+      "conference": null
+    },
+    {
+      "id": "2515",
+      "name": "Radford Highlanders",
+      "abbreviation": "RAD",
+      "location": "Radford",
+      "conference": null
+    },
+    {
+      "id": "2427",
+      "name": "UNC Asheville Bulldogs",
+      "abbreviation": "UNCA",
+      "location": "UNC Asheville",
+      "conference": null
+    },
+    {
+      "id": "2908",
+      "name": "South Carolina Upstate Spartans",
+      "abbreviation": "UPST",
+      "location": "South Carolina Upstate",
+      "conference": null
+    },
+    {
+      "id": "2737",
+      "name": "Winthrop Eagles",
+      "abbreviation": "WIN",
+      "location": "Winthrop",
+      "conference": null
+    },
+    {
+      "id": "2241",
+      "name": "Gardner-Webb Runnin' Bulldogs",
+      "abbreviation": "GWEB",
+      "location": "Gardner-Webb",
+      "conference": null
+    },
+    {
+      "id": "2483",
+      "name": "Oregon Ducks",
+      "abbreviation": "ORE",
+      "location": "Oregon",
+      "conference": null
+    },
+    {
+      "id": "135",
+      "name": "Minnesota Golden Gophers",
+      "abbreviation": "MINN",
+      "location": "Minnesota",
+      "conference": null
+    },
+    {
+      "id": "213",
+      "name": "Penn State Nittany Lions",
+      "abbreviation": "PSU",
+      "location": "Penn State",
+      "conference": null
+    },
+    {
+      "id": "264",
+      "name": "Washington Huskies",
+      "abbreviation": "WASH",
+      "location": "Washington",
+      "conference": null
+    },
+    {
+      "id": "77",
+      "name": "Northwestern Wildcats",
+      "abbreviation": "NU",
+      "location": "Northwestern",
+      "conference": null
+    },
+    {
+      "id": "158",
+      "name": "Nebraska Cornhuskers",
+      "abbreviation": "NEB",
+      "location": "Nebraska",
+      "conference": null
+    },
+    {
+      "id": "2294",
+      "name": "Iowa Hawkeyes",
+      "abbreviation": "IOWA",
+      "location": "Iowa",
+      "conference": null
+    },
+    {
+      "id": "164",
+      "name": "Rutgers Scarlet Knights",
+      "abbreviation": "RUTG",
+      "location": "Rutgers",
+      "conference": null
+    },
+    {
+      "id": "130",
+      "name": "Michigan Wolverines",
+      "abbreviation": "MICH",
+      "location": "Michigan",
+      "conference": null
+    },
+    {
+      "id": "275",
+      "name": "Wisconsin Badgers",
+      "abbreviation": "WIS",
+      "location": "Wisconsin",
+      "conference": null
+    },
+    {
+      "id": "120",
+      "name": "Maryland Terrapins",
+      "abbreviation": "MD",
+      "location": "Maryland",
+      "conference": null
+    },
+    {
+      "id": "30",
+      "name": "USC Trojans",
+      "abbreviation": "USC",
+      "location": "USC",
+      "conference": null
+    },
+    {
+      "id": "2509",
+      "name": "Purdue Boilermakers",
+      "abbreviation": "PUR",
+      "location": "Purdue",
+      "conference": null
+    },
+    {
+      "id": "194",
+      "name": "Ohio State Buckeyes",
+      "abbreviation": "OSU",
+      "location": "Ohio State",
+      "conference": null
+    },
+    {
+      "id": "84",
+      "name": "Indiana Hoosiers",
+      "abbreviation": "IU",
+      "location": "Indiana",
+      "conference": null
+    },
+    {
+      "id": "127",
+      "name": "Michigan State Spartans",
+      "abbreviation": "MSU",
+      "location": "Michigan State",
+      "conference": null
+    },
+    {
+      "id": "26",
+      "name": "UCLA Bruins",
+      "abbreviation": "UCLA",
+      "location": "UCLA",
+      "conference": null
+    },
+    {
+      "id": "356",
+      "name": "Illinois Fighting Illini",
+      "abbreviation": "ILL",
+      "location": "Illinois",
+      "conference": null
+    },
+    {
+      "id": "27",
+      "name": "UC Riverside Highlanders",
+      "abbreviation": "UCR",
+      "location": "UC Riverside",
+      "conference": null
+    },
+    {
+      "id": "16",
+      "name": "Sacramento State Hornets",
+      "abbreviation": "SAC",
+      "location": "Sacramento State",
+      "conference": null
+    },
+    {
+      "id": "2239",
+      "name": "Cal State Fullerton Titans",
+      "abbreviation": "CSUF",
+      "location": "Cal State Fullerton",
+      "conference": null
+    },
+    {
+      "id": "2934",
+      "name": "Cal State Bakersfield Roadrunners",
+      "abbreviation": "CSUB",
+      "location": "Cal State Bakersfield",
+      "conference": null
+    },
+    {
+      "id": "28",
+      "name": "UC San Diego Tritons",
+      "abbreviation": "UCSD",
+      "location": "UC San Diego",
+      "conference": null
+    },
+    {
+      "id": "13",
+      "name": "Cal Poly Mustangs",
+      "abbreviation": "CP",
+      "location": "Cal Poly",
+      "conference": null
+    },
+    {
+      "id": "2540",
+      "name": "UC Santa Barbara Gauchos",
+      "abbreviation": "UCSB",
+      "location": "UC Santa Barbara",
+      "conference": null
+    },
+    {
+      "id": "3084",
+      "name": "Utah Valley Wolverines",
+      "abbreviation": "UVU",
+      "location": "Utah Valley",
+      "conference": null
+    },
+    {
+      "id": "2856",
+      "name": "California Baptist Lancers",
+      "abbreviation": "CBU",
+      "location": "California Baptist",
+      "conference": null
+    },
+    {
+      "id": "299",
+      "name": "Long Beach State Beach",
+      "abbreviation": "LBSU",
+      "location": "Long Beach State",
+      "conference": null
+    },
+    {
+      "id": "300",
+      "name": "UC Irvine Anteaters",
+      "abbreviation": "UCI",
+      "location": "UC Irvine",
+      "conference": null
+    },
+    {
+      "id": "2463",
+      "name": "Cal State Northridge Matadors",
+      "abbreviation": "CSUN",
+      "location": "Cal State Northridge",
+      "conference": null
+    },
+    {
+      "id": "2182",
+      "name": "Drexel Dragons",
+      "abbreviation": "DREX",
+      "location": "Drexel",
+      "conference": null
+    },
+    {
+      "id": "2210",
+      "name": "Elon Phoenix",
+      "abbreviation": "ELON",
+      "location": "Elon",
+      "conference": null
+    },
+    {
+      "id": "2097",
+      "name": "Campbell Fighting Camels",
+      "abbreviation": "CAM",
+      "location": "Campbell",
+      "conference": null
+    },
+    {
+      "id": "111",
+      "name": "Northeastern Huskies",
+      "abbreviation": "NE",
+      "location": "Northeastern",
+      "conference": null
+    },
+    {
+      "id": "2405",
+      "name": "Monmouth Hawks",
+      "abbreviation": "MONM",
+      "location": "Monmouth",
+      "conference": null
+    },
+    {
+      "id": "119",
+      "name": "Towson Tigers",
+      "abbreviation": "TOW",
+      "location": "Towson",
+      "conference": null
+    },
+    {
+      "id": "2261",
+      "name": "Hampton Pirates",
+      "abbreviation": "HAMP",
+      "location": "Hampton",
+      "conference": null
+    },
+    {
+      "id": "2275",
+      "name": "Hofstra Pride",
+      "abbreviation": "HOF",
+      "location": "Hofstra",
+      "conference": null
+    },
+    {
+      "id": "350",
+      "name": "UNC Wilmington Seahawks",
+      "abbreviation": "UNCW",
+      "location": "UNC Wilmington",
+      "conference": null
+    },
+    {
+      "id": "2619",
+      "name": "Stony Brook Seawolves",
+      "abbreviation": "STBK",
+      "location": "Stony Brook",
+      "conference": null
+    },
+    {
+      "id": "2729",
+      "name": "William & Mary Tribe",
+      "abbreviation": "W&M",
+      "location": "William & Mary",
+      "conference": null
+    },
+    {
+      "id": "232",
+      "name": "Charleston Cougars",
+      "abbreviation": "COFC",
+      "location": "Charleston",
+      "conference": null
+    },
+    {
+      "id": "2448",
+      "name": "North Carolina A&T Aggies",
+      "abbreviation": "NCAT",
+      "location": "North Carolina A&T",
+      "conference": null
+    },
+    {
+      "id": "338",
+      "name": "Kennesaw State Owls",
+      "abbreviation": "KENN",
+      "location": "Kennesaw State",
+      "conference": null
+    },
+    {
+      "id": "2393",
+      "name": "Middle Tennessee Blue Raiders",
+      "abbreviation": "MTSU",
+      "location": "Middle Tennessee",
+      "conference": null
+    },
+    {
+      "id": "2534",
+      "name": "Sam Houston Bearkats",
+      "abbreviation": "SHSU",
+      "location": "Sam Houston",
+      "conference": null
+    },
+    {
+      "id": "166",
+      "name": "New Mexico State Aggies",
+      "abbreviation": "NMSU",
+      "location": "New Mexico State",
+      "conference": null
+    },
+    {
+      "id": "2335",
+      "name": "Liberty Flames",
+      "abbreviation": "LIB",
+      "location": "Liberty",
+      "conference": null
+    },
+    {
+      "id": "48",
+      "name": "Delaware Blue Hens",
+      "abbreviation": "DEL",
+      "location": "Delaware",
+      "conference": null
+    },
+    {
+      "id": "98",
+      "name": "Western Kentucky Hilltoppers",
+      "abbreviation": "WKU",
+      "location": "Western Kentucky",
+      "conference": null
+    },
+    {
+      "id": "2229",
+      "name": "Florida International Panthers",
+      "abbreviation": "FIU",
+      "location": "Florida International",
+      "conference": null
+    },
+    {
+      "id": "55",
+      "name": "Jacksonville State Gamecocks",
+      "abbreviation": "JXST",
+      "location": "Jacksonville State",
+      "conference": null
+    },
+    {
+      "id": "2623",
+      "name": "Missouri State Bears",
+      "abbreviation": "MOST",
+      "location": "Missouri State",
+      "conference": null
+    },
+    {
+      "id": "2870",
+      "name": "Purdue Fort Wayne Mastodons",
+      "abbreviation": "PFW",
+      "location": "Purdue Fort Wayne",
+      "conference": null
+    },
+    {
+      "id": "325",
+      "name": "Cleveland State Vikings",
+      "abbreviation": "CLE",
+      "location": "Cleveland State",
+      "conference": null
+    },
+    {
+      "id": "2739",
+      "name": "Green Bay Phoenix",
+      "abbreviation": "GB",
+      "location": "Green Bay",
+      "conference": null
+    },
+    {
+      "id": "2523",
+      "name": "Robert Morris Colonials",
+      "abbreviation": "RMU",
+      "location": "Robert Morris",
+      "conference": null
+    },
+    {
+      "id": "270",
+      "name": "Milwaukee Panthers",
+      "abbreviation": "MILW",
+      "location": "Milwaukee",
+      "conference": null
+    },
+    {
+      "id": "2174",
+      "name": "Detroit Mercy Titans",
+      "abbreviation": "DETM",
+      "location": "Detroit Mercy",
+      "conference": null
+    },
+    {
+      "id": "2473",
+      "name": "Oakland Golden Grizzlies",
+      "abbreviation": "OAK",
+      "location": "Oakland",
+      "conference": null
+    },
+    {
+      "id": "2750",
+      "name": "Wright State Raiders",
+      "abbreviation": "WRST",
+      "location": "Wright State",
+      "conference": null
+    },
+    {
+      "id": "94",
+      "name": "Northern Kentucky Norse",
+      "abbreviation": "NKU",
+      "location": "Northern Kentucky",
+      "conference": null
+    },
+    {
+      "id": "2754",
+      "name": "Youngstown State Penguins",
+      "abbreviation": "YSU",
+      "location": "Youngstown State",
+      "conference": null
+    },
+    {
+      "id": "2459",
+      "name": "Northern Illinois Huskies",
+      "abbreviation": "NIU",
+      "location": "Northern Illinois",
+      "conference": null
+    },
+    {
+      "id": "85",
+      "name": "IU Indianapolis Jaguars",
+      "abbreviation": "IUIN",
+      "location": "IU Indianapolis",
+      "conference": null
+    },
+    {
+      "id": "171",
+      "name": "Columbia Lions",
+      "abbreviation": "COLU",
+      "location": "Columbia",
+      "conference": null
+    },
+    {
+      "id": "219",
+      "name": "Pennsylvania Quakers",
+      "abbreviation": "PENN",
+      "location": "Pennsylvania",
+      "conference": null
+    },
+    {
+      "id": "172",
+      "name": "Cornell Big Red",
+      "abbreviation": "COR",
+      "location": "Cornell",
+      "conference": null
+    },
+    {
+      "id": "163",
+      "name": "Princeton Tigers",
+      "abbreviation": "PRIN",
+      "location": "Princeton",
+      "conference": null
+    },
+    {
+      "id": "43",
+      "name": "Yale Bulldogs",
+      "abbreviation": "YALE",
+      "location": "Yale",
+      "conference": null
+    },
+    {
+      "id": "159",
+      "name": "Dartmouth Big Green",
+      "abbreviation": "DART",
+      "location": "Dartmouth",
+      "conference": null
+    },
+    {
+      "id": "225",
+      "name": "Brown Bears",
+      "abbreviation": "BRWN",
+      "location": "Brown",
+      "conference": null
+    },
+    {
+      "id": "108",
+      "name": "Harvard Crimson",
+      "abbreviation": "HARV",
+      "location": "Harvard",
+      "conference": null
+    },
+    {
+      "id": "2368",
+      "name": "Marist Red Foxes",
+      "abbreviation": "MRST",
+      "location": "Marist",
+      "conference": null
+    },
+    {
+      "id": "2363",
+      "name": "Manhattan Jaspers",
+      "abbreviation": "MAN",
+      "location": "Manhattan",
+      "conference": null
+    },
+    {
+      "id": "2099",
+      "name": "Canisius Golden Griffins",
+      "abbreviation": "CAN",
+      "location": "Canisius",
+      "conference": null
+    },
+    {
+      "id": "2217",
+      "name": "Fairfield Stags",
+      "abbreviation": "FAIR",
+      "location": "Fairfield",
+      "conference": null
+    },
+    {
+      "id": "2514",
+      "name": "Quinnipiac Bobcats",
+      "abbreviation": "QUIN",
+      "location": "Quinnipiac",
+      "conference": null
+    },
+    {
+      "id": "2520",
+      "name": "Rider Broncs",
+      "abbreviation": "RID",
+      "location": "Rider",
+      "conference": null
+    },
+    {
+      "id": "2529",
+      "name": "Sacred Heart Pioneers",
+      "abbreviation": "SHU",
+      "location": "Sacred Heart",
+      "conference": null
+    },
+    {
+      "id": "2771",
+      "name": "Merrimack Warriors",
+      "abbreviation": "MRMK",
+      "location": "Merrimack",
+      "conference": null
+    },
+    {
+      "id": "314",
+      "name": "Iona Gaels",
+      "abbreviation": "IONA",
+      "location": "Iona",
+      "conference": null
+    },
+    {
+      "id": "116",
+      "name": "Mount St. Mary's Mountaineers",
+      "abbreviation": "MSM",
+      "location": "Mount St. Mary's",
+      "conference": null
+    },
+    {
+      "id": "315",
+      "name": "Niagara Purple Eagles",
+      "abbreviation": "NIA",
+      "location": "Niagara",
+      "conference": null
+    },
+    {
+      "id": "2612",
+      "name": "Saint Peter's Peacocks",
+      "abbreviation": "SPU",
+      "location": "Saint Peter's",
+      "conference": null
+    },
+    {
+      "id": "2561",
+      "name": "Siena Saints",
+      "abbreviation": "SIE",
+      "location": "Siena",
+      "conference": null
+    },
+    {
+      "id": "2117",
+      "name": "Central Michigan Chippewas",
+      "abbreviation": "CMU",
+      "location": "Central Michigan",
+      "conference": null
+    },
+    {
+      "id": "189",
+      "name": "Bowling Green Falcons",
+      "abbreviation": "BGSU",
+      "location": "Bowling Green",
+      "conference": null
+    },
+    {
+      "id": "113",
+      "name": "Massachusetts Minutemen",
+      "abbreviation": "MASS",
+      "location": "Massachusetts",
+      "conference": null
+    },
+    {
+      "id": "2050",
+      "name": "Ball State Cardinals",
+      "abbreviation": "BALL",
+      "location": "Ball State",
+      "conference": null
+    },
+    {
+      "id": "2084",
+      "name": "Buffalo Bulls",
+      "abbreviation": "BUF",
+      "location": "Buffalo",
+      "conference": null
+    },
+    {
+      "id": "2711",
+      "name": "Western Michigan Broncos",
+      "abbreviation": "WMU",
+      "location": "Western Michigan",
+      "conference": null
+    },
+    {
+      "id": "2199",
+      "name": "Eastern Michigan Eagles",
+      "abbreviation": "EMU",
+      "location": "Eastern Michigan",
+      "conference": null
+    },
+    {
+      "id": "2649",
+      "name": "Toledo Rockets",
+      "abbreviation": "TOL",
+      "location": "Toledo",
+      "conference": null
+    },
+    {
+      "id": "193",
+      "name": "Miami (OH) RedHawks",
+      "abbreviation": "M-OH",
+      "location": "Miami (OH)",
+      "conference": null
+    },
+    {
+      "id": "195",
+      "name": "Ohio Bobcats",
+      "abbreviation": "OHIO",
+      "location": "Ohio",
+      "conference": null
+    },
+    {
+      "id": "2006",
+      "name": "Akron Zips",
+      "abbreviation": "AKR",
+      "location": "Akron",
+      "conference": null
+    },
+    {
+      "id": "2309",
+      "name": "Kent State Golden Flashes",
+      "abbreviation": "KENT",
+      "location": "Kent State",
+      "conference": null
+    },
+    {
+      "id": "47",
+      "name": "Howard Bison",
+      "abbreviation": "HOW",
+      "location": "Howard",
+      "conference": null
+    },
+    {
+      "id": "2169",
+      "name": "Delaware State Hornets",
+      "abbreviation": "DSU",
+      "location": "Delaware State",
+      "conference": null
+    },
+    {
+      "id": "2450",
+      "name": "Norfolk State Spartans",
+      "abbreviation": "NORF",
+      "location": "Norfolk State",
+      "conference": null
+    },
+    {
+      "id": "2415",
+      "name": "Morgan State Bears",
+      "abbreviation": "MORG",
+      "location": "Morgan State",
+      "conference": null
+    },
+    {
+      "id": "2569",
+      "name": "South Carolina State Bulldogs",
+      "abbreviation": "SCST",
+      "location": "South Carolina State",
+      "conference": null
+    },
+    {
+      "id": "2428",
+      "name": "North Carolina Central Eagles",
+      "abbreviation": "NCCU",
+      "location": "North Carolina Central",
+      "conference": null
+    },
+    {
+      "id": "2154",
+      "name": "Coppin State Eagles",
+      "abbreviation": "COPP",
+      "location": "Coppin State",
+      "conference": null
+    },
+    {
+      "id": "2379",
+      "name": "Maryland Eastern Shore Hawks",
+      "abbreviation": "UMES",
+      "location": "Maryland Eastern Shore",
+      "conference": null
+    },
+    {
+      "id": "339",
+      "name": "Evansville Purple Aces",
+      "abbreviation": "EVAN",
+      "location": "Evansville",
+      "conference": null
+    },
+    {
+      "id": "2674",
+      "name": "Valparaiso Beacons",
+      "abbreviation": "VAL",
+      "location": "Valparaiso",
+      "conference": null
+    },
+    {
+      "id": "2057",
+      "name": "Belmont Bruins",
+      "abbreviation": "BEL",
+      "location": "Belmont",
+      "conference": null
+    },
+    {
+      "id": "282",
+      "name": "Indiana State Sycamores",
+      "abbreviation": "INST",
+      "location": "Indiana State",
+      "conference": null
+    },
+    {
+      "id": "71",
+      "name": "Bradley Braves",
+      "abbreviation": "BRAD",
+      "location": "Bradley",
+      "conference": null
+    },
+    {
+      "id": "79",
+      "name": "Southern Illinois Salukis",
+      "abbreviation": "SIU",
+      "location": "Southern Illinois",
+      "conference": null
+    },
+    {
+      "id": "82",
+      "name": "UIC Flames",
+      "abbreviation": "UIC",
+      "location": "UIC",
+      "conference": null
+    },
+    {
+      "id": "2287",
+      "name": "Illinois State Redbirds",
+      "abbreviation": "ILST",
+      "location": "Illinois State",
+      "conference": null
+    },
+    {
+      "id": "2181",
+      "name": "Drake Bulldogs",
+      "abbreviation": "DRKE",
+      "location": "Drake",
+      "conference": null
+    },
+    {
+      "id": "2460",
+      "name": "Northern Iowa Panthers",
+      "abbreviation": "UNI",
+      "location": "Northern Iowa",
+      "conference": null
+    },
+    {
+      "id": "93",
+      "name": "Murray State Racers",
+      "abbreviation": "MUR",
+      "location": "Murray State",
+      "conference": null
+    },
+    {
+      "id": "2253",
+      "name": "Grand Canyon Lopes",
+      "abbreviation": "GCU",
+      "location": "Grand Canyon",
+      "conference": null
+    },
+    {
+      "id": "2440",
+      "name": "Nevada Wolf Pack",
+      "abbreviation": "NEV",
+      "location": "Nevada",
+      "conference": null
+    },
+    {
+      "id": "167",
+      "name": "New Mexico Lobos",
+      "abbreviation": "UNM",
+      "location": "New Mexico",
+      "conference": null
+    },
+    {
+      "id": "2751",
+      "name": "Wyoming Cowboys",
+      "abbreviation": "WYO",
+      "location": "Wyoming",
+      "conference": null
+    },
+    {
+      "id": "2638",
+      "name": "UTEP Miners",
+      "abbreviation": "UTEP",
+      "location": "UTEP",
+      "conference": null
+    },
+    {
+      "id": "62",
+      "name": "Hawai'i Rainbow Warriors",
+      "abbreviation": "HAW",
+      "location": "Hawai'i",
+      "conference": null
+    },
+    {
+      "id": "2005",
+      "name": "Air Force Falcons",
+      "abbreviation": "AF",
+      "location": "Air Force",
+      "conference": null
+    },
+    {
+      "id": "23",
+      "name": "San José State Spartans",
+      "abbreviation": "SJSU",
+      "location": "San José State",
+      "conference": null
+    },
+    {
+      "id": "302",
+      "name": "UC Davis Aggies",
+      "abbreviation": "UCD",
+      "location": "UC Davis",
+      "conference": null
+    },
+    {
+      "id": "2439",
+      "name": "UNLV Rebels",
+      "abbreviation": "UNLV",
+      "location": "UNLV",
+      "conference": null
+    },
+    {
+      "id": "161",
+      "name": "Fairleigh Dickinson Knights",
+      "abbreviation": "FDU",
+      "location": "Fairleigh Dickinson",
+      "conference": null
+    },
+    {
+      "id": "2385",
+      "name": "Mercyhurst Lakers",
+      "abbreviation": "MERC",
+      "location": "Mercyhurst",
+      "conference": null
+    },
+    {
+      "id": "2115",
+      "name": "Central Connecticut Blue Devils",
+      "abbreviation": "CCSU",
+      "location": "Central Connecticut",
+      "conference": null
+    },
+    {
+      "id": "284",
+      "name": "Stonehill Skyhawks",
+      "abbreviation": "STO",
+      "location": "Stonehill",
+      "conference": null
+    },
+    {
+      "id": "2441",
+      "name": "New Haven Chargers",
+      "abbreviation": "NHVN",
+      "location": "New Haven",
+      "conference": null
+    },
+    {
+      "id": "2330",
+      "name": "Le Moyne Dolphins",
+      "abbreviation": "LEM",
+      "location": "Le Moyne",
+      "conference": null
+    },
+    {
+      "id": "2681",
+      "name": "Wagner Seahawks",
+      "abbreviation": "WAG",
+      "location": "Wagner",
+      "conference": null
+    },
+    {
+      "id": "2130",
+      "name": "Chicago State Cougars",
+      "abbreviation": "CHST",
+      "location": "Chicago State",
+      "conference": null
+    },
+    {
+      "id": "112358",
+      "name": "Long Island University Sharks",
+      "abbreviation": "LIU",
+      "location": "Long Island University",
+      "conference": null
+    },
+    {
+      "id": "2413",
+      "name": "Morehead State Eagles",
+      "abbreviation": "MORE",
+      "location": "Morehead State",
+      "conference": null
+    },
+    {
+      "id": "2815",
+      "name": "Lindenwood Lions",
+      "abbreviation": "LIN",
+      "location": "Lindenwood",
+      "conference": null
+    },
+    {
+      "id": "88",
+      "name": "Southern Indiana Screaming Eagles",
+      "abbreviation": "USI",
+      "location": "Southern Indiana",
+      "conference": null
+    },
+    {
+      "id": "2710",
+      "name": "Western Illinois Leathernecks",
+      "abbreviation": "WIU",
+      "location": "Western Illinois",
+      "conference": null
+    },
+    {
+      "id": "2197",
+      "name": "Eastern Illinois Panthers",
+      "abbreviation": "EIU",
+      "location": "Eastern Illinois",
+      "conference": null
+    },
+    {
+      "id": "2630",
+      "name": "UT Martin Skyhawks",
+      "abbreviation": "UTM",
+      "location": "UT Martin",
+      "conference": null
+    },
+    {
+      "id": "2565",
+      "name": "SIU Edwardsville Cougars",
+      "abbreviation": "SIUE",
+      "location": "SIU Edwardsville",
+      "conference": null
+    },
+    {
+      "id": "2546",
+      "name": "Southeast Missouri State Redhawks",
+      "abbreviation": "SEMO",
+      "location": "Southeast Missouri State",
+      "conference": null
+    },
+    {
+      "id": "2634",
+      "name": "Tennessee State Tigers",
+      "abbreviation": "TNST",
+      "location": "Tennessee State",
+      "conference": null
+    },
+    {
+      "id": "204",
+      "name": "Oregon State Beavers",
+      "abbreviation": "ORST",
+      "location": "Oregon State",
+      "conference": null
+    },
+    {
+      "id": "326",
+      "name": "Texas State Bobcats",
+      "abbreviation": "TXST",
+      "location": "Texas State",
+      "conference": null
+    },
+    {
+      "id": "328",
+      "name": "Utah State Aggies",
+      "abbreviation": "USU",
+      "location": "Utah State",
+      "conference": null
+    },
+    {
+      "id": "21",
+      "name": "San Diego State Aztecs",
+      "abbreviation": "SDSU",
+      "location": "San Diego State",
+      "conference": null
+    },
+    {
+      "id": "68",
+      "name": "Boise State Broncos",
+      "abbreviation": "BOIS",
+      "location": "Boise State",
+      "conference": null
+    },
+    {
+      "id": "2250",
+      "name": "Gonzaga Bulldogs",
+      "abbreviation": "GONZ",
+      "location": "Gonzaga",
+      "conference": null
+    },
+    {
+      "id": "36",
+      "name": "Colorado State Rams",
+      "abbreviation": "CSU",
+      "location": "Colorado State",
+      "conference": null
+    },
+    {
+      "id": "278",
+      "name": "Fresno State Bulldogs",
+      "abbreviation": "FRES",
+      "location": "Fresno State",
+      "conference": null
+    },
+    {
+      "id": "265",
+      "name": "Washington State Cougars",
+      "abbreviation": "WSU",
+      "location": "Washington State",
+      "conference": null
+    },
+    {
+      "id": "2329",
+      "name": "Lehigh Mountain Hawks",
+      "abbreviation": "LEH",
+      "location": "Lehigh",
+      "conference": null
+    },
+    {
+      "id": "2083",
+      "name": "Bucknell Bison",
+      "abbreviation": "BUCK",
+      "location": "Bucknell",
+      "conference": null
+    },
+    {
+      "id": "322",
+      "name": "Lafayette Leopards",
+      "abbreviation": "LAF",
+      "location": "Lafayette",
+      "conference": null
+    },
+    {
+      "id": "2352",
+      "name": "Loyola Maryland Greyhounds",
+      "abbreviation": "L-MD",
+      "location": "Loyola Maryland",
+      "conference": null
+    },
+    {
+      "id": "107",
+      "name": "Holy Cross Crusaders",
+      "abbreviation": "HC",
+      "location": "Holy Cross",
+      "conference": null
+    },
+    {
+      "id": "104",
+      "name": "Boston University Terriers",
+      "abbreviation": "BU",
+      "location": "Boston University",
+      "conference": null
+    },
+    {
+      "id": "44",
+      "name": "American University Eagles",
+      "abbreviation": "AMER",
+      "location": "American University",
+      "conference": null
+    },
+    {
+      "id": "2142",
+      "name": "Colgate Raiders",
+      "abbreviation": "COLG",
+      "location": "Colgate",
+      "conference": null
+    },
+    {
+      "id": "2426",
+      "name": "Navy Midshipmen",
+      "abbreviation": "NAVY",
+      "location": "Navy",
+      "conference": null
+    },
+    {
+      "id": "349",
+      "name": "Army Black Knights",
+      "abbreviation": "ARMY",
+      "location": "Army",
+      "conference": null
+    },
+    {
+      "id": "251",
+      "name": "Texas Longhorns",
+      "abbreviation": "TEX",
+      "location": "Texas",
+      "conference": null
+    },
+    {
+      "id": "238",
+      "name": "Vanderbilt Commodores",
+      "abbreviation": "VAN",
+      "location": "Vanderbilt",
+      "conference": null
+    },
+    {
+      "id": "99",
+      "name": "LSU Tigers",
+      "abbreviation": "LSU",
+      "location": "LSU",
+      "conference": null
+    },
+    {
+      "id": "145",
+      "name": "Ole Miss Rebels",
+      "abbreviation": "MISS",
+      "location": "Ole Miss",
+      "conference": null
+    },
+    {
+      "id": "245",
+      "name": "Texas A&M Aggies",
+      "abbreviation": "TA&M",
+      "location": "Texas A&M",
+      "conference": null
+    },
+    {
+      "id": "57",
+      "name": "Florida Gators",
+      "abbreviation": "FLA",
+      "location": "Florida",
+      "conference": null
+    },
+    {
+      "id": "2579",
+      "name": "South Carolina Gamecocks",
+      "abbreviation": "SC",
+      "location": "South Carolina",
+      "conference": null
+    },
+    {
+      "id": "61",
+      "name": "Georgia Bulldogs",
+      "abbreviation": "UGA",
+      "location": "Georgia",
+      "conference": null
+    },
+    {
+      "id": "96",
+      "name": "Kentucky Wildcats",
+      "abbreviation": "UK",
+      "location": "Kentucky",
+      "conference": null
+    },
+    {
+      "id": "2633",
+      "name": "Tennessee Volunteers",
+      "abbreviation": "TENN",
+      "location": "Tennessee",
+      "conference": null
+    },
+    {
+      "id": "8",
+      "name": "Arkansas Razorbacks",
+      "abbreviation": "ARK",
+      "location": "Arkansas",
+      "conference": null
+    },
+    {
+      "id": "2",
+      "name": "Auburn Tigers",
+      "abbreviation": "AUB",
+      "location": "Auburn",
+      "conference": null
+    },
+    {
+      "id": "344",
+      "name": "Mississippi State Bulldogs",
+      "abbreviation": "MSST",
+      "location": "Mississippi State",
+      "conference": null
+    },
+    {
+      "id": "333",
+      "name": "Alabama Crimson Tide",
+      "abbreviation": "ALA",
+      "location": "Alabama",
+      "conference": null
+    },
+    {
+      "id": "201",
+      "name": "Oklahoma Sooners",
+      "abbreviation": "OU",
+      "location": "Oklahoma",
+      "conference": null
+    },
+    {
+      "id": "142",
+      "name": "Missouri Tigers",
+      "abbreviation": "MIZ",
+      "location": "Missouri",
+      "conference": null
+    },
+    {
+      "id": "236",
+      "name": "Chattanooga Mocs",
+      "abbreviation": "UTC",
+      "location": "Chattanooga",
+      "conference": null
+    },
+    {
+      "id": "2643",
+      "name": "The Citadel Bulldogs",
+      "abbreviation": "CIT",
+      "location": "The Citadel",
+      "conference": null
+    },
+    {
+      "id": "2747",
+      "name": "Wofford Terriers",
+      "abbreviation": "WOF",
+      "location": "Wofford",
+      "conference": null
+    },
+    {
+      "id": "2430",
+      "name": "UNC Greensboro Spartans",
+      "abbreviation": "UNCG",
+      "location": "UNC Greensboro",
+      "conference": null
+    },
+    {
+      "id": "2535",
+      "name": "Samford Bulldogs",
+      "abbreviation": "SAM",
+      "location": "Samford",
+      "conference": null
+    },
+    {
+      "id": "2678",
+      "name": "VMI Keydets",
+      "abbreviation": "VMI",
+      "location": "VMI",
+      "conference": null
+    },
+    {
+      "id": "2382",
+      "name": "Mercer Bears",
+      "abbreviation": "MER",
+      "location": "Mercer",
+      "conference": null
+    },
+    {
+      "id": "231",
+      "name": "Furman Paladins",
+      "abbreviation": "FUR",
+      "location": "Furman",
+      "conference": null
+    },
+    {
+      "id": "2717",
+      "name": "Western Carolina Catamounts",
+      "abbreviation": "WCU",
+      "location": "Western Carolina",
+      "conference": null
+    },
+    {
+      "id": "2635",
+      "name": "Tennessee Tech Golden Eagles",
+      "abbreviation": "TNTC",
+      "location": "Tennessee Tech",
+      "conference": null
+    },
+    {
+      "id": "2193",
+      "name": "East Tennessee State Buccaneers",
+      "abbreviation": "ETSU",
+      "location": "East Tennessee State",
+      "conference": null
+    },
+    {
+      "id": "2837",
+      "name": "East Texas A&M Lions",
+      "abbreviation": "ETAM",
+      "location": "East Texas A&M",
+      "conference": null
+    },
+    {
+      "id": "2443",
+      "name": "LSU New Orleans Privateers",
+      "abbreviation": "NOLA",
+      "location": "LSU New Orleans",
+      "conference": null
+    },
+    {
+      "id": "2617",
+      "name": "Stephen F. Austin Lumberjacks",
+      "abbreviation": "SFA",
+      "location": "Stephen F. Austin",
+      "conference": null
+    },
+    {
+      "id": "2447",
+      "name": "Nicholls Colonels",
+      "abbreviation": "NICH",
+      "location": "Nicholls",
+      "conference": null
+    },
+    {
+      "id": "2916",
+      "name": "Incarnate Word Cardinals",
+      "abbreviation": "UIW",
+      "location": "Incarnate Word",
+      "conference": null
+    },
+    {
+      "id": "2277",
+      "name": "Houston Christian Huskies",
+      "abbreviation": "HCU",
+      "location": "Houston Christian",
+      "conference": null
+    },
+    {
+      "id": "2320",
+      "name": "Lamar Cardinals",
+      "abbreviation": "LAM",
+      "location": "Lamar",
+      "conference": null
+    },
+    {
+      "id": "2466",
+      "name": "Northwestern State Demons",
+      "abbreviation": "NWST",
+      "location": "Northwestern State",
+      "conference": null
+    },
+    {
+      "id": "292",
+      "name": "UT Rio Grande Valley Vaqueros",
+      "abbreviation": "RGV",
+      "location": "UT Rio Grande Valley",
+      "conference": null
+    },
+    {
+      "id": "2545",
+      "name": "SE Louisiana Lions",
+      "abbreviation": "SELA",
+      "location": "SE Louisiana",
+      "conference": null
+    },
+    {
+      "id": "2377",
+      "name": "McNeese Cowboys",
+      "abbreviation": "MCN",
+      "location": "McNeese",
+      "conference": null
+    },
+    {
+      "id": "357",
+      "name": "Texas A&M-Corpus Christi Islanders",
+      "abbreviation": "AMCC",
+      "location": "Texas A&M-Corpus Christi",
+      "conference": null
+    },
+    {
+      "id": "2755",
+      "name": "Grambling Tigers",
+      "abbreviation": "GRAM",
+      "location": "Grambling",
+      "conference": null
+    },
+    {
+      "id": "2010",
+      "name": "Alabama A&M Bulldogs",
+      "abbreviation": "AAMU",
+      "location": "Alabama A&M",
+      "conference": null
+    },
+    {
+      "id": "2011",
+      "name": "Alabama State Hornets",
+      "abbreviation": "ALST",
+      "location": "Alabama State",
+      "conference": null
+    },
+    {
+      "id": "2504",
+      "name": "Prairie View A&M Panthers",
+      "abbreviation": "PV",
+      "location": "Prairie View A&M",
+      "conference": null
+    },
+    {
+      "id": "2582",
+      "name": "Southern Jaguars",
+      "abbreviation": "SOU",
+      "location": "Southern",
+      "conference": null
+    },
+    {
+      "id": "2640",
+      "name": "Texas Southern Tigers",
+      "abbreviation": "TXSO",
+      "location": "Texas Southern",
+      "conference": null
+    },
+    {
+      "id": "2029",
+      "name": "Arkansas-Pine Bluff Golden Lions",
+      "abbreviation": "UAPB",
+      "location": "Arkansas-Pine Bluff",
+      "conference": null
+    },
+    {
+      "id": "2065",
+      "name": "Bethune-Cookman Wildcats",
+      "abbreviation": "BCU",
+      "location": "Bethune-Cookman",
+      "conference": null
+    },
+    {
+      "id": "2296",
+      "name": "Jackson State Tigers",
+      "abbreviation": "JKST",
+      "location": "Jackson State",
+      "conference": null
+    },
+    {
+      "id": "2016",
+      "name": "Alcorn State Braves",
+      "abbreviation": "ALCN",
+      "location": "Alcorn State",
+      "conference": null
+    },
+    {
+      "id": "50",
+      "name": "Florida A&M Rattlers",
+      "abbreviation": "FAMU",
+      "location": "Florida A&M",
+      "conference": null
+    },
+    {
+      "id": "2400",
+      "name": "Mississippi Valley State Delta Devils",
+      "abbreviation": "MVSU",
+      "location": "Mississippi Valley State",
+      "conference": null
+    },
+    {
+      "id": "2571",
+      "name": "South Dakota State Jackrabbits",
+      "abbreviation": "SDST",
+      "location": "South Dakota State",
+      "conference": null
+    },
+    {
+      "id": "140",
+      "name": "Kansas City Roos",
+      "abbreviation": "KC",
+      "location": "Kansas City",
+      "conference": null
+    },
+    {
+      "id": "155",
+      "name": "North Dakota Fighting Hawks",
+      "abbreviation": "UND",
+      "location": "North Dakota",
+      "conference": null
+    },
+    {
+      "id": "2900",
+      "name": "St. Thomas Tommies",
+      "abbreviation": "STMN",
+      "location": "St. Thomas",
+      "conference": null
+    },
+    {
+      "id": "198",
+      "name": "Oral Roberts Golden Eagles",
+      "abbreviation": "ORU",
+      "location": "Oral Roberts",
+      "conference": null
+    },
+    {
+      "id": "233",
+      "name": "South Dakota Coyotes",
+      "abbreviation": "SDAK",
+      "location": "South Dakota",
+      "conference": null
+    },
+    {
+      "id": "2437",
+      "name": "Omaha Mavericks",
+      "abbreviation": "OMA",
+      "location": "Omaha",
+      "conference": null
+    },
+    {
+      "id": "2449",
+      "name": "North Dakota State Bison",
+      "abbreviation": "NDSU",
+      "location": "North Dakota State",
+      "conference": null
+    },
+    {
+      "id": "2572",
+      "name": "Southern Miss Golden Eagles",
+      "abbreviation": "USM",
+      "location": "Southern Miss",
+      "conference": null
+    },
+    {
+      "id": "6",
+      "name": "South Alabama Jaguars",
+      "abbreviation": "USA",
+      "location": "South Alabama",
+      "conference": null
+    },
+    {
+      "id": "276",
+      "name": "Marshall Thundering Herd",
+      "abbreviation": "MRSH",
+      "location": "Marshall",
+      "conference": null
+    },
+    {
+      "id": "2653",
+      "name": "Troy Trojans",
+      "abbreviation": "TROY",
+      "location": "Troy",
+      "conference": null
+    },
+    {
+      "id": "290",
+      "name": "Georgia Southern Eagles",
+      "abbreviation": "GASO",
+      "location": "Georgia Southern",
+      "conference": null
+    },
+    {
+      "id": "309",
+      "name": "Louisiana Ragin' Cajuns",
+      "abbreviation": "UL",
+      "location": "Louisiana",
+      "conference": null
+    },
+    {
+      "id": "2433",
+      "name": "UL Monroe Warhawks",
+      "abbreviation": "ULM",
+      "location": "UL Monroe",
+      "conference": null
+    },
+    {
+      "id": "2026",
+      "name": "App State Mountaineers",
+      "abbreviation": "APP",
+      "location": "App State",
+      "conference": null
+    },
+    {
+      "id": "2032",
+      "name": "Arkansas State Red Wolves",
+      "abbreviation": "ARST",
+      "location": "Arkansas State",
+      "conference": null
+    },
+    {
+      "id": "295",
+      "name": "Old Dominion Monarchs",
+      "abbreviation": "ODU",
+      "location": "Old Dominion",
+      "conference": null
+    },
+    {
+      "id": "2348",
+      "name": "Louisiana Tech Bulldogs",
+      "abbreviation": "LT",
+      "location": "Louisiana Tech",
+      "conference": null
+    },
+    {
+      "id": "324",
+      "name": "Coastal Carolina Chanticleers",
+      "abbreviation": "CCU",
+      "location": "Coastal Carolina",
+      "conference": null
+    },
+    {
+      "id": "2247",
+      "name": "Georgia State Panthers",
+      "abbreviation": "GAST",
+      "location": "Georgia State",
+      "conference": null
+    },
+    {
+      "id": "256",
+      "name": "James Madison Dukes",
+      "abbreviation": "JMU",
+      "location": "James Madison",
+      "conference": null
+    },
+    {
+      "id": "2110",
+      "name": "Central Arkansas Bears",
+      "abbreviation": "CARK",
+      "location": "Central Arkansas",
+      "conference": null
+    },
+    {
+      "id": "2627",
+      "name": "Tarleton State Texans",
+      "abbreviation": "TAR",
+      "location": "Tarleton State",
+      "conference": null
+    },
+    {
+      "id": "2000",
+      "name": "Abilene Christian Wildcats",
+      "abbreviation": "ACU",
+      "location": "Abilene Christian",
+      "conference": null
+    },
+    {
+      "id": "2453",
+      "name": "North Alabama Lions",
+      "abbreviation": "UNA",
+      "location": "North Alabama",
+      "conference": null
+    },
+    {
+      "id": "250",
+      "name": "UT Arlington Mavericks",
+      "abbreviation": "UTA",
+      "location": "UT Arlington",
+      "conference": null
+    },
+    {
+      "id": "2198",
+      "name": "Eastern Kentucky Colonels",
+      "abbreviation": "EKU",
+      "location": "Eastern Kentucky",
+      "conference": null
+    },
+    {
+      "id": "2046",
+      "name": "Austin Peay Governors",
+      "abbreviation": "APSU",
+      "location": "Austin Peay",
+      "conference": null
+    },
+    {
+      "id": "2031",
+      "name": "Little Rock Trojans",
+      "abbreviation": "LR",
+      "location": "Little Rock",
+      "conference": null
+    },
+    {
+      "id": "2698",
+      "name": "West Georgia Wolves",
+      "abbreviation": "WGA",
+      "location": "West Georgia",
+      "conference": null
+    },
+    {
+      "id": "2608",
+      "name": "Saint Mary's Gaels",
+      "abbreviation": "SMC",
+      "location": "Saint Mary's",
+      "conference": null
+    },
+    {
+      "id": "2547",
+      "name": "Seattle U Redhawks",
+      "abbreviation": "SEA",
+      "location": "Seattle U",
+      "conference": null
+    },
+    {
+      "id": "301",
+      "name": "San Diego Toreros",
+      "abbreviation": "USD",
+      "location": "San Diego",
+      "conference": null
+    },
+    {
+      "id": "2492",
+      "name": "Pepperdine Waves",
+      "abbreviation": "PEPP",
+      "location": "Pepperdine",
+      "conference": null
+    },
+    {
+      "id": "2541",
+      "name": "Santa Clara Broncos",
+      "abbreviation": "SCU",
+      "location": "Santa Clara",
+      "conference": null
+    },
+    {
+      "id": "279",
+      "name": "Pacific Tigers",
+      "abbreviation": "PAC",
+      "location": "Pacific",
+      "conference": null
+    },
+    {
+      "id": "2539",
+      "name": "San Francisco Dons",
+      "abbreviation": "SF",
+      "location": "San Francisco",
+      "conference": null
+    },
+    {
+      "id": "2351",
+      "name": "Loyola Marymount Lions",
+      "abbreviation": "LMU",
+      "location": "Loyola Marymount",
+      "conference": null
+    },
+    {
+      "id": "2501",
+      "name": "Portland Pilots",
+      "abbreviation": "PORT",
+      "location": "Portland",
+      "conference": null
+    },
+    {
+      "id": "2172",
+      "name": "Denver Pioneers",
+      "abbreviation": "DEN",
+      "location": "Denver",
+      "conference": null
+    }
+  ]
+}
