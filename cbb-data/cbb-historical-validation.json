@@ -1,6 +1,6 @@
 {
   "model": "CBB Historical Season Validation",
-  "generatedAt": "2027-01-01T19:47:48.679Z",
+  "generatedAt": "2027-01-01T20:03:08.845Z",
   "seasons": [
     {
       "seasonEndingYear": 2025,
@@ -24699,6 +24699,79 @@
             "ratingRMSE": 9.742,
             "candidateWinnerAccuracy": 47.37,
             "ratingWinnerAccuracy": 47.37
+          }
+        },
+        "dominanceBlend15ByOpponentStrength": {
+          "methodology": "Opponent tiers are based on each opponent's pregame adjusted-net-efficiency percentile among teams rated before that game. Each game is evaluated from both teams' perspectives.",
+          "tiers": {
+            "strong": {
+              "games": 2741,
+              "candidateMAE": 9.394,
+              "ratingMAE": 9.43,
+              "candidateRMSE": 11.921,
+              "ratingRMSE": 11.983,
+              "candidateWinnerAccuracy": 73.91,
+              "ratingWinnerAccuracy": 73.7
+            },
+            "middle": {
+              "games": 4829,
+              "candidateMAE": 9.117,
+              "ratingMAE": 9.141,
+              "candidateRMSE": 11.56,
+              "ratingRMSE": 11.592,
+              "candidateWinnerAccuracy": 68.13,
+              "ratingWinnerAccuracy": 68.32
+            },
+            "weaker": {
+              "games": 2318,
+              "candidateMAE": 9.052,
+              "ratingMAE": 9.111,
+              "candidateRMSE": 11.651,
+              "ratingRMSE": 11.725,
+              "candidateWinnerAccuracy": 72.39,
+              "ratingWinnerAccuracy": 71.83
+            }
+          }
+        },
+        "dominanceBlend15ByActualMargin": {
+          "methodology": "Retrospective absolute final-margin bands; descriptive only and never used as pregame inputs.",
+          "bands": {
+            "close_0_9": {
+              "games": 2527,
+              "candidateMAE": 6.631,
+              "ratingMAE": 6.678,
+              "candidateRMSE": 8.403,
+              "ratingRMSE": 8.492,
+              "candidateWinnerAccuracy": 61.18,
+              "ratingWinnerAccuracy": 61.06
+            },
+            "margin_10_19": {
+              "games": 1556,
+              "candidateMAE": 9.544,
+              "ratingMAE": 9.586,
+              "candidateRMSE": 11.531,
+              "ratingRMSE": 11.581,
+              "candidateWinnerAccuracy": 75.51,
+              "ratingWinnerAccuracy": 75.26
+            },
+            "margin_20_29": {
+              "games": 619,
+              "candidateMAE": 14.508,
+              "ratingMAE": 14.5,
+              "candidateRMSE": 16.391,
+              "ratingRMSE": 16.407,
+              "candidateWinnerAccuracy": 88.21,
+              "ratingWinnerAccuracy": 88.37
+            },
+            "domination_30_plus": {
+              "games": 242,
+              "candidateMAE": 19.8,
+              "ratingMAE": 19.781,
+              "candidateRMSE": 22.56,
+              "ratingRMSE": 22.55,
+              "candidateWinnerAccuracy": 95.04,
+              "ratingWinnerAccuracy": 95.45
+            }
           }
         },
         "sameSampleComparisons": {
@@ -49593,6 +49666,79 @@
             "ratingWinnerAccuracy": 76.92
           }
         },
+        "dominanceBlend15ByOpponentStrength": {
+          "methodology": "Opponent tiers are based on each opponent's pregame adjusted-net-efficiency percentile among teams rated before that game. Each game is evaluated from both teams' perspectives.",
+          "tiers": {
+            "strong": {
+              "games": 2747,
+              "candidateMAE": 9.596,
+              "ratingMAE": 9.633,
+              "candidateRMSE": 12.141,
+              "ratingRMSE": 12.193,
+              "candidateWinnerAccuracy": 74.08,
+              "ratingWinnerAccuracy": 73.53
+            },
+            "middle": {
+              "games": 4806,
+              "candidateMAE": 9.247,
+              "ratingMAE": 9.278,
+              "candidateRMSE": 11.655,
+              "ratingRMSE": 11.697,
+              "candidateWinnerAccuracy": 67.31,
+              "ratingWinnerAccuracy": 67.27
+            },
+            "weaker": {
+              "games": 2333,
+              "candidateMAE": 9.422,
+              "ratingMAE": 9.477,
+              "candidateRMSE": 11.754,
+              "ratingRMSE": 11.815,
+              "candidateWinnerAccuracy": 69.61,
+              "ratingWinnerAccuracy": 69.65
+            }
+          }
+        },
+        "dominanceBlend15ByActualMargin": {
+          "methodology": "Retrospective absolute final-margin bands; descriptive only and never used as pregame inputs.",
+          "bands": {
+            "close_0_9": {
+              "games": 2518,
+              "candidateMAE": 7.128,
+              "ratingMAE": 7.178,
+              "candidateRMSE": 8.845,
+              "ratingRMSE": 8.926,
+              "candidateWinnerAccuracy": 59.09,
+              "ratingWinnerAccuracy": 59.05
+            },
+            "margin_10_19": {
+              "games": 1539,
+              "candidateMAE": 9.644,
+              "ratingMAE": 9.679,
+              "candidateRMSE": 11.608,
+              "ratingRMSE": 11.655,
+              "candidateWinnerAccuracy": 75.63,
+              "ratingWinnerAccuracy": 75.31
+            },
+            "margin_20_29": {
+              "games": 603,
+              "candidateMAE": 13.776,
+              "ratingMAE": 13.798,
+              "candidateRMSE": 16.122,
+              "ratingRMSE": 16.148,
+              "candidateWinnerAccuracy": 87.06,
+              "ratingWinnerAccuracy": 86.73
+            },
+            "domination_30_plus": {
+              "games": 283,
+              "candidateMAE": 18.71,
+              "ratingMAE": 18.693,
+              "candidateRMSE": 21.341,
+              "ratingRMSE": 21.347,
+              "candidateWinnerAccuracy": 95.41,
+              "ratingWinnerAccuracy": 95.41
+            }
+          }
+        },
         "sameSampleComparisons": {
           "dominanceBlend15": {
             "candidate": {
@@ -74361,6 +74507,53 @@
             "meanAbsoluteError": 9.958,
             "rootMeanSquaredError": 12.718,
             "winnerAccuracy": 73.01
+          }
+        },
+        "dominanceBlend15Stability": {
+          "month:2026-11": {
+            "games": 484,
+            "candidateMAE": 11.307,
+            "ratingMAE": 11.468,
+            "candidateRMSE": 14.002,
+            "ratingRMSE": 14.251,
+            "candidateWinnerAccuracy": 71.49,
+            "ratingWinnerAccuracy": 70.45
+          },
+          "site:home-court": {
+            "games": 1288,
+            "candidateMAE": 10.475,
+            "ratingMAE": 10.59,
+            "candidateRMSE": 13,
+            "ratingRMSE": 13.156,
+            "candidateWinnerAccuracy": 76.16,
+            "ratingWinnerAccuracy": 75.93
+          },
+          "site:neutral": {
+            "games": 284,
+            "candidateMAE": 10.135,
+            "ratingMAE": 10.225,
+            "candidateRMSE": 12.896,
+            "ratingRMSE": 13.034,
+            "candidateWinnerAccuracy": 65.85,
+            "ratingWinnerAccuracy": 65.85
+          },
+          "month:2026-12": {
+            "games": 1082,
+            "candidateMAE": 10.011,
+            "ratingMAE": 10.099,
+            "candidateRMSE": 12.499,
+            "ratingRMSE": 12.605,
+            "candidateWinnerAccuracy": 75.42,
+            "ratingWinnerAccuracy": 75.6
+          },
+          "month:2027-01": {
+            "games": 6,
+            "candidateMAE": 11.028,
+            "ratingMAE": 11.083,
+            "candidateRMSE": 12.633,
+            "ratingRMSE": 12.756,
+            "candidateWinnerAccuracy": 100,
+            "ratingWinnerAccuracy": 100
           }
         },
         "sameSampleComparisons": {
