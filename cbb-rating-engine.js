@@ -13,6 +13,7 @@ const DEFAULTS = {
   recentGames: 10,
   recentLastFiveWeight: 0.4,
   shrinkageGames: 8,
+  opponentRatingShrinkageGames: 8,
   homeAwayMinimumGames: 4
 };
 
@@ -130,7 +131,11 @@ function buildBase(teamGames) {
  * game defense is scaled by league-average offense / opponent offense.
  * Iteration allows opponent ratings to adjust recursively.
  */
-function adjustForOpponents(base, iterations = DEFAULTS.adjustmentIterations) {
+function adjustForOpponents(
+  base,
+  iterations = DEFAULTS.adjustmentIterations,
+  opponentShrinkageGames = DEFAULTS.opponentRatingShrinkageGames
+) {
   const teams = [...base.keys()];
   const leagueOE = mean(teams.map(t => base.get(t).rawOE).filter(Number.isFinite));
   const leagueDE = mean(teams.map(t => base.get(t).rawDE).filter(Number.isFinite));
@@ -146,8 +151,21 @@ function adjustForOpponents(base, iterations = DEFAULTS.adjustmentIterations) {
       const games = base.get(team).sorted;
       const off = [], def = [];
       for (const g of games) {
-        const oppDE = adjDE.get(g.opponent);
-        const oppOE = adjOE.get(g.opponent);
+        const opponentBase = base.get(g.opponent);
+        const opponentReliability = opponentBase
+          ? opponentBase.efficiencyGames /
+            (opponentBase.efficiencyGames + Math.max(0, opponentShrinkageGames))
+          : 0;
+        const rawOppDE = adjDE.get(g.opponent);
+        const rawOppOE = adjOE.get(g.opponent);
+        // Pull small-sample opponent ratings toward the league average before
+        // using them to adjust a game. This limits early-season feedback loops.
+        const oppDE = Number.isFinite(rawOppDE)
+          ? leagueDE + (rawOppDE - leagueDE) * opponentReliability
+          : leagueDE;
+        const oppOE = Number.isFinite(rawOppOE)
+          ? leagueOE + (rawOppOE - leagueOE) * opponentReliability
+          : leagueOE;
         if (g.oe !== null && Number.isFinite(oppDE) && oppDE > 0)
           off.push(g.oe * leagueDE / oppDE);
         if (g.de !== null && Number.isFinite(oppOE) && oppOE > 0)
@@ -182,7 +200,11 @@ function calculateTeamRatings(inputRows, options = {}) {
   const games = prepareGames(inputRows);
   const teamGames = aggregateTeams(games);
   const base = buildBase(teamGames);
-  const adjusted = adjustForOpponents(base, opts.adjustmentIterations);
+  const adjusted = adjustForOpponents(
+    base,
+    opts.adjustmentIterations,
+    opts.opponentRatingShrinkageGames
+  );
   const teams = [...base.keys()];
 
   // Opponent-adjusted four-factor score. Defensive values are opponent rates
