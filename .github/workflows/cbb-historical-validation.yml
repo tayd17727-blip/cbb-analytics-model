@@ -1,0 +1,44 @@
+name: CBB Historical Season Validation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cbb-historical-validation
+  cancel-in-progress: false
+
+jobs:
+  historical-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Collect 2024-25 season
+        run: node cbb-data-collector.js --season 2025 --from 2024-11-01 --through 2025-04-15
+      - name: Rate and backtest 2024-25
+        run: |
+          node cbb-integrate.js --season 2025 --data ./cbb-data
+          node cbb-backtest.js --season 2025 --data ./cbb-data --min-games 4
+      - name: Collect 2025-26 season
+        run: node cbb-data-collector.js --season 2026 --from 2025-11-01 --through 2026-04-15
+      - name: Rate and backtest 2025-26
+        run: |
+          node cbb-integrate.js --season 2026 --data ./cbb-data
+          node cbb-backtest.js --season 2026 --data ./cbb-data --min-games 4
+      - name: Build cross-season validation report
+        run: node cbb-historical-validation.js ./cbb-data 2025 2026 2027
+      - name: Save compact validation report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cbb-data/cbb-historical-validation.json
+          git diff --cached --quiet || git commit -m "Add multi-season CBB validation report"
+          git push
