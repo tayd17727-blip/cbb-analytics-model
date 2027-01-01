@@ -1,4 +1,5 @@
 
+# Re-run daily collection after historical diagnostics updates.
 name: CBB Daily Data Collection
 
 on:
