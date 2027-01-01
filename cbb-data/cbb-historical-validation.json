@@ -1,6 +1,6 @@
 {
   "model": "CBB Historical Season Validation",
-  "generatedAt": "2027-01-01T19:32:28.233Z",
+  "generatedAt": "2027-01-01T19:47:48.679Z",
   "seasons": [
     {
       "seasonEndingYear": 2025,
@@ -24625,6 +24625,80 @@
             "meanAbsoluteError": 9.04,
             "rootMeanSquaredError": 11.398,
             "winnerAccuracy": 70.04
+          }
+        },
+        "dominanceBlend15Stability": {
+          "month:2024-11": {
+            "games": 392,
+            "candidateMAE": 10.614,
+            "ratingMAE": 10.764,
+            "candidateRMSE": 13.514,
+            "ratingRMSE": 13.725,
+            "candidateWinnerAccuracy": 67.09,
+            "ratingWinnerAccuracy": 66.84
+          },
+          "site:home-court": {
+            "games": 4306,
+            "candidateMAE": 9.22,
+            "ratingMAE": 9.254,
+            "candidateRMSE": 11.754,
+            "ratingRMSE": 11.801,
+            "candidateWinnerAccuracy": 71.37,
+            "ratingWinnerAccuracy": 71.27
+          },
+          "site:neutral": {
+            "games": 638,
+            "candidateMAE": 8.897,
+            "ratingMAE": 8.941,
+            "candidateRMSE": 11.186,
+            "ratingRMSE": 11.265,
+            "candidateWinnerAccuracy": 66.46,
+            "ratingWinnerAccuracy": 66.3
+          },
+          "month:2024-12": {
+            "games": 944,
+            "candidateMAE": 9.85,
+            "ratingMAE": 9.925,
+            "candidateRMSE": 12.502,
+            "ratingRMSE": 12.599,
+            "candidateWinnerAccuracy": 72.88,
+            "ratingWinnerAccuracy": 72.88
+          },
+          "month:2025-01": {
+            "games": 1438,
+            "candidateMAE": 8.968,
+            "ratingMAE": 8.988,
+            "candidateRMSE": 11.533,
+            "ratingRMSE": 11.558,
+            "candidateWinnerAccuracy": 69.19,
+            "ratingWinnerAccuracy": 69.05
+          },
+          "month:2025-02": {
+            "games": 1368,
+            "candidateMAE": 8.752,
+            "ratingMAE": 8.757,
+            "candidateRMSE": 11.109,
+            "ratingRMSE": 11.115,
+            "candidateWinnerAccuracy": 70.25,
+            "ratingWinnerAccuracy": 70.1
+          },
+          "month:2025-03": {
+            "games": 783,
+            "candidateMAE": 8.815,
+            "ratingMAE": 8.829,
+            "candidateRMSE": 10.942,
+            "ratingRMSE": 10.957,
+            "candidateWinnerAccuracy": 74.2,
+            "ratingWinnerAccuracy": 74.2
+          },
+          "month:2025-04": {
+            "games": 19,
+            "candidateMAE": 7.826,
+            "ratingMAE": 7.877,
+            "candidateRMSE": 9.704,
+            "ratingRMSE": 9.742,
+            "candidateWinnerAccuracy": 47.37,
+            "ratingWinnerAccuracy": 47.37
           }
         },
         "sameSampleComparisons": {
@@ -49443,6 +49517,80 @@
             "meanAbsoluteError": 9.197,
             "rootMeanSquaredError": 11.553,
             "winnerAccuracy": 67.82
+          }
+        },
+        "dominanceBlend15Stability": {
+          "month:2025-11": {
+            "games": 436,
+            "candidateMAE": 10.969,
+            "ratingMAE": 11.137,
+            "candidateRMSE": 13.786,
+            "ratingRMSE": 13.994,
+            "candidateWinnerAccuracy": 73.62,
+            "ratingWinnerAccuracy": 74.54
+          },
+          "site:home-court": {
+            "games": 4329,
+            "candidateMAE": 9.363,
+            "ratingMAE": 9.399,
+            "candidateRMSE": 11.782,
+            "ratingRMSE": 11.825,
+            "candidateWinnerAccuracy": 70.34,
+            "ratingWinnerAccuracy": 70.15
+          },
+          "site:neutral": {
+            "games": 614,
+            "candidateMAE": 9.542,
+            "ratingMAE": 9.594,
+            "candidateRMSE": 12.047,
+            "ratingRMSE": 12.144,
+            "candidateWinnerAccuracy": 65.47,
+            "ratingWinnerAccuracy": 65.47
+          },
+          "month:2025-12": {
+            "games": 961,
+            "candidateMAE": 9.98,
+            "ratingMAE": 10.063,
+            "candidateRMSE": 12.503,
+            "ratingRMSE": 12.599,
+            "candidateWinnerAccuracy": 74.82,
+            "ratingWinnerAccuracy": 74.4
+          },
+          "month:2026-01": {
+            "games": 1524,
+            "candidateMAE": 9.184,
+            "ratingMAE": 9.203,
+            "candidateRMSE": 11.543,
+            "ratingRMSE": 11.563,
+            "candidateWinnerAccuracy": 67.59,
+            "ratingWinnerAccuracy": 67.45
+          },
+          "month:2026-02": {
+            "games": 1372,
+            "candidateMAE": 8.866,
+            "ratingMAE": 8.869,
+            "candidateRMSE": 11.109,
+            "ratingRMSE": 11.117,
+            "candidateWinnerAccuracy": 68.59,
+            "ratingWinnerAccuracy": 68.37
+          },
+          "month:2026-03": {
+            "games": 637,
+            "candidateMAE": 9.003,
+            "ratingMAE": 9.005,
+            "candidateRMSE": 11.415,
+            "ratingRMSE": 11.42,
+            "candidateWinnerAccuracy": 66.88,
+            "ratingWinnerAccuracy": 66.41
+          },
+          "month:2026-04": {
+            "games": 13,
+            "candidateMAE": 9.42,
+            "ratingMAE": 9.407,
+            "candidateRMSE": 10.916,
+            "ratingRMSE": 10.937,
+            "candidateWinnerAccuracy": 76.92,
+            "ratingWinnerAccuracy": 76.92
           }
         },
         "sameSampleComparisons": {
