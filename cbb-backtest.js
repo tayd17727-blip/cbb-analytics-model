@@ -89,22 +89,92 @@ async function main() {
       const aMargin = mean(aHist.map(r => Number(r.points) - Number(r.opponentPoints)));
       const hRel = hEff / (hEff + 8), aRel = aEff / (aEff + 8);
       const baselinePred = (hMargin * hRel - aMargin * aRel) + hca;
-      predictions.push({
+
+      // Experimental dominance signal: prior scoring margins adjusted for the
+      // opponent's pregame adjusted-net rating and venue, using training data only.
+      const neutralizedMargin = r => {
+        const opponentRating = ratingMap.get(r.opponent);
+        const opponentNet = Number.isFinite(opponentRating?.adjustedNetEfficiency)
+          ? opponentRating.adjustedNetEfficiency : 0;
+        const venue = r.location === "H" ? homeCourt : r.location === "A" ? -homeCourt : 0;
+        return Number(r.points) - Number(r.opponentPoints)
+          + opponentNet * trainingPace / 100 - venue;
+      };
+      const hDom = mean(hHist.map(neutralizedMargin));
+      const aDom = mean(aHist.map(neutralizedMargin));
+      const dominancePred = hDom - aDom + hca;
+
+      // Common-opponent signal uses only opponents both teams faced before
+      // this game. Venue effects are removed before comparing margins.
+      const opponentMeans = hist => {
+        const m = new Map();
+        for (const r of hist) {
+          if (!m.has(String(r.opponentId))) m.set(String(r.opponentId), []);
+          const venue = r.location === "H" ? homeCourt : r.location === "A" ? -homeCourt : 0;
+          m.get(String(r.opponentId)).push(Number(r.points) - Number(r.opponentPoints) - venue);
+        }
+        return new Map([...m].map(([id, values]) => [id, mean(values)]));
+      };
+      const hOpp = opponentMeans(hHist), aOpp = opponentMeans(aHist), sharedDiffs = [];
+      for (const [id, margin] of hOpp) if (aOpp.has(id)) sharedDiffs.push(margin - aOpp.get(id));
+      const commonOpponentPred = sharedDiffs.length
+        ? mean(sharedDiffs) + hca : null;
+
+      const experimental = {};
+      for (const weight of [0.15, 0.30, 0.45]) {
+        experimental[`dominanceBlend${Math.round(weight * 100)}`] =
+          ratingPred * (1 - weight) + dominancePred * weight;
+        if (commonOpponentPred !== null) {
+          experimental[`commonOpponentBlend${Math.round(weight * 100)}`] =
+            ratingPred * (1 - weight) + commonOpponentPred * weight;
+        }
+      }
+      if (commonOpponentPred !== null) {
+        experimental.dominanceCommonBlend15 =
+          ratingPred * 0.70 + dominancePred * 0.15 + commonOpponentPred * 0.15;
+        experimental.dominanceCommonBlend25 =
+          ratingPred * 0.50 + dominancePred * 0.25 + commonOpponentPred * 0.25;
+      }
+
+      const prediction = {
         date, eventId: String(h.sourceEventId), homeTeam: h.team, awayTeam: a.team,
         neutral: g.neutral, actualHomeMargin: actual,
         ratingPredictedHomeMargin: Number(ratingPred.toFixed(2)),
         baselinePredictedHomeMargin: Number(baselinePred.toFixed(2)),
+        dominancePredictedHomeMargin: Number(dominancePred.toFixed(2)),
+        commonOpponentPredictedHomeMargin: commonOpponentPred === null ? null : Number(commonOpponentPred.toFixed(2)),
+        sharedPriorOpponents: sharedDiffs.length,
         ratingError: Number((ratingPred - actual).toFixed(2)),
         baselineError: Number((baselinePred - actual).toFixed(2)),
         ratingCorrect: (ratingPred === 0 ? 0 : Math.sign(ratingPred)) === (actual === 0 ? 0 : Math.sign(actual)),
         baselineCorrect: (baselinePred === 0 ? 0 : Math.sign(baselinePred)) === (actual === 0 ? 0 : Math.sign(actual)),
         priorHomeGames: hEff, priorAwayGames: aEff
-      });
+      };
+      for (const [key, value] of Object.entries(experimental)) prediction[`${key}PredictedHomeMargin`] = Number(value.toFixed(2));
+      predictions.push(prediction);
     }
   }
   const mae = key => mean(predictions.map(p => Math.abs(p[key])));
   const rmse = key => Math.sqrt(mean(predictions.map(p => p[key] ** 2)) || 0);
   const accuracy = key => predictions.length ? predictions.filter(p => p[key]).length / predictions.length : null;
+  const experimentKeys = [
+    "dominanceBlend15", "dominanceBlend30", "dominanceBlend45",
+    "commonOpponentBlend15", "commonOpponentBlend30", "commonOpponentBlend45",
+    "dominanceCommonBlend15", "dominanceCommonBlend25"
+  ];
+  const experimentalPerformance = {};
+  for (const key of experimentKeys) {
+    const usable = predictions.filter(p => Number.isFinite(p[`${key}PredictedHomeMargin`]));
+    const errors = usable.map(p => p[`${key}PredictedHomeMargin`] - p.actualHomeMargin);
+    experimentalPerformance[key] = {
+      games: usable.length,
+      meanAbsoluteError: Number((mean(errors.map(Math.abs)) ?? 0).toFixed(3)),
+      rootMeanSquaredError: Number(Math.sqrt(mean(errors.map(x => x * x)) || 0).toFixed(3)),
+      winnerAccuracy: Number((usable.length ? usable.filter(p =>
+        Math.sign(p[`${key}PredictedHomeMargin`]) === Math.sign(p.actualHomeMargin)
+      ).length / usable.length * 100 : 0).toFixed(2))
+    };
+  }
   const report = {
     model: "CBB Walk-Forward Backtest",
     version: "1.0.0",
@@ -133,6 +203,12 @@ async function main() {
       baselineRootMeanSquaredError: Number(rmse("baselineError").toFixed(3)),
       ratingWinnerAccuracy: Number((accuracy("ratingCorrect") * 100).toFixed(2)),
       baselineWinnerAccuracy: Number((accuracy("baselineCorrect") * 100).toFixed(2))
+    },
+    experimentalFeaturePerformance: {
+      methodology: "Experimental signals use only prior games. Dominance margins are opponent-strength adjusted using pregame ratings and venue-neutralized. Common-opponent margins compare only opponents both teams faced before the target game. Fixed blends are reported without tuning on the test season.",
+      sharedPriorOpponentGames: predictions.filter(p => p.sharedPriorOpponents > 0).length,
+      meanSharedPriorOpponents: Number((mean(predictions.map(p => p.sharedPriorOpponents)) || 0).toFixed(2)),
+      candidates: experimentalPerformance
     },
     predictions
   };
