@@ -4,7 +4,7 @@
   "seasonEndingYear": 2027,
   "requestedFrom": "2026-11-01",
   "requestedThrough": "2027-01-01",
-  "collectedAt": "2027-01-01T18:17:19.201Z",
+  "collectedAt": "2027-01-01T18:20:50.636Z",
   "source": "ESPN public scoreboard, summary, and standings endpoints",
   "sourceContract": "Unofficial public endpoints; response shapes and availability may change.",
   "discoveredDivisionITeams": 365,
