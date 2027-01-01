@@ -242,7 +242,7 @@ async function main() {
       sharedPriorOpponentGames: predictions.filter(p => p.sharedPriorOpponents > 0).length,
       meanSharedPriorOpponents: Number((mean(predictions.map(p => p.sharedPriorOpponents)) || 0).toFixed(2)),
       candidates: experimentalPerformance,
-      dominanceBlend15Stability
+      dominanceBlend15Stability: dominance15Stability
     },
     predictions
   };
