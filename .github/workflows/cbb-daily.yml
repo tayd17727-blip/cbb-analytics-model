@@ -2,6 +2,12 @@
 name: CBB Daily Data Collection
 
 on:
+  push:
+    paths:
+      - 'cbb-rating-engine.js'
+      - 'cbb-data-collector.js'
+      - 'cbb-integrate.js'
+      - '.github/workflows/cbb-daily.yml'
   workflow_dispatch:
   schedule:
     - cron: "0 15 * * *"
