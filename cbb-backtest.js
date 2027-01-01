@@ -26,6 +26,11 @@ const poss = r => {
     (vals[4] + .44 * vals[5] - vals[6] + vals[7])) / 2;
 };
 const mean = xs => xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null;
+const stddev = xs => {
+  if (xs.length < 2) return 0;
+  const avg = mean(xs);
+  return Math.sqrt(mean(xs.map(x => (x - avg) ** 2)) || 0);
+};
 
 async function main() {
   const [teamDoc, rows] = await Promise.all([
@@ -111,9 +116,40 @@ async function main() {
         return Number(r.points) - Number(r.opponentPoints)
           + opponentNet * trainingPace / 100 - venue;
       };
-      const hDom = mean(hHist.map(neutralizedMargin));
-      const aDom = mean(aHist.map(neutralizedMargin));
+      const hAdjustedMargins = hHist.map(neutralizedMargin).filter(Number.isFinite);
+      const aAdjustedMargins = aHist.map(neutralizedMargin).filter(Number.isFinite);
+      const leagueAdjustedMargins = training.map(neutralizedMargin).filter(Number.isFinite);
+      const hDom = mean(hAdjustedMargins);
+      const aDom = mean(aAdjustedMargins);
       const dominancePred = hDom - aDom + hca;
+
+      // Repeated-dominance rates count prior opponent-adjusted performances
+      // above fixed thresholds. Rates are shrunk toward the prior league rate.
+      const dominancePriorGames = 8;
+      const leagueRate = threshold => leagueAdjustedMargins.length
+        ? leagueAdjustedMargins.filter(m => m >= threshold).length / leagueAdjustedMargins.length : 0;
+      const shrunkDominanceRate = (margins, threshold) => {
+        const priorRate = leagueRate(threshold);
+        const count = margins.filter(m => m >= threshold).length;
+        return (count + dominancePriorGames * priorRate) / (margins.length + dominancePriorGames);
+      };
+      const repeatRates = {};
+      for (const threshold of [10, 20, 30]) {
+        repeatRates[threshold] = {
+          home: shrunkDominanceRate(hAdjustedMargins, threshold),
+          away: shrunkDominanceRate(aAdjustedMargins, threshold)
+        };
+      }
+
+      // Consistency is treated as forecast confidence, not team strength:
+      // unusually volatile prior margins cause a modest shrink toward zero.
+      const leagueMarginSd = stddev(leagueAdjustedMargins);
+      const homeMarginSd = stddev(hAdjustedMargins);
+      const awayMarginSd = stddev(aAdjustedMargins);
+      const matchupVolatility = mean([homeMarginSd, awayMarginSd]);
+      const volatilityExcess = leagueMarginSd > 0
+        ? Math.max(0, Math.min(1, (matchupVolatility - leagueMarginSd) / leagueMarginSd)) : 0;
+      const dominance15Pred = ratingPred * 0.85 + dominancePred * 0.15;
 
       // Common-opponent signal uses only opponents both teams faced before
       // this game. Venue effects are removed before comparing margins.
@@ -146,12 +182,28 @@ async function main() {
         experimental.dominanceCommonBlend25 =
           ratingPred * 0.50 + dominancePred * 0.25 + commonOpponentPred * 0.25;
       }
+      for (const threshold of [10, 20, 30]) {
+        const rateDifference = repeatRates[threshold].home - repeatRates[threshold].away;
+        for (const scale of [10, 20]) {
+          experimental[`repeatedDominance${threshold}Scale${scale}`] =
+            ratingPred + rateDifference * scale;
+        }
+      }
+      for (const weight of [0.10, 0.20]) {
+        experimental[`consistencyAdjusted${Math.round(weight * 100)}`] =
+          dominance15Pred * (1 - weight * volatilityExcess);
+      }
 
       const prediction = {
         date, eventId: String(h.sourceEventId), homeTeam: h.team, awayTeam: a.team,
         neutral: g.neutral, actualHomeMargin: actual,
         homeOpponentStrengthPercentile,
         awayOpponentStrengthPercentile,
+        homeAdjustedMarginStdDev: Number(homeMarginSd.toFixed(3)),
+        awayAdjustedMarginStdDev: Number(awayMarginSd.toFixed(3)),
+        leagueAdjustedMarginStdDev: Number(leagueMarginSd.toFixed(3)),
+        homeRepeatedDominanceRates: Object.fromEntries(Object.entries(repeatRates).map(([k,v]) => [k, Number(v.home.toFixed(4))])),
+        awayRepeatedDominanceRates: Object.fromEntries(Object.entries(repeatRates).map(([k,v]) => [k, Number(v.away.toFixed(4))])),
         ratingPredictedHomeMargin: Number(ratingPred.toFixed(2)),
         baselinePredictedHomeMargin: Number(baselinePred.toFixed(2)),
         dominancePredictedHomeMargin: Number(dominancePred.toFixed(2)),
@@ -173,7 +225,11 @@ async function main() {
   const experimentKeys = [
     "dominanceBlend15", "dominanceBlend30", "dominanceBlend45",
     "commonOpponentBlend15", "commonOpponentBlend30", "commonOpponentBlend45",
-    "dominanceCommonBlend15", "dominanceCommonBlend25"
+    "dominanceCommonBlend15", "dominanceCommonBlend25",
+    "repeatedDominance10Scale10", "repeatedDominance10Scale20",
+    "repeatedDominance20Scale10", "repeatedDominance20Scale20",
+    "repeatedDominance30Scale10", "repeatedDominance30Scale20",
+    "consistencyAdjusted10", "consistencyAdjusted20"
   ];
   const experimentalPerformance = {};
   for (const key of experimentKeys) {
