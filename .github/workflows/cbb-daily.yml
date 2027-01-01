@@ -1,0 +1,39 @@
+
+name: CBB Daily Data Collection
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 15 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-rate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Collect completed games
+        run: |
+          node cbb-data-collector.js --season 2027 --from 2026-11-01
+
+      - name: Integrate team ratings
+        run: |
+          node cbb-integrate.js --season 2027 --data ./cbb-data
+
+      - name: Save collected data and ratings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cbb-data/
+          git diff --cached --quiet || git commit -m "Update CBB data and ratings"
+          git push
