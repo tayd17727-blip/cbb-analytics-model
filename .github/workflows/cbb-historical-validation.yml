@@ -2,6 +2,10 @@ name: CBB Historical Season Validation
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "cbb-historical-validation.js"
+      - ".github/workflows/cbb-historical-validation.yml"
 
 permissions:
   contents: write
