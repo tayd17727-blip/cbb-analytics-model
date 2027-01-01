@@ -75,6 +75,18 @@ async function main(){
   }
   commonPairs.sort((a,b)=>Math.abs(b.avgMarginDifferenceAminusB)-Math.abs(a.avgMarginDifferenceAminusB));
   const p=backtest.performance||{};
+  const experimental=backtest.experimentalFeaturePerformance||{};
+  const candidateKeys=Object.keys(experimental.candidates||{});
+  const experimentalSameSample={};
+  for(const key of candidateKeys){
+   const predKey=key+"PredictedHomeMargin";
+   const usable=(backtest.predictions||[]).filter(x=>Number.isFinite(x[predKey])&&Number.isFinite(x.actualHomeMargin));
+   const summarize=field=>{
+    const errors=usable.map(x=>x[field]-x.actualHomeMargin);
+    return {games:usable.length,meanAbsoluteError:round(mean(errors.map(Math.abs))),rootMeanSquaredError:round(Math.sqrt(mean(errors.map(e=>e*e))||0)),winnerAccuracy:round(usable.length?usable.filter(x=>Math.sign(x[field])===Math.sign(x.actualHomeMargin)).length/usable.length*100:0)};
+   };
+   experimentalSameSample[key]={candidate:summarize(predKey),ratingOnSameSample:summarize("ratingPredictedHomeMargin"),baselineOnSameSample:summarize("baselinePredictedHomeMargin")};
+  }
   reports.push({
    seasonEndingYear:season,
    coverage:{divisionITeams:teams.teams?.length||0,completedD1Games:games.length,teamsWithResults:by.size,walkForward:backtest.coverage},
@@ -83,6 +95,7 @@ async function main(){
    commonOpponentComparisons:{minimumSharedOpponents:3,top25LargestAverageMarginDifferences:commonPairs.slice(0,25),qualifyingPairs:commonPairs.length},
    locationSplits:locationSummary,
    walkForwardPerformance:p,
+   experimentalFeaturePerformance:{...experimental,sameSampleComparisons:experimentalSameSample},
    modelMethodology:backtest.methodology
   });
  }
