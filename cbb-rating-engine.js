@@ -9,7 +9,7 @@
 "use strict";
 
 const DEFAULTS = {
-  adjustmentIterations: 8,
+  adjustmentIterations: 30,
   recentGames: 10,
   recentLastFiveWeight: 0.4,
   shrinkageGames: 8,
@@ -137,6 +137,9 @@ function adjustForOpponents(base, iterations = DEFAULTS.adjustmentIterations) {
   let adjOE = new Map(teams.map(t => [t, base.get(t).rawOE ?? leagueOE]));
   let adjDE = new Map(teams.map(t => [t, base.get(t).rawDE ?? leagueDE]));
 
+  // Re-center each iteration on the league baseline and damp updates.
+  // Without this anchor, repeated multiplicative adjustments drift in scale.
+  const damping = 0.5;
   for (let step = 0; step < iterations; step++) {
     const nextOE = new Map(), nextDE = new Map();
     for (const team of teams) {
@@ -153,8 +156,23 @@ function adjustForOpponents(base, iterations = DEFAULTS.adjustmentIterations) {
       nextOE.set(team, mean(off) ?? adjOE.get(team));
       nextDE.set(team, mean(def) ?? adjDE.get(team));
     }
-    adjOE = nextOE;
-    adjDE = nextDE;
+
+    const meanNextOE = mean([...nextOE.values()].filter(Number.isFinite));
+    const meanNextDE = mean([...nextDE.values()].filter(Number.isFinite));
+    const scaleOE = meanNextOE > 0 ? leagueOE / meanNextOE : 1;
+    const scaleDE = meanNextDE > 0 ? leagueDE / meanNextDE : 1;
+    const anchoredOE = new Map(), anchoredDE = new Map();
+
+    for (const team of teams) {
+      const oldOE = adjOE.get(team);
+      const oldDE = adjDE.get(team);
+      const targetOE = nextOE.get(team) * scaleOE;
+      const targetDE = nextDE.get(team) * scaleDE;
+      anchoredOE.set(team, damping * oldOE + (1 - damping) * targetOE);
+      anchoredDE.set(team, damping * oldDE + (1 - damping) * targetDE);
+    }
+    adjOE = anchoredOE;
+    adjDE = anchoredDE;
   }
   return { adjOE, adjDE, leagueOE, leagueDE };
 }
