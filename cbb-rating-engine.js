@@ -117,7 +117,8 @@ function buildBase(teamGames) {
       tovRate: weightedAverage(sorted, "tovRate"),
       orbRate: weightedAverage(sorted, "orbRate"),
       ftr: weightedAverage(sorted, "ftr"),
-      awayNeutral: sorted.filter(g => g.location !== "H"),
+      away: sorted.filter(g => g.location === "A"),
+      neutral: sorted.filter(g => g.location === "N"),
       home: sorted.filter(g => g.location === "H"),
       sorted
     });
@@ -239,7 +240,9 @@ function calculateTeamRatings(inputRows, options = {}) {
   const recentZ = zScores(recentRaw.map(v => v ?? 0));
 
   const awayRaw = teams.map(t => {
-    const gs = base.get(t).awayNeutral.filter(g => g.oe !== null && g.de !== null);
+    // Only true road games belong in the away-performance adjustment.
+    // Neutral-site games remain in overall efficiency, but are not road games.
+    const gs = base.get(t).away.filter(g => g.oe !== null && g.de !== null);
     if (gs.length < opts.homeAwayMinimumGames) return null;
     return mean(gs.map(g => g.oe - g.de));
   });
@@ -292,7 +295,10 @@ function calculateTeamRatings(inputRows, options = {}) {
         freeThrowRate: round(b.ftr)
       },
       recentNetEfficiency: round(recentRaw[i]),
-      awayNeutralGames: b.awayNeutral.length,
+      awayGames: b.away.length,
+      neutralGames: b.neutral.length,
+      // Backward-compatible field: historical name counted both away and neutral.
+      awayNeutralGames: b.away.length + b.neutral.length,
       homeGames: b.home.length,
       efficiencyGames: b.efficiencyGames,sampleReliability: Number(reliability.toFixed(3)),
       components: Object.fromEntries(Object.entries(components).map(([k, v]) => [k, round(v)])),
@@ -300,7 +306,7 @@ function calculateTeamRatings(inputRows, options = {}) {
         ...(b.rawOE === null ? ["Possession/efficiency data unavailable"] : []),
         ...([b.efg, b.tovRate, b.orbRate, b.ftr].some(v => v === null)
         ? ["Four-factor data incomplete"] : []),
-        ...(b.awayNeutral.length < opts.homeAwayMinimumGames ? ["Limited away/neutral sample"] : [])
+        ...(b.away.length < opts.homeAwayMinimumGames ? ["Limited true-away sample"] : [])
       ]
     };
   });
@@ -319,7 +325,7 @@ function calculateTeamRatings(inputRows, options = {}) {
       },
       strengthOfSchedule: "Reported separately; opponent adjustment already accounts for opponent quality.",
       tqiScale: "50 is the field average; 10 points represent one weighted standard deviation before sample shrinkage.",
-      note: "Descriptive team-strength index, not a game-outcome forecast."
+      note: "Descriptive team-strength index, not a game-outcome forecast. The away-performance component uses true road games only; neutral-site games contribute to overall efficiency but are not classified as away games."
     },
     ratings: rows
   };
