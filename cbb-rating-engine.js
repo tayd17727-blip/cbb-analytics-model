@@ -254,7 +254,7 @@ function calculateTeamRatings(inputRows, options = {}) {
       recentNetEfficiency: round(recentRaw[i]),
       awayNeutralGames: b.awayNeutral.length,
       homeGames: b.home.length,
-      sampleReliability: Number(reliability.toFixed(3)),
+      efficiencyGames: b.efficiencyGames,sampleReliability: Number(reliability.toFixed(3)),
       components: Object.fromEntries(Object.entries(components).map(([k, v]) => [k, round(v)])),
       dataWarnings: [
         ...(b.rawOE === null ? ["Possession/efficiency data unavailable"] : []),
