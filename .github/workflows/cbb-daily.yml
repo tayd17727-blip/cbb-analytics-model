@@ -17,8 +17,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: cbb-data-${{ github.ref }}
-  cancel-in-progress: true
+  group: cbb-historical-validation
+  cancel-in-progress: false
 
 jobs:
   collect-and-rate:
@@ -50,4 +50,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add cbb-data/
           git diff --cached --quiet || git commit -m "Update CBB data and ratings"
+          git pull --rebase origin main
           git push
