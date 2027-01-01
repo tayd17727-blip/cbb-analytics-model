@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: cbb-data-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   collect-and-rate:
     runs-on: ubuntu-latest
