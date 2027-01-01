@@ -36,6 +36,9 @@ jobs:
         run: |
           node cbb-integrate.js --season 2027 --data ./cbb-data
 
+      - name: Run chronological backtest
+        run: |
+          node cbb-backtest.js --season 2027 --data ./cbb-data --min-games 4
       - name: Save collected data and ratings
         run: |
           git config user.name "github-actions[bot]"
