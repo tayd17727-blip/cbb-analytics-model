@@ -1,7 +1,7 @@
 {
   "model": "CBB Team Rating Engine",
   "version": "1.1.0",
-  "generatedAt": "2027-01-01T18:24:44.979Z",
+  "generatedAt": "2027-01-01T19:21:34.371Z",
   "teamsRated": 365,
   "methodology": {
     "weights": {
@@ -12300,7 +12300,7 @@
     "model": "CBB Model",
     "version": "1.1.0",
     "seasonEndingYear": 2027,
-    "generatedAt": "2027-01-01T18:24:44.982Z",
+    "generatedAt": "2027-01-01T19:21:34.373Z",
     "divisionITeamsInMembershipFile": 365,
     "completedOutcomesArchived": 2971,
     "teamGameRowsCollected": 5942,
