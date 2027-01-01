@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - "cbb-historical-validation.js"
+      - "cbb-backtest.js"
       - ".github/workflows/cbb-historical-validation.yml"
 
 permissions:
