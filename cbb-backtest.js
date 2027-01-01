@@ -175,6 +175,39 @@ async function main() {
       ).length / usable.length * 100 : 0).toFixed(2))
     };
   }
+  // Stability diagnostics compare the 15% dominance blend with the
+  // original rating model on identical game subsets by calendar month and site.
+  const summarizeSubset = (subset, key) => {
+    const usable = subset.filter(p => Number.isFinite(p[key]) && Number.isFinite(p.ratingPredictedHomeMargin));
+    const errors = usable.map(p => p[key] - p.actualHomeMargin);
+    const ratingErrors = usable.map(p => p.ratingPredictedHomeMargin - p.actualHomeMargin);
+    const wins = (field) => usable.length ? usable.filter(p =>
+      Math.sign(p[field]) === Math.sign(p.actualHomeMargin)
+    ).length / usable.length * 100 : null;
+    return {
+      games: usable.length,
+      candidateMAE: Number((mean(errors.map(Math.abs)) ?? 0).toFixed(3)),
+      ratingMAE: Number((mean(ratingErrors.map(Math.abs)) ?? 0).toFixed(3)),
+      candidateRMSE: Number(Math.sqrt(mean(errors.map(x => x*x)) || 0).toFixed(3)),
+      ratingRMSE: Number(Math.sqrt(mean(ratingErrors.map(x => x*x)) || 0).toFixed(3)),
+      candidateWinnerAccuracy: Number((wins(key) ?? 0).toFixed(2)),
+      ratingWinnerAccuracy: Number((wins("ratingPredictedHomeMargin") ?? 0).toFixed(2))
+    };
+  };
+  const stabilityGroups = {};
+  for (const p of predictions) {
+    const month = p.date.slice(0, 7);
+    const site = p.neutral ? "neutral" : "home-court";
+    for (const [group, label] of [[ "month", month ], [ "site", site ]]) {
+      const id = group + ":" + label;
+      if (!stabilityGroups[id]) stabilityGroups[id] = [];
+      stabilityGroups[id].push(p);
+    }
+  }
+  const dominance15Stability = Object.fromEntries(Object.entries(stabilityGroups).map(([id, subset]) =>
+    [id, summarizeSubset(subset, "dominanceBlend15PredictedHomeMargin")]
+  ));
+
   const report = {
     model: "CBB Walk-Forward Backtest",
     version: "1.0.0",
@@ -208,7 +241,8 @@ async function main() {
       methodology: "Experimental signals use only prior games. Dominance margins are opponent-strength adjusted using pregame ratings and venue-neutralized. Common-opponent margins compare only opponents both teams faced before the target game. Fixed blends are reported without tuning on the test season.",
       sharedPriorOpponentGames: predictions.filter(p => p.sharedPriorOpponents > 0).length,
       meanSharedPriorOpponents: Number((mean(predictions.map(p => p.sharedPriorOpponents)) || 0).toFixed(2)),
-      candidates: experimentalPerformance
+      candidates: experimentalPerformance,
+      dominanceBlend15Stability
     },
     predictions
   };
