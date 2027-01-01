@@ -232,7 +232,7 @@ function calculateTeamRatings(inputRows, options = {}) {
       0.05 * components.awayNeutral;
 
     // Shrink very early/small samples toward the Division I average.
-    const reliability = b.played / (b.played + opts.shrinkageGames);
+    const reliability = b.efficiencyGames / (b.efficiencyGames + opts.shrinkageGames);
     const tqi = 50 + 10 * weightedZ * reliability;
 
     return {
