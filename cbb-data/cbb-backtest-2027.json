@@ -2,7 +2,7 @@
   "model": "CBB Walk-Forward Backtest",
   "version": "1.0.0",
   "seasonEndingYear": 2027,
-  "generatedAt": "2027-01-01T19:21:40.660Z",
+  "generatedAt": "2027-01-01T19:51:54.250Z",
   "methodology": {
     "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
     "minimumPriorEfficiencyGamesPerTeam": 4,
@@ -83,6 +83,53 @@
         "meanAbsoluteError": 9.958,
         "rootMeanSquaredError": 12.718,
         "winnerAccuracy": 73.01
+      }
+    },
+    "dominanceBlend15Stability": {
+      "month:2026-11": {
+        "games": 484,
+        "candidateMAE": 11.307,
+        "ratingMAE": 11.468,
+        "candidateRMSE": 14.002,
+        "ratingRMSE": 14.251,
+        "candidateWinnerAccuracy": 71.49,
+        "ratingWinnerAccuracy": 70.45
+      },
+      "site:home-court": {
+        "games": 1288,
+        "candidateMAE": 10.475,
+        "ratingMAE": 10.59,
+        "candidateRMSE": 13,
+        "ratingRMSE": 13.156,
+        "candidateWinnerAccuracy": 76.16,
+        "ratingWinnerAccuracy": 75.93
+      },
+      "site:neutral": {
+        "games": 284,
+        "candidateMAE": 10.135,
+        "ratingMAE": 10.225,
+        "candidateRMSE": 12.896,
+        "ratingRMSE": 13.034,
+        "candidateWinnerAccuracy": 65.85,
+        "ratingWinnerAccuracy": 65.85
+      },
+      "month:2026-12": {
+        "games": 1082,
+        "candidateMAE": 10.011,
+        "ratingMAE": 10.099,
+        "candidateRMSE": 12.499,
+        "ratingRMSE": 12.605,
+        "candidateWinnerAccuracy": 75.42,
+        "ratingWinnerAccuracy": 75.6
+      },
+      "month:2027-01": {
+        "games": 6,
+        "candidateMAE": 11.028,
+        "ratingMAE": 11.083,
+        "candidateRMSE": 12.633,
+        "ratingRMSE": 12.756,
+        "candidateWinnerAccuracy": 100,
+        "ratingWinnerAccuracy": 100
       }
     }
   },
