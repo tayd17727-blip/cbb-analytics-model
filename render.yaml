@@ -1,0 +1,9 @@
+
+services:
+  - type: cron
+    name: cbb-analytics-collector
+    runtime: node
+    plan: free
+    schedule: "0 10 * * *"
+    buildCommand: npm install
+    startCommand: node cbb-data-collector.js --season 2027 --from 2026-11-01 --through 2027-01-01
