@@ -85,6 +85,17 @@ async function main() {
       const actual = Number(h.points) - Number(h.opponentPoints);
       const hca = g.neutral ? 0 : homeCourt;
       const ratingPred = (hr.adjustedNetEfficiency - ar.adjustedNetEfficiency) * trainingPace / 100 + hca;
+      const pregameStrengths = [...ratingMap.values()]
+        .filter(r => Number.isFinite(r.adjustedNetEfficiency))
+        .map(r => r.adjustedNetEfficiency).sort((x, y) => x - y);
+      const strengthPercentile = value => {
+        if (!pregameStrengths.length) return null;
+        let below = 0;
+        for (const strength of pregameStrengths) if (strength < value) below++;
+        return below / pregameStrengths.length;
+      };
+      const homeOpponentStrengthPercentile = strengthPercentile(ar.adjustedNetEfficiency);
+      const awayOpponentStrengthPercentile = strengthPercentile(hr.adjustedNetEfficiency);
       const hMargin = mean(hHist.map(r => Number(r.points) - Number(r.opponentPoints)));
       const aMargin = mean(aHist.map(r => Number(r.points) - Number(r.opponentPoints)));
       const hRel = hEff / (hEff + 8), aRel = aEff / (aEff + 8);
@@ -139,6 +150,8 @@ async function main() {
       const prediction = {
         date, eventId: String(h.sourceEventId), homeTeam: h.team, awayTeam: a.team,
         neutral: g.neutral, actualHomeMargin: actual,
+        homeOpponentStrengthPercentile,
+        awayOpponentStrengthPercentile,
         ratingPredictedHomeMargin: Number(ratingPred.toFixed(2)),
         baselinePredictedHomeMargin: Number(baselinePred.toFixed(2)),
         dominancePredictedHomeMargin: Number(dominancePred.toFixed(2)),
@@ -208,6 +221,54 @@ async function main() {
     [id, summarizeSubset(subset, "dominanceBlend15PredictedHomeMargin")]
   ));
 
+  // Opponent-strength diagnostics use each opponent's pregame rating percentile.
+  // Each game is viewed from both teams' perspectives; no future results enter the tiers.
+  const strengthPerspectives = [];
+  for (const p of predictions) {
+    strengthPerspectives.push({
+      opponentStrengthPercentile: p.homeOpponentStrengthPercentile,
+      candidate: p.dominanceBlend15PredictedHomeMargin,
+      rating: p.ratingPredictedHomeMargin,
+      actual: p.actualHomeMargin
+    });
+    strengthPerspectives.push({
+      opponentStrengthPercentile: p.awayOpponentStrengthPercentile,
+      candidate: -p.dominanceBlend15PredictedHomeMargin,
+      rating: -p.ratingPredictedHomeMargin,
+      actual: -p.actualHomeMargin
+    });
+  }
+  const strengthTier = percentile => percentile >= 0.75 ? "strong"
+    : percentile <= 0.25 ? "weaker" : "middle";
+  const opponentStrengthGroups = {};
+  for (const row of strengthPerspectives) {
+    if (!Number.isFinite(row.opponentStrengthPercentile)) continue;
+    const tier = strengthTier(row.opponentStrengthPercentile);
+    if (!opponentStrengthGroups[tier]) opponentStrengthGroups[tier] = [];
+    opponentStrengthGroups[tier].push({
+      dominanceBlend15PredictedHomeMargin: row.candidate,
+      ratingPredictedHomeMargin: row.rating,
+      actualHomeMargin: row.actual
+    });
+  }
+  const dominance15ByOpponentStrength = Object.fromEntries(
+    ["strong", "middle", "weaker"].map(tier => [
+      tier, summarizeSubset(opponentStrengthGroups[tier] || [], "dominanceBlend15PredictedHomeMargin")
+    ])
+  );
+
+  // Retrospective game-dominance bands show how both models handle large margins.
+  // These bands are outcome descriptions only, never pregame inputs.
+  const dominationBands = {};
+  for (const [label, test] of [
+    ["close_0_9", p => Math.abs(p.actualHomeMargin) < 10],
+    ["margin_10_19", p => Math.abs(p.actualHomeMargin) >= 10 && Math.abs(p.actualHomeMargin) < 20],
+    ["margin_20_29", p => Math.abs(p.actualHomeMargin) >= 20 && Math.abs(p.actualHomeMargin) < 30],
+    ["domination_30_plus", p => Math.abs(p.actualHomeMargin) >= 30]
+  ]) {
+    dominationBands[label] = summarizeSubset(predictions.filter(test), "dominanceBlend15PredictedHomeMargin");
+  }
+
   const report = {
     model: "CBB Walk-Forward Backtest",
     version: "1.0.0",
@@ -242,7 +303,15 @@ async function main() {
       sharedPriorOpponentGames: predictions.filter(p => p.sharedPriorOpponents > 0).length,
       meanSharedPriorOpponents: Number((mean(predictions.map(p => p.sharedPriorOpponents)) || 0).toFixed(2)),
       candidates: experimentalPerformance,
-      dominanceBlend15Stability: dominance15Stability
+      dominanceBlend15Stability: dominance15Stability,
+      dominanceBlend15ByOpponentStrength: {
+        methodology: "Opponent tiers are based on each opponent's pregame adjusted-net-efficiency percentile among teams rated before that game. Each game is evaluated from both teams' perspectives.",
+        tiers: dominance15ByOpponentStrength
+      },
+      dominanceBlend15ByActualMargin: {
+        methodology: "Retrospective absolute final-margin bands; descriptive only and never used as pregame inputs.",
+        bands: dominationBands
+      }
     },
     predictions
   };
