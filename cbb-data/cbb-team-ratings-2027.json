@@ -1,7 +1,7 @@
 {
   "model": "CBB Team Rating Engine",
   "version": "1.1.0",
-  "generatedAt": "2027-01-01T17:49:14.562Z",
+  "generatedAt": "2027-01-01T18:05:01.668Z",
   "teamsRated": 365,
   "methodology": {
     "weights": {
@@ -35,6 +35,7 @@
       "recentNetEfficiency": 39.036,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 3.517,
@@ -65,6 +66,7 @@
       "recentNetEfficiency": 36.987,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.739,
@@ -95,6 +97,7 @@
       "recentNetEfficiency": 25.048,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.069,
@@ -125,6 +128,7 @@
       "recentNetEfficiency": 33.213,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.164,
@@ -155,6 +159,7 @@
       "recentNetEfficiency": 25.461,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.679,
@@ -185,6 +190,7 @@
       "recentNetEfficiency": 41.389,
       "awayNeutralGames": 3,
       "homeGames": 11,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.723,
@@ -217,6 +223,7 @@
       "recentNetEfficiency": 23.974,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.893,
@@ -247,6 +254,7 @@
       "recentNetEfficiency": 28.423,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.811,
@@ -277,6 +285,7 @@
       "recentNetEfficiency": 33.621,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.02,
@@ -307,6 +316,7 @@
       "recentNetEfficiency": 35.348,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.627,
@@ -337,6 +347,7 @@
       "recentNetEfficiency": 32.436,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.181,
@@ -367,6 +378,7 @@
       "recentNetEfficiency": 28.163,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.105,
@@ -397,6 +409,7 @@
       "recentNetEfficiency": 40.716,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.852,
@@ -427,6 +440,7 @@
       "recentNetEfficiency": 34.529,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.322,
@@ -457,6 +471,7 @@
       "recentNetEfficiency": 25.466,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.039,
@@ -487,6 +502,7 @@
       "recentNetEfficiency": 27.138,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 2.01,
@@ -517,6 +533,7 @@
       "recentNetEfficiency": 38.378,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.771,
@@ -547,6 +564,7 @@
       "recentNetEfficiency": 24.883,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.789,
@@ -577,6 +595,7 @@
       "recentNetEfficiency": 19.889,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.727,
@@ -607,6 +626,7 @@
       "recentNetEfficiency": 28.255,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.531,
@@ -637,6 +657,7 @@
       "recentNetEfficiency": 17.82,
       "awayNeutralGames": 8,
       "homeGames": 7,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.231,
@@ -667,6 +688,7 @@
       "recentNetEfficiency": 36.507,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.364,
@@ -697,6 +719,7 @@
       "recentNetEfficiency": 26.115,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.66,
@@ -727,6 +750,7 @@
       "recentNetEfficiency": 25.869,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.348,
@@ -757,6 +781,7 @@
       "recentNetEfficiency": 24.97,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.59,
@@ -787,6 +812,7 @@
       "recentNetEfficiency": 27.922,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.956,
@@ -817,6 +843,7 @@
       "recentNetEfficiency": 33.705,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.472,
@@ -847,6 +874,7 @@
       "recentNetEfficiency": 21.433,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.776,
@@ -877,6 +905,7 @@
       "recentNetEfficiency": 17.04,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 1.834,
@@ -907,6 +936,7 @@
       "recentNetEfficiency": 33.408,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.213,
@@ -937,6 +967,7 @@
       "recentNetEfficiency": 20.97,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.619,
@@ -967,6 +998,7 @@
       "recentNetEfficiency": 23.926,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.554,
@@ -997,6 +1029,7 @@
       "recentNetEfficiency": 23.383,
       "awayNeutralGames": 5,
       "homeGames": 7,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 1.321,
@@ -1027,6 +1060,7 @@
       "recentNetEfficiency": 28.169,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.106,
@@ -1057,6 +1091,7 @@
       "recentNetEfficiency": 8.224,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.514,
@@ -1087,6 +1122,7 @@
       "recentNetEfficiency": 36.901,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.951,
@@ -1117,6 +1153,7 @@
       "recentNetEfficiency": 15.121,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 2.014,
@@ -1147,6 +1184,7 @@
       "recentNetEfficiency": 22.745,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.361,
@@ -1177,6 +1215,7 @@
       "recentNetEfficiency": 18.908,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.216,
@@ -1207,6 +1246,7 @@
       "recentNetEfficiency": 17.241,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.86,
@@ -1237,6 +1277,7 @@
       "recentNetEfficiency": 15.973,
       "awayNeutralGames": 4,
       "homeGames": 11,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.482,
@@ -1267,6 +1308,7 @@
       "recentNetEfficiency": 5.775,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.458,
@@ -1297,6 +1339,7 @@
       "recentNetEfficiency": 10.917,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.407,
@@ -1327,6 +1370,7 @@
       "recentNetEfficiency": 10.426,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.207,
@@ -1357,6 +1401,7 @@
       "recentNetEfficiency": 23.454,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.215,
@@ -1387,6 +1432,7 @@
       "recentNetEfficiency": 17.809,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.937,
@@ -1417,6 +1463,7 @@
       "recentNetEfficiency": 19.249,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.981,
@@ -1447,6 +1494,7 @@
       "recentNetEfficiency": 17.849,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.185,
@@ -1477,6 +1525,7 @@
       "recentNetEfficiency": 22.46,
       "awayNeutralGames": 4,
       "homeGames": 9,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.288,
@@ -1507,6 +1556,7 @@
       "recentNetEfficiency": 17.254,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.723,
@@ -1537,6 +1587,7 @@
       "recentNetEfficiency": 15.234,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.646,
@@ -1567,6 +1618,7 @@
       "recentNetEfficiency": 24.339,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.408,
@@ -1597,6 +1649,7 @@
       "recentNetEfficiency": 24.327,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.277,
@@ -1627,6 +1680,7 @@
       "recentNetEfficiency": 3.097,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.807,
@@ -1657,6 +1711,7 @@
       "recentNetEfficiency": 26.194,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.13,
@@ -1687,6 +1742,7 @@
       "recentNetEfficiency": 18.817,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.835,
@@ -1717,6 +1773,7 @@
       "recentNetEfficiency": 16.886,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.123,
@@ -1747,6 +1804,7 @@
       "recentNetEfficiency": 17.728,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.477,
@@ -1777,6 +1835,7 @@
       "recentNetEfficiency": 15.837,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.999,
@@ -1807,6 +1866,7 @@
       "recentNetEfficiency": 14.084,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.261,
@@ -1837,6 +1897,7 @@
       "recentNetEfficiency": 7.556,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.393,
@@ -1867,6 +1928,7 @@
       "recentNetEfficiency": 15.187,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.01,
@@ -1897,6 +1959,7 @@
       "recentNetEfficiency": 8.742,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.781,
@@ -1927,6 +1990,7 @@
       "recentNetEfficiency": 17.043,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.977,
@@ -1957,6 +2021,7 @@
       "recentNetEfficiency": 25.008,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.282,
@@ -1987,6 +2052,7 @@
       "recentNetEfficiency": 10.157,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.31,
@@ -2017,6 +2083,7 @@
       "recentNetEfficiency": 11.126,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.345,
@@ -2047,6 +2114,7 @@
       "recentNetEfficiency": 17.68,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.916,
@@ -2077,6 +2145,7 @@
       "recentNetEfficiency": 17.034,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.05,
@@ -2107,6 +2176,7 @@
       "recentNetEfficiency": 14.229,
       "awayNeutralGames": 4,
       "homeGames": 9,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.27,
@@ -2137,6 +2207,7 @@
       "recentNetEfficiency": 21.193,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.302,
@@ -2167,6 +2238,7 @@
       "recentNetEfficiency": -2.015,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.117,
@@ -2197,6 +2269,7 @@
       "recentNetEfficiency": 12.899,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.399,
@@ -2227,6 +2300,7 @@
       "recentNetEfficiency": 9.466,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.768,
@@ -2257,6 +2331,7 @@
       "recentNetEfficiency": 5.579,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.517,
@@ -2287,6 +2362,7 @@
       "recentNetEfficiency": 7.767,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.833,
@@ -2317,6 +2393,7 @@
       "recentNetEfficiency": 18.524,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.405,
@@ -2347,6 +2424,7 @@
       "recentNetEfficiency": 17.155,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.955,
@@ -2377,6 +2455,7 @@
       "recentNetEfficiency": 5.164,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.034,
@@ -2407,6 +2486,7 @@
       "recentNetEfficiency": 22.355,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.896,
@@ -2437,6 +2517,7 @@
       "recentNetEfficiency": 17.77,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 1.135,
@@ -2467,6 +2548,7 @@
       "recentNetEfficiency": 15.354,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.64,
@@ -2497,6 +2579,7 @@
       "recentNetEfficiency": 10.649,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.283,
@@ -2527,6 +2610,7 @@
       "recentNetEfficiency": 22.532,
       "awayNeutralGames": 4,
       "homeGames": 10,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.128,
@@ -2557,6 +2641,7 @@
       "recentNetEfficiency": 15.156,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.846,
@@ -2587,6 +2672,7 @@
       "recentNetEfficiency": 5.173,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.885,
@@ -2617,6 +2703,7 @@
       "recentNetEfficiency": 15.566,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.463,
@@ -2647,6 +2734,7 @@
       "recentNetEfficiency": 0.587,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.529,
@@ -2677,6 +2765,7 @@
       "recentNetEfficiency": 16.502,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 1.247,
@@ -2707,6 +2796,7 @@
       "recentNetEfficiency": 16.413,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.178,
@@ -2737,6 +2827,7 @@
       "recentNetEfficiency": 8.181,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.266,
@@ -2767,6 +2858,7 @@
       "recentNetEfficiency": 17.475,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.828,
@@ -2797,6 +2889,7 @@
       "recentNetEfficiency": 6.222,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.445,
@@ -2827,6 +2920,7 @@
       "recentNetEfficiency": 9.377,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.711,
@@ -2857,6 +2951,7 @@
       "recentNetEfficiency": 2.017,
       "awayNeutralGames": 8,
       "homeGames": 7,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.919,
@@ -2887,6 +2982,7 @@
       "recentNetEfficiency": 3.732,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.239,
@@ -2917,6 +3013,7 @@
       "recentNetEfficiency": 15.243,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.184,
@@ -2947,6 +3044,7 @@
       "recentNetEfficiency": 13.687,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.668,
@@ -2977,6 +3075,7 @@
       "recentNetEfficiency": -0.16,
       "awayNeutralGames": 4,
       "homeGames": 11,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 1.44,
@@ -3007,6 +3106,7 @@
       "recentNetEfficiency": 8.619,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.603,
@@ -3037,6 +3137,7 @@
       "recentNetEfficiency": 15.408,
       "awayNeutralGames": 5,
       "homeGames": 7,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.927,
@@ -3067,6 +3168,7 @@
       "recentNetEfficiency": 19.738,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.364,
@@ -3097,6 +3199,7 @@
       "recentNetEfficiency": 17.029,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.588,
@@ -3127,6 +3230,7 @@
       "recentNetEfficiency": 6.884,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.258,
@@ -3157,6 +3261,7 @@
       "recentNetEfficiency": 2.369,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.87,
@@ -3187,6 +3292,7 @@
       "recentNetEfficiency": 10.522,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.343,
@@ -3217,6 +3323,7 @@
       "recentNetEfficiency": 14.486,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.593,
@@ -3247,6 +3354,7 @@
       "recentNetEfficiency": 9.582,
       "awayNeutralGames": 5,
       "homeGames": 10,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.017,
@@ -3277,6 +3385,7 @@
       "recentNetEfficiency": 1.036,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.81,
@@ -3307,6 +3416,7 @@
       "recentNetEfficiency": -3.195,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.463,
@@ -3337,6 +3447,7 @@
       "recentNetEfficiency": 6.008,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.002,
@@ -3367,6 +3478,7 @@
       "recentNetEfficiency": 6.071,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.284,
@@ -3397,6 +3509,7 @@
       "recentNetEfficiency": 12.596,
       "awayNeutralGames": 7,
       "homeGames": 3,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": 0.313,
@@ -3427,6 +3540,7 @@
       "recentNetEfficiency": -4.366,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.639,
@@ -3457,6 +3571,7 @@
       "recentNetEfficiency": 2.903,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.391,
@@ -3487,6 +3602,7 @@
       "recentNetEfficiency": 17.962,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.991,
@@ -3517,6 +3633,7 @@
       "recentNetEfficiency": -6.122,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.146,
@@ -3547,6 +3664,7 @@
       "recentNetEfficiency": 14.422,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.507,
@@ -3577,6 +3695,7 @@
       "recentNetEfficiency": 4.378,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.473,
@@ -3607,6 +3726,7 @@
       "recentNetEfficiency": 10.045,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.73,
@@ -3637,6 +3757,7 @@
       "recentNetEfficiency": 8.241,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.447,
@@ -3667,6 +3788,7 @@
       "recentNetEfficiency": 15.554,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.249,
@@ -3697,6 +3819,7 @@
       "recentNetEfficiency": 0.686,
       "awayNeutralGames": 6,
       "homeGames": 9,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.214,
@@ -3727,6 +3850,7 @@
       "recentNetEfficiency": 6.574,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.23,
@@ -3757,6 +3881,7 @@
       "recentNetEfficiency": 10.117,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.45,
@@ -3787,6 +3912,7 @@
       "recentNetEfficiency": 8.974,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.414,
@@ -3817,6 +3943,7 @@
       "recentNetEfficiency": 3.776,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.295,
@@ -3847,6 +3974,7 @@
       "recentNetEfficiency": 13.306,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.417,
@@ -3877,6 +4005,7 @@
       "recentNetEfficiency": 6.926,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.358,
@@ -3907,6 +4036,7 @@
       "recentNetEfficiency": 3.36,
       "awayNeutralGames": 4,
       "homeGames": 9,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.15,
@@ -3937,6 +4067,7 @@
       "recentNetEfficiency": 3.362,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.643,
@@ -3967,6 +4098,7 @@
       "recentNetEfficiency": 1.985,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.286,
@@ -3997,6 +4129,7 @@
       "recentNetEfficiency": 11.483,
       "awayNeutralGames": 8,
       "homeGames": 1,
+      "efficiencyGames": 9,
       "sampleReliability": 0.529,
       "components": {
         "adjustedOffense": -0.482,
@@ -4027,6 +4160,7 @@
       "recentNetEfficiency": 5.341,
       "awayNeutralGames": 5,
       "homeGames": 6,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.019,
@@ -4057,6 +4191,7 @@
       "recentNetEfficiency": 0.497,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.384,
@@ -4087,6 +4222,7 @@
       "recentNetEfficiency": 9.49,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.587,
@@ -4117,6 +4253,7 @@
       "recentNetEfficiency": -1.909,
       "awayNeutralGames": 11,
       "homeGames": 2,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.23,
@@ -4147,6 +4284,7 @@
       "recentNetEfficiency": -0.442,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.048,
@@ -4177,6 +4315,7 @@
       "recentNetEfficiency": 8.348,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.117,
@@ -4207,6 +4346,7 @@
       "recentNetEfficiency": 7.809,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.311,
@@ -4237,6 +4377,7 @@
       "recentNetEfficiency": 2.838,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.235,
@@ -4267,6 +4408,7 @@
       "recentNetEfficiency": -2.738,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.445,
@@ -4297,6 +4439,7 @@
       "recentNetEfficiency": 2.514,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.291,
@@ -4327,6 +4470,7 @@
       "recentNetEfficiency": 11.44,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.024,
@@ -4357,6 +4501,7 @@
       "recentNetEfficiency": -7.143,
       "awayNeutralGames": 4,
       "homeGames": 11,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.243,
@@ -4387,6 +4532,7 @@
       "recentNetEfficiency": 7.03,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.461,
@@ -4417,6 +4563,7 @@
       "recentNetEfficiency": 0.524,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.022,
@@ -4447,6 +4594,7 @@
       "recentNetEfficiency": 1.28,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.289,
@@ -4477,6 +4625,7 @@
       "recentNetEfficiency": 6.895,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.407,
@@ -4507,6 +4656,7 @@
       "recentNetEfficiency": 5.992,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.27,
@@ -4537,6 +4687,7 @@
       "recentNetEfficiency": 4.594,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.169,
@@ -4567,6 +4718,7 @@
       "recentNetEfficiency": -1.807,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.446,
@@ -4597,6 +4749,7 @@
       "recentNetEfficiency": 3.378,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.228,
@@ -4627,6 +4780,7 @@
       "recentNetEfficiency": 4.125,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.737,
@@ -4657,6 +4811,7 @@
       "recentNetEfficiency": 0.685,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.029,
@@ -4687,6 +4842,7 @@
       "recentNetEfficiency": 8.523,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.051,
@@ -4717,6 +4873,7 @@
       "recentNetEfficiency": 5.452,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.349,
@@ -4747,6 +4904,7 @@
       "recentNetEfficiency": 7.944,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.297,
@@ -4777,6 +4935,7 @@
       "recentNetEfficiency": 3.713,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.107,
@@ -4807,6 +4966,7 @@
       "recentNetEfficiency": 7.056,
       "awayNeutralGames": 3,
       "homeGames": 7,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -0.384,
@@ -4839,6 +4999,7 @@
       "recentNetEfficiency": 0.694,
       "awayNeutralGames": 7,
       "homeGames": 3,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -0.206,
@@ -4869,6 +5030,7 @@
       "recentNetEfficiency": -3.199,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.024,
@@ -4899,6 +5061,7 @@
       "recentNetEfficiency": -9.449,
       "awayNeutralGames": 5,
       "homeGames": 9,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.239,
@@ -4929,6 +5092,7 @@
       "recentNetEfficiency": 2.337,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.238,
@@ -4959,6 +5123,7 @@
       "recentNetEfficiency": 3.593,
       "awayNeutralGames": 12,
       "homeGames": 2,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.647,
@@ -4989,6 +5154,7 @@
       "recentNetEfficiency": -4.545,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.397,
@@ -5019,6 +5185,7 @@
       "recentNetEfficiency": 5.819,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.038,
@@ -5049,6 +5216,7 @@
       "recentNetEfficiency": -0.381,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.465,
@@ -5079,6 +5247,7 @@
       "recentNetEfficiency": 7.005,
       "awayNeutralGames": 13,
       "homeGames": 4,
+      "efficiencyGames": 17,
       "sampleReliability": 0.68,
       "components": {
         "adjustedOffense": 0.476,
@@ -5109,6 +5278,7 @@
       "recentNetEfficiency": 13.755,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.164,
@@ -5139,6 +5309,7 @@
       "recentNetEfficiency": 7.068,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.085,
@@ -5169,6 +5340,7 @@
       "recentNetEfficiency": -1.275,
       "awayNeutralGames": 2,
       "homeGames": 12,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.208,
@@ -5201,6 +5373,7 @@
       "recentNetEfficiency": 2.304,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.135,
@@ -5231,6 +5404,7 @@
       "recentNetEfficiency": -8.789,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.48,
@@ -5261,6 +5435,7 @@
       "recentNetEfficiency": 2.182,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.03,
@@ -5291,6 +5466,7 @@
       "recentNetEfficiency": -5.85,
       "awayNeutralGames": 5,
       "homeGames": 6,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.504,
@@ -5321,6 +5497,7 @@
       "recentNetEfficiency": -1.04,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.311,
@@ -5351,6 +5528,7 @@
       "recentNetEfficiency": 1.689,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.462,
@@ -5381,6 +5559,7 @@
       "recentNetEfficiency": -9.272,
       "awayNeutralGames": 11,
       "homeGames": 4,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.006,
@@ -5411,6 +5590,7 @@
       "recentNetEfficiency": -0.232,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.076,
@@ -5441,6 +5621,7 @@
       "recentNetEfficiency": 1.365,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.535,
@@ -5471,6 +5652,7 @@
       "recentNetEfficiency": 4.987,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.105,
@@ -5501,6 +5683,7 @@
       "recentNetEfficiency": -2.113,
       "awayNeutralGames": 5,
       "homeGames": 7,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.786,
@@ -5531,6 +5714,7 @@
       "recentNetEfficiency": -2.129,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.472,
@@ -5561,6 +5745,7 @@
       "recentNetEfficiency": -0.53,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.326,
@@ -5591,6 +5776,7 @@
       "recentNetEfficiency": 1.473,
       "awayNeutralGames": 5,
       "homeGames": 7,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.14,
@@ -5621,6 +5807,7 @@
       "recentNetEfficiency": -0.461,
       "awayNeutralGames": 10,
       "homeGames": 4,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.342,
@@ -5651,6 +5838,7 @@
       "recentNetEfficiency": 1.531,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.043,
@@ -5681,6 +5869,7 @@
       "recentNetEfficiency": -10.793,
       "awayNeutralGames": 9,
       "homeGames": 2,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.613,
@@ -5711,6 +5900,7 @@
       "recentNetEfficiency": -7.979,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.25,
@@ -5741,6 +5931,7 @@
       "recentNetEfficiency": -7.035,
       "awayNeutralGames": 7,
       "homeGames": 8,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.283,
@@ -5771,6 +5962,7 @@
       "recentNetEfficiency": 0.494,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.192,
@@ -5801,6 +5993,7 @@
       "recentNetEfficiency": -5.598,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.535,
@@ -5831,6 +6024,7 @@
       "recentNetEfficiency": -3.209,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.26,
@@ -5861,6 +6055,7 @@
       "recentNetEfficiency": -2.969,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.25,
@@ -5891,6 +6086,7 @@
       "recentNetEfficiency": 4.999,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.458,
@@ -5921,6 +6117,7 @@
       "recentNetEfficiency": -0.321,
       "awayNeutralGames": 11,
       "homeGames": 2,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.373,
@@ -5951,6 +6148,7 @@
       "recentNetEfficiency": -2.465,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.045,
@@ -5981,6 +6179,7 @@
       "recentNetEfficiency": -4.325,
       "awayNeutralGames": 5,
       "homeGames": 7,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.167,
@@ -6011,6 +6210,7 @@
       "recentNetEfficiency": -0.537,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.013,
@@ -6041,6 +6241,7 @@
       "recentNetEfficiency": -8.26,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.421,
@@ -6071,6 +6272,7 @@
       "recentNetEfficiency": -6.035,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.084,
@@ -6101,6 +6303,7 @@
       "recentNetEfficiency": -4.495,
       "awayNeutralGames": 13,
       "homeGames": 2,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.477,
@@ -6131,6 +6334,7 @@
       "recentNetEfficiency": -4.795,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.614,
@@ -6161,6 +6365,7 @@
       "recentNetEfficiency": -6.001,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.149,
@@ -6191,6 +6396,7 @@
       "recentNetEfficiency": -7.584,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.071,
@@ -6221,6 +6427,7 @@
       "recentNetEfficiency": -8.786,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.145,
@@ -6251,6 +6458,7 @@
       "recentNetEfficiency": -6.586,
       "awayNeutralGames": 6,
       "homeGames": 8,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.042,
@@ -6281,6 +6489,7 @@
       "recentNetEfficiency": -13.307,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.401,
@@ -6311,6 +6520,7 @@
       "recentNetEfficiency": 0.725,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.301,
@@ -6341,6 +6551,7 @@
       "recentNetEfficiency": 3.646,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.179,
@@ -6371,6 +6582,7 @@
       "recentNetEfficiency": -5.75,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.656,
@@ -6401,6 +6613,7 @@
       "recentNetEfficiency": -18.819,
       "awayNeutralGames": 13,
       "homeGames": 0,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.155,
@@ -6431,6 +6644,7 @@
       "recentNetEfficiency": -7.51,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.276,
@@ -6461,6 +6675,7 @@
       "recentNetEfficiency": 6.93,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.125,
@@ -6491,6 +6706,7 @@
       "recentNetEfficiency": -11.896,
       "awayNeutralGames": 9,
       "homeGames": 2,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.048,
@@ -6521,6 +6737,7 @@
       "recentNetEfficiency": -5.551,
       "awayNeutralGames": 12,
       "homeGames": 2,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.118,
@@ -6551,6 +6768,7 @@
       "recentNetEfficiency": -3.897,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.924,
@@ -6581,6 +6799,7 @@
       "recentNetEfficiency": -4.304,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.263,
@@ -6611,6 +6830,7 @@
       "recentNetEfficiency": -0.763,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.106,
@@ -6641,6 +6861,7 @@
       "recentNetEfficiency": -5.271,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.088,
@@ -6671,6 +6892,7 @@
       "recentNetEfficiency": -8.918,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.815,
@@ -6701,6 +6923,7 @@
       "recentNetEfficiency": -5.119,
       "awayNeutralGames": 5,
       "homeGames": 6,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.59,
@@ -6731,6 +6954,7 @@
       "recentNetEfficiency": -0.486,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.523,
@@ -6761,6 +6985,7 @@
       "recentNetEfficiency": -9.254,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.409,
@@ -6791,6 +7016,7 @@
       "recentNetEfficiency": -8.97,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.482,
@@ -6821,6 +7047,7 @@
       "recentNetEfficiency": -6.619,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.519,
@@ -6851,6 +7078,7 @@
       "recentNetEfficiency": -7.246,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.084,
@@ -6881,6 +7109,7 @@
       "recentNetEfficiency": -7.261,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.732,
@@ -6891,6 +7120,37 @@
       },
       "dataWarnings": [],
       "rank": 229
+    },
+    {
+      "team": "Missouri State Bears",
+      "record": "3-7",
+      "gamesPlayed": 10,
+      "teamQualityIndex": 47.45,
+      "adjustedOffensiveEfficiency": 98.232,
+      "adjustedDefensiveEfficiency": 104.355,
+      "adjustedNetEfficiency": -6.123,
+      "strengthOfSchedule": 5.187,
+      "strengthOfScheduleZ": 0.068,
+      "fourFactors": {
+        "effectiveFieldGoalPct": 46.9,
+        "turnoverRate": 19.3,
+        "offensiveReboundRate": 35.6,
+        "freeThrowRate": 0.365
+      },
+      "recentNetEfficiency": -15.855,
+      "awayNeutralGames": 5,
+      "homeGames": 5,
+      "efficiencyGames": 9,
+      "sampleReliability": 0.529,
+      "components": {
+        "adjustedOffense": -1.061,
+        "adjustedDefense": 0.2,
+        "fourFactors": -0.577,
+        "recentForm": -0.871,
+        "awayNeutral": -0.137
+      },
+      "dataWarnings": [],
+      "rank": 230
     },
     {
       "team": "UMass Lowell River Hawks",
@@ -6911,6 +7171,7 @@
       "recentNetEfficiency": -10.218,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.63,
@@ -6920,7 +7181,7 @@
         "awayNeutral": 0.468
       },
       "dataWarnings": [],
-      "rank": 230
+      "rank": 231
     },
     {
       "team": "South Dakota Coyotes",
@@ -6941,6 +7202,7 @@
       "recentNetEfficiency": -6.264,
       "awayNeutralGames": 7,
       "homeGames": 7,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.383,
@@ -6948,36 +7210,6 @@
         "fourFactors": -0.047,
         "recentForm": -0.318,
         "awayNeutral": -0.392
-      },
-      "dataWarnings": [],
-      "rank": 231
-    },
-    {
-      "team": "Missouri State Bears",
-      "record": "3-7",
-      "gamesPlayed": 10,
-      "teamQualityIndex": 47.32,
-      "adjustedOffensiveEfficiency": 98.232,
-      "adjustedDefensiveEfficiency": 104.355,
-      "adjustedNetEfficiency": -6.123,
-      "strengthOfSchedule": 5.187,
-      "strengthOfScheduleZ": 0.068,
-      "fourFactors": {
-        "effectiveFieldGoalPct": 46.9,
-        "turnoverRate": 19.3,
-        "offensiveReboundRate": 35.6,
-        "freeThrowRate": 0.365
-      },
-      "recentNetEfficiency": -15.855,
-      "awayNeutralGames": 5,
-      "homeGames": 5,
-      "sampleReliability": 0.556,
-      "components": {
-        "adjustedOffense": -1.061,
-        "adjustedDefense": 0.2,
-        "fourFactors": -0.577,
-        "recentForm": -0.871,
-        "awayNeutral": -0.137
       },
       "dataWarnings": [],
       "rank": 232
@@ -7001,6 +7233,7 @@
       "recentNetEfficiency": -8.387,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.538,
@@ -7031,6 +7264,7 @@
       "recentNetEfficiency": -11.237,
       "awayNeutralGames": 5,
       "homeGames": 8,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.698,
@@ -7061,6 +7295,7 @@
       "recentNetEfficiency": -17.33,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.261,
@@ -7091,6 +7326,7 @@
       "recentNetEfficiency": -5.823,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.609,
@@ -7121,6 +7357,7 @@
       "recentNetEfficiency": -13.715,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.252,
@@ -7151,6 +7388,7 @@
       "recentNetEfficiency": -10.095,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.237,
@@ -7181,6 +7419,7 @@
       "recentNetEfficiency": -9.431,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.464,
@@ -7211,6 +7450,7 @@
       "recentNetEfficiency": -1.514,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.019,
@@ -7241,6 +7481,7 @@
       "recentNetEfficiency": -1.936,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.657,
@@ -7271,6 +7512,7 @@
       "recentNetEfficiency": -10.822,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.5,
@@ -7301,6 +7543,7 @@
       "recentNetEfficiency": -6.44,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.656,
@@ -7331,6 +7574,7 @@
       "recentNetEfficiency": -5.016,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.606,
@@ -7361,6 +7605,7 @@
       "recentNetEfficiency": -13.577,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.434,
@@ -7391,6 +7636,7 @@
       "recentNetEfficiency": -4.018,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.021,
@@ -7421,6 +7667,7 @@
       "recentNetEfficiency": -1.448,
       "awayNeutralGames": 8,
       "homeGames": 7,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.865,
@@ -7451,6 +7698,7 @@
       "recentNetEfficiency": -5.033,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.614,
@@ -7481,6 +7729,7 @@
       "recentNetEfficiency": -5.983,
       "awayNeutralGames": 10,
       "homeGames": 4,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": 0.2,
@@ -7511,6 +7760,7 @@
       "recentNetEfficiency": -9.029,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": 0.101,
@@ -7541,6 +7791,7 @@
       "recentNetEfficiency": -16.366,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": 0.178,
@@ -7571,6 +7822,7 @@
       "recentNetEfficiency": -16.225,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.987,
@@ -7601,6 +7853,7 @@
       "recentNetEfficiency": -16.745,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.49,
@@ -7631,6 +7884,7 @@
       "recentNetEfficiency": -10.8,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.101,
@@ -7661,6 +7915,7 @@
       "recentNetEfficiency": -15.132,
       "awayNeutralGames": 11,
       "homeGames": 2,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.74,
@@ -7691,6 +7946,7 @@
       "recentNetEfficiency": -12.035,
       "awayNeutralGames": 6,
       "homeGames": 4,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -0.919,
@@ -7721,6 +7977,7 @@
       "recentNetEfficiency": -0.975,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.326,
@@ -7751,6 +8008,7 @@
       "recentNetEfficiency": -8.906,
       "awayNeutralGames": 9,
       "homeGames": 6,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.624,
@@ -7781,6 +8039,7 @@
       "recentNetEfficiency": -14.47,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.1,
@@ -7811,6 +8070,7 @@
       "recentNetEfficiency": -10.847,
       "awayNeutralGames": 11,
       "homeGames": 4,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": 0.317,
@@ -7841,6 +8101,7 @@
       "recentNetEfficiency": -1.433,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.607,
@@ -7871,6 +8132,7 @@
       "recentNetEfficiency": -8.6,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.855,
@@ -7901,6 +8163,7 @@
       "recentNetEfficiency": -5.953,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.126,
@@ -7931,6 +8194,7 @@
       "recentNetEfficiency": -0.836,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.352,
@@ -7961,6 +8225,7 @@
       "recentNetEfficiency": -7.69,
       "awayNeutralGames": 11,
       "homeGames": 1,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.779,
@@ -7991,6 +8256,7 @@
       "recentNetEfficiency": -11.549,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.038,
@@ -8021,6 +8287,7 @@
       "recentNetEfficiency": -11.157,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.413,
@@ -8051,6 +8318,7 @@
       "recentNetEfficiency": -12.056,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.167,
@@ -8081,6 +8349,7 @@
       "recentNetEfficiency": -20.021,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.268,
@@ -8111,6 +8380,7 @@
       "recentNetEfficiency": -21.818,
       "awayNeutralGames": 9,
       "homeGames": 5,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.54,
@@ -8141,6 +8411,7 @@
       "recentNetEfficiency": -6.008,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.906,
@@ -8171,6 +8442,7 @@
       "recentNetEfficiency": -1.036,
       "awayNeutralGames": 6,
       "homeGames": 7,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.95,
@@ -8201,6 +8473,7 @@
       "recentNetEfficiency": -2.204,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.194,
@@ -8231,6 +8504,7 @@
       "recentNetEfficiency": -13.761,
       "awayNeutralGames": 6,
       "homeGames": 5,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.786,
@@ -8261,6 +8535,7 @@
       "recentNetEfficiency": -14.565,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.958,
@@ -8291,6 +8566,7 @@
       "recentNetEfficiency": -22.213,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.419,
@@ -8321,6 +8597,7 @@
       "recentNetEfficiency": -20.512,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": 0.019,
@@ -8351,6 +8628,7 @@
       "recentNetEfficiency": -13.042,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.354,
@@ -8381,6 +8659,7 @@
       "recentNetEfficiency": -18.237,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.29,
@@ -8411,6 +8690,7 @@
       "recentNetEfficiency": -10.305,
       "awayNeutralGames": 9,
       "homeGames": 2,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.641,
@@ -8441,6 +8721,7 @@
       "recentNetEfficiency": -11.344,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.505,
@@ -8471,6 +8752,7 @@
       "recentNetEfficiency": -14.932,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.962,
@@ -8501,6 +8783,7 @@
       "recentNetEfficiency": -17.184,
       "awayNeutralGames": 6,
       "homeGames": 4,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -1.028,
@@ -8531,6 +8814,7 @@
       "recentNetEfficiency": -8.766,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.737,
@@ -8561,6 +8845,7 @@
       "recentNetEfficiency": -7.194,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.5,
@@ -8591,6 +8876,7 @@
       "recentNetEfficiency": -16.24,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.935,
@@ -8621,6 +8907,7 @@
       "recentNetEfficiency": -0.662,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.832,
@@ -8651,6 +8938,7 @@
       "recentNetEfficiency": -15.334,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.824,
@@ -8681,6 +8969,7 @@
       "recentNetEfficiency": -12.804,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.245,
@@ -8711,6 +9000,7 @@
       "recentNetEfficiency": -18.197,
       "awayNeutralGames": 9,
       "homeGames": 2,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.741,
@@ -8741,6 +9031,7 @@
       "recentNetEfficiency": -6.985,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.374,
@@ -8771,6 +9062,7 @@
       "recentNetEfficiency": -14.044,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.865,
@@ -8801,6 +9093,7 @@
       "recentNetEfficiency": -11.072,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.588,
@@ -8831,6 +9124,7 @@
       "recentNetEfficiency": -15.359,
       "awayNeutralGames": 11,
       "homeGames": 2,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.14,
@@ -8861,6 +9155,7 @@
       "recentNetEfficiency": -15.806,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.81,
@@ -8891,6 +9186,7 @@
       "recentNetEfficiency": -15.58,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.574,
@@ -8921,6 +9217,7 @@
       "recentNetEfficiency": -10.628,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.165,
@@ -8951,6 +9248,7 @@
       "recentNetEfficiency": -24.342,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.476,
@@ -8981,6 +9279,7 @@
       "recentNetEfficiency": -13.546,
       "awayNeutralGames": 11,
       "homeGames": 4,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.348,
@@ -9011,6 +9310,7 @@
       "recentNetEfficiency": -13.609,
       "awayNeutralGames": 13,
       "homeGames": 2,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.687,
@@ -9041,6 +9341,7 @@
       "recentNetEfficiency": -19.85,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.705,
@@ -9071,6 +9372,7 @@
       "recentNetEfficiency": -16.229,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.919,
@@ -9101,6 +9403,7 @@
       "recentNetEfficiency": -16.071,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.814,
@@ -9131,6 +9434,7 @@
       "recentNetEfficiency": -19.99,
       "awayNeutralGames": 12,
       "homeGames": 3,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -0.191,
@@ -9141,6 +9445,37 @@
       },
       "dataWarnings": [],
       "rank": 304
+    },
+    {
+      "team": "Lindenwood Lions",
+      "record": "2-10",
+      "gamesPlayed": 12,
+      "teamQualityIndex": 44.43,
+      "adjustedOffensiveEfficiency": 93.298,
+      "adjustedDefensiveEfficiency": 110.326,
+      "adjustedNetEfficiency": -17.027,
+      "strengthOfSchedule": 2.077,
+      "strengthOfScheduleZ": -0.398,
+      "fourFactors": {
+        "effectiveFieldGoalPct": 45.1,
+        "turnoverRate": 19.6,
+        "offensiveReboundRate": 31.8,
+        "freeThrowRate": 0.369
+      },
+      "recentNetEfficiency": -13.159,
+      "awayNeutralGames": 10,
+      "homeGames": 2,
+      "efficiencyGames": 11,
+      "sampleReliability": 0.579,
+      "components": {
+        "adjustedOffense": -1.495,
+        "adjustedDefense": -0.461,
+        "fourFactors": -1.072,
+        "recentForm": -0.715,
+        "awayNeutral": -0.896
+      },
+      "dataWarnings": [],
+      "rank": 305
     },
     {
       "team": "Western Illinois Leathernecks",
@@ -9161,6 +9496,7 @@
       "recentNetEfficiency": -22.982,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.263,
@@ -9170,7 +9506,7 @@
         "awayNeutral": -0.747
       },
       "dataWarnings": [],
-      "rank": 305
+      "rank": 306
     },
     {
       "team": "UTSA Roadrunners",
@@ -9191,6 +9527,7 @@
       "recentNetEfficiency": -23.493,
       "awayNeutralGames": 6,
       "homeGames": 6,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.542,
@@ -9200,7 +9537,7 @@
         "awayNeutral": -1.231
       },
       "dataWarnings": [],
-      "rank": 306
+      "rank": 307
     },
     {
       "team": "Bucknell Bison",
@@ -9221,6 +9558,7 @@
       "recentNetEfficiency": -10.73,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.165,
@@ -9230,7 +9568,7 @@
         "awayNeutral": -0.883
       },
       "dataWarnings": [],
-      "rank": 307
+      "rank": 308
     },
     {
       "team": "Gardner-Webb Runnin' Bulldogs",
@@ -9251,6 +9589,7 @@
       "recentNetEfficiency": -21.619,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.932,
@@ -9258,36 +9597,6 @@
         "fourFactors": -0.803,
         "recentForm": -1.203,
         "awayNeutral": -2.061
-      },
-      "dataWarnings": [],
-      "rank": 308
-    },
-    {
-      "team": "Lindenwood Lions",
-      "record": "2-10",
-      "gamesPlayed": 12,
-      "teamQualityIndex": 44.23,
-      "adjustedOffensiveEfficiency": 93.298,
-      "adjustedDefensiveEfficiency": 110.326,
-      "adjustedNetEfficiency": -17.027,
-      "strengthOfSchedule": 2.077,
-      "strengthOfScheduleZ": -0.398,
-      "fourFactors": {
-        "effectiveFieldGoalPct": 45.1,
-        "turnoverRate": 19.6,
-        "offensiveReboundRate": 31.8,
-        "freeThrowRate": 0.369
-      },
-      "recentNetEfficiency": -13.159,
-      "awayNeutralGames": 10,
-      "homeGames": 2,
-      "sampleReliability": 0.6,
-      "components": {
-        "adjustedOffense": -1.495,
-        "adjustedDefense": -0.461,
-        "fourFactors": -1.072,
-        "recentForm": -0.715,
-        "awayNeutral": -0.896
       },
       "dataWarnings": [],
       "rank": 309
@@ -9311,6 +9620,7 @@
       "recentNetEfficiency": -25.495,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.955,
@@ -9341,6 +9651,7 @@
       "recentNetEfficiency": -13.234,
       "awayNeutralGames": 11,
       "homeGames": 2,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.147,
@@ -9371,6 +9682,7 @@
       "recentNetEfficiency": -6.889,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.111,
@@ -9401,6 +9713,7 @@
       "recentNetEfficiency": -20.413,
       "awayNeutralGames": 8,
       "homeGames": 6,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1,
@@ -9431,6 +9744,7 @@
       "recentNetEfficiency": -13.417,
       "awayNeutralGames": 10,
       "homeGames": 4,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -0.765,
@@ -9461,6 +9775,7 @@
       "recentNetEfficiency": -18.603,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -0.824,
@@ -9491,6 +9806,7 @@
       "recentNetEfficiency": -28.527,
       "awayNeutralGames": 7,
       "homeGames": 3,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -1.041,
@@ -9521,6 +9837,7 @@
       "recentNetEfficiency": -12.088,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.061,
@@ -9551,6 +9868,7 @@
       "recentNetEfficiency": -21.427,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.597,
@@ -9581,6 +9899,7 @@
       "recentNetEfficiency": -13.467,
       "awayNeutralGames": 13,
       "homeGames": 0,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.204,
@@ -9611,6 +9930,7 @@
       "recentNetEfficiency": -2.979,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.138,
@@ -9641,6 +9961,7 @@
       "recentNetEfficiency": -26.725,
       "awayNeutralGames": 10,
       "homeGames": 2,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.131,
@@ -9671,6 +9992,7 @@
       "recentNetEfficiency": -28.852,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.26,
@@ -9701,6 +10023,7 @@
       "recentNetEfficiency": -12.14,
       "awayNeutralGames": 7,
       "homeGames": 4,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.806,
@@ -9731,6 +10054,7 @@
       "recentNetEfficiency": -17.494,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.8,
@@ -9761,6 +10085,7 @@
       "recentNetEfficiency": -21.326,
       "awayNeutralGames": 9,
       "homeGames": 3,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.419,
@@ -9791,6 +10116,7 @@
       "recentNetEfficiency": -15.245,
       "awayNeutralGames": 9,
       "homeGames": 2,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.52,
@@ -9821,6 +10147,7 @@
       "recentNetEfficiency": -27.573,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.422,
@@ -9851,6 +10178,7 @@
       "recentNetEfficiency": -21.14,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.061,
@@ -9881,6 +10209,7 @@
       "recentNetEfficiency": -23.915,
       "awayNeutralGames": 11,
       "homeGames": 3,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.563,
@@ -9911,6 +10240,7 @@
       "recentNetEfficiency": -18.987,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.214,
@@ -9941,6 +10271,7 @@
       "recentNetEfficiency": -19.718,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -0.245,
@@ -9971,6 +10302,7 @@
       "recentNetEfficiency": -17.363,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.37,
@@ -10001,6 +10333,7 @@
       "recentNetEfficiency": -25.273,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.024,
@@ -10031,6 +10364,7 @@
       "recentNetEfficiency": -15.543,
       "awayNeutralGames": 10,
       "homeGames": 4,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.553,
@@ -10061,6 +10395,7 @@
       "recentNetEfficiency": -25.447,
       "awayNeutralGames": 14,
       "homeGames": 2,
+      "efficiencyGames": 16,
       "sampleReliability": 0.667,
       "components": {
         "adjustedOffense": -0.984,
@@ -10091,6 +10426,7 @@
       "recentNetEfficiency": -20.126,
       "awayNeutralGames": 12,
       "homeGames": 2,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.068,
@@ -10121,6 +10457,7 @@
       "recentNetEfficiency": -39.168,
       "awayNeutralGames": 11,
       "homeGames": 0,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -0.712,
@@ -10151,6 +10488,7 @@
       "recentNetEfficiency": -21.071,
       "awayNeutralGames": 7,
       "homeGames": 5,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.168,
@@ -10181,6 +10519,7 @@
       "recentNetEfficiency": -24.3,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.647,
@@ -10211,6 +10550,7 @@
       "recentNetEfficiency": -11.635,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.49,
@@ -10241,6 +10581,7 @@
       "recentNetEfficiency": -20.911,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.311,
@@ -10271,6 +10612,7 @@
       "recentNetEfficiency": -21.237,
       "awayNeutralGames": 10,
       "homeGames": 1,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.764,
@@ -10301,6 +10643,7 @@
       "recentNetEfficiency": -23.899,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.633,
@@ -10331,6 +10674,7 @@
       "recentNetEfficiency": -30.128,
       "awayNeutralGames": 10,
       "homeGames": 5,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.806,
@@ -10361,6 +10705,7 @@
       "recentNetEfficiency": -44.501,
       "awayNeutralGames": 10,
       "homeGames": 0,
+      "efficiencyGames": 10,
       "sampleReliability": 0.556,
       "components": {
         "adjustedOffense": -1.107,
@@ -10391,6 +10736,7 @@
       "recentNetEfficiency": -24.932,
       "awayNeutralGames": 13,
       "homeGames": 2,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.608,
@@ -10421,6 +10767,7 @@
       "recentNetEfficiency": -19.005,
       "awayNeutralGames": 8,
       "homeGames": 3,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.239,
@@ -10451,6 +10798,7 @@
       "recentNetEfficiency": -21.717,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.644,
@@ -10481,6 +10829,7 @@
       "recentNetEfficiency": -15.046,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.681,
@@ -10511,6 +10860,7 @@
       "recentNetEfficiency": -39.304,
       "awayNeutralGames": 11,
       "homeGames": 1,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.428,
@@ -10541,6 +10891,7 @@
       "recentNetEfficiency": -23.083,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.567,
@@ -10571,6 +10922,7 @@
       "recentNetEfficiency": -22.744,
       "awayNeutralGames": 8,
       "homeGames": 5,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.143,
@@ -10601,6 +10953,7 @@
       "recentNetEfficiency": -11.089,
       "awayNeutralGames": 11,
       "homeGames": 4,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -1.861,
@@ -10631,6 +10984,7 @@
       "recentNetEfficiency": -33.876,
       "awayNeutralGames": 11,
       "homeGames": 0,
+      "efficiencyGames": 11,
       "sampleReliability": 0.579,
       "components": {
         "adjustedOffense": -1.457,
@@ -10661,6 +11015,7 @@
       "recentNetEfficiency": -30.169,
       "awayNeutralGames": 8,
       "homeGames": 4,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -1.759,
@@ -10691,6 +11046,7 @@
       "recentNetEfficiency": -40.06,
       "awayNeutralGames": 14,
       "homeGames": 0,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.601,
@@ -10721,6 +11077,7 @@
       "recentNetEfficiency": -20.395,
       "awayNeutralGames": 10,
       "homeGames": 4,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.863,
@@ -10751,6 +11108,7 @@
       "recentNetEfficiency": -46.03,
       "awayNeutralGames": 14,
       "homeGames": 0,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.261,
@@ -10781,6 +11139,7 @@
       "recentNetEfficiency": -26.097,
       "awayNeutralGames": 10,
       "homeGames": 3,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.398,
@@ -10811,6 +11170,7 @@
       "recentNetEfficiency": -39.537,
       "awayNeutralGames": 9,
       "homeGames": 4,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.718,
@@ -10841,6 +11201,7 @@
       "recentNetEfficiency": -30.114,
       "awayNeutralGames": 7,
       "homeGames": 6,
+      "efficiencyGames": 13,
       "sampleReliability": 0.619,
       "components": {
         "adjustedOffense": -1.731,
@@ -10871,6 +11232,7 @@
       "recentNetEfficiency": -44.316,
       "awayNeutralGames": 12,
       "homeGames": 0,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -2.262,
@@ -10901,6 +11263,7 @@
       "recentNetEfficiency": -56.218,
       "awayNeutralGames": 13,
       "homeGames": 1,
+      "efficiencyGames": 14,
       "sampleReliability": 0.636,
       "components": {
         "adjustedOffense": -1.523,
@@ -10931,6 +11294,7 @@
       "recentNetEfficiency": -43.151,
       "awayNeutralGames": 13,
       "homeGames": 2,
+      "efficiencyGames": 15,
       "sampleReliability": 0.652,
       "components": {
         "adjustedOffense": -2.456,
@@ -10961,6 +11325,7 @@
       "recentNetEfficiency": -59.87,
       "awayNeutralGames": 12,
       "homeGames": 0,
+      "efficiencyGames": 12,
       "sampleReliability": 0.6,
       "components": {
         "adjustedOffense": -2.478,
@@ -10977,7 +11342,7 @@
     "model": "CBB Model",
     "version": "1.1.0",
     "seasonEndingYear": 2027,
-    "generatedAt": "2027-01-01T17:49:14.564Z",
+    "generatedAt": "2027-01-01T18:05:01.669Z",
     "divisionITeamsInMembershipFile": 365,
     "completedOutcomesArchived": 2971,
     "teamGameRowsCollected": 5942,
