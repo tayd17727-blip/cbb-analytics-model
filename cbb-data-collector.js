@@ -305,7 +305,7 @@ async function main() {
     const summary = await cachedFetch(url, file, force ? 0 : 3 * 24 * 3600e3, force);
     return { event, summary };
   });
-  const summaryErrors = summaryResults.filter(x => x?.__error);
+
     const summaryErrors = summaryResults.filter(x => x?.__error);
   const summariesById = new Map(
     summaryResults
