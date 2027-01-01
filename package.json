@@ -1,0 +1,16 @@
+
+{
+  "name": "cbb-analytics-model",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent NCAA Division I basketball analytics and data collection model",
+  "main": "cbb-integrate.js",
+  "scripts": {
+    "collect": "node cbb-data-collector.js",
+    "integrate": "node cbb-integrate.js",
+    "start": "node cbb-integrate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
