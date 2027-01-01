@@ -1,0 +1,14 @@
+[
+  {
+    "date":"2026-11-10","team":"Team A","opponent":"Team B","location":"H",
+    "points":78,"opponentPoints":70,"fga":60,"fgm":29,"threeMade":8,"fta":18,
+    "orb":11,"opponentDrb":22,"turnovers":12,
+    "opponentFga":58,"opponentFta":15,"opponentOrb":8,"opponentTurnovers":14
+  },
+  {
+    "date":"2026-11-10","team":"Team B","opponent":"Team A","location":"A",
+    "points":70,"opponentPoints":78,"fga":58,"fgm":25,"threeMade":7,"fta":15,
+    "orb":8,"opponentDrb":22,"turnovers":14,
+    "opponentFga":60,"opponentFta":18,"opponentOrb":11,"opponentTurnovers":12
+  }
+]
