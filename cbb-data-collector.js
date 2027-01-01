@@ -306,16 +306,39 @@ async function main() {
     return { event, summary };
   });
   const summaryErrors = summaryResults.filter(x => x?.__error);
+    const summaryErrors = summaryResults.filter(x => x?.__error);
+  const summariesById = new Map(
+    summaryResults
+      .filter(x => x && !x.__error && x.event)
+      .map(x => [String(x.event.id), x.summary])
+  );
+
   const outcomes = [];
   const engine = [];
   const missingBoxscores = [];
-  for (const item of summaryResults) {
-    if (!item || item.__error) continue;
-    const teams = getEventTeams(item.event);
+  let gamesWithSummary = 0;
+
+  for (const event of finals) {
+    const teams = getEventTeams(event);
     if (!teams) continue;
-    const box = findBoxscoreTeams(item.summary, teamId(teams.home), teamId(teams.away));
-    if (!box.home || !box.away) missingBoxscores.push(String(item.event.id));
-    const outcome = makeOutcome(item.event, teams, box);
+
+    const summary = summariesById.get(String(event.id));
+    let box = { home: null, away: null };
+
+    if (summary) {
+      gamesWithSummary++;
+      box = findBoxscoreTeams(
+        summary,
+        teamId(teams.home),
+        teamId(teams.away)
+      );
+    }
+
+    if (!box.home || !box.away) {
+      missingBoxscores.push(String(event.id));
+    }
+
+    const outcome = makeOutcome(event, teams, box);
     outcomes.push(outcome);
     engine.push(...engineRows(outcome));
   }
@@ -335,7 +358,7 @@ async function main() {
     discoveredDivisionITeams: d1Teams.length,
     discoveredEvents: unique.size,
     completedGamesWithScores: finals.length,
-    gamesWithSummary: outcomes.length,
+    gamesWithSummary,
     gamesBetweenDiscoveredDivisionITeams: d1OutcomeCount,
     engineRows: engine.length,
     missingBoxscoreEventIds: missingBoxscores,
