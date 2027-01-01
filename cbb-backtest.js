@@ -1,0 +1,145 @@
+/**
+ * CBB walk-forward backtest.
+ * For each game date, ratings are rebuilt using only games completed before that date.
+ * No same-day or future results are used in a prediction.
+ */
+"use strict";
+const fs = require("node:fs/promises");
+const path = require("node:path");
+const { calculateTeamRatings } = require("./cbb-rating-engine");
+
+const args = process.argv.slice(2);
+const getArg = (key, fallback) => {
+  const i = args.indexOf("--" + key);
+  return i >= 0 && args[i + 1] ? args[i + 1] : fallback;
+};
+const season = Number(getArg("season", "2027"));
+const dir = path.resolve(getArg("data", "./cbb-data"));
+const minPriorGames = Number(getArg("min-games", "4"));
+const homeCourt = Number(getArg("home-court", "3"));
+
+const num = v => v === null || v === undefined || v === "" || !Number.isFinite(Number(v)) ? null : Number(v);
+const poss = r => {
+  const vals = [r.fga, r.fta, r.orb, r.turnovers, r.opponentFga, r.opponentFta, r.opponentOrb, r.opponentTurnovers].map(num);
+  if (vals.some(v => v === null)) return null;
+  return ((vals[0] + .44 * vals[1] - vals[2] + vals[3]) +
+    (vals[4] + .44 * vals[5] - vals[6] + vals[7])) / 2;
+};
+const mean = xs => xs.length ? xs.reduce((s, x) => s + x, 0) / xs.length : null;
+
+async function main() {
+  const [teamDoc, rows] = await Promise.all([
+    JSON.parse(await fs.readFile(path.join(dir, `division1-teams-${season}.json`), "utf8")),
+    JSON.parse(await fs.readFile(path.join(dir, `games-for-engine-${season}.json`), "utf8"))
+  ]);
+  const d1 = new Set((teamDoc.teams || []).map(t => String(t.id)));
+  const eligible = rows.filter(r => d1.has(String(r.teamId)) && d1.has(String(r.opponentId)));
+  const events = new Map();
+  for (const r of eligible) {
+    if (!r.sourceEventId || !r.date) continue;
+    if (!events.has(String(r.sourceEventId))) events.set(String(r.sourceEventId), []);
+    events.get(String(r.sourceEventId)).push(r);
+  }
+  const games = [...events.values()].map(pair => {
+    const home = pair.find(r => r.location === "H");
+    const away = pair.find(r => r.location === "A");
+    const neutral = pair.find(r => r.location === "N");
+    if (home && away) return { date: home.date.slice(0, 10), home, away, neutral: false };
+    if (neutral && pair.length >= 2) {
+      const other = pair.find(r => r.teamId !== neutral.teamId);
+      if (other) return { date: neutral.date.slice(0, 10), home: neutral, away: other, neutral: true };
+    }
+    return null;
+  }).filter(Boolean).sort((a, b) => a.date.localeCompare(b.date));
+
+  const dates = [...new Set(games.map(g => g.date))].sort();
+  const predictions = [];
+  const skipped = { insufficientHistory: 0, missingRatings: 0, unmatchedEvents: events.size - games.length };
+  for (const date of dates) {
+    const training = eligible.filter(r => String(r.date).slice(0, 10) < date);
+    if (!training.length) continue;
+    const report = calculateTeamRatings(training);
+    const ratingMap = new Map(report.ratings.map(r => [r.team, r]));
+    const teamHistory = new Map();
+    for (const r of training) {
+      if (!teamHistory.has(r.team)) teamHistory.set(r.team, []);
+      teamHistory.get(r.team).push(r);
+    }
+    const trainingPace = mean(training.map(poss).filter(v => v !== null && v > 0));
+    if (!trainingPace) continue;
+    for (const g of games.filter(x => x.date === date)) {
+      const h = g.home, a = g.away;
+      const hHist = teamHistory.get(h.team) || [];
+      const aHist = teamHistory.get(a.team) || [];
+      const hEff = hHist.filter(r => poss(r) !== null).length;
+      const aEff = aHist.filter(r => poss(r) !== null).length;
+      if (hEff < minPriorGames || aEff < minPriorGames) {
+        skipped.insufficientHistory++;
+        continue;
+      }
+      const hr = ratingMap.get(h.team), ar = ratingMap.get(a.team);
+      if (!hr || !ar || !Number.isFinite(hr.adjustedNetEfficiency) || !Number.isFinite(ar.adjustedNetEfficiency)) {
+        skipped.missingRatings++;
+        continue;
+      }
+      const actual = Number(h.points) - Number(h.opponentPoints);
+      const hca = g.neutral ? 0 : homeCourt;
+      const ratingPred = (hr.adjustedNetEfficiency - ar.adjustedNetEfficiency) * trainingPace / 100 + hca;
+      const hMargin = mean(hHist.map(r => Number(r.points) - Number(r.opponentPoints)));
+      const aMargin = mean(aHist.map(r => Number(r.points) - Number(r.opponentPoints)));
+      const hRel = hEff / (hEff + 8), aRel = aEff / (aEff + 8);
+      const baselinePred = (hMargin * hRel - aMargin * aRel) + hca;
+      predictions.push({
+        date, eventId: String(h.sourceEventId), homeTeam: h.team, awayTeam: a.team,
+        neutral: g.neutral, actualHomeMargin: actual,
+        ratingPredictedHomeMargin: Number(ratingPred.toFixed(2)),
+        baselinePredictedHomeMargin: Number(baselinePred.toFixed(2)),
+        ratingError: Number((ratingPred - actual).toFixed(2)),
+        baselineError: Number((baselinePred - actual).toFixed(2)),
+        ratingCorrect: (ratingPred === 0 ? 0 : Math.sign(ratingPred)) === (actual === 0 ? 0 : Math.sign(actual)),
+        baselineCorrect: (baselinePred === 0 ? 0 : Math.sign(baselinePred)) === (actual === 0 ? 0 : Math.sign(actual)),
+        priorHomeGames: hEff, priorAwayGames: aEff
+      });
+    }
+  }
+  const mae = key => mean(predictions.map(p => Math.abs(p[key])));
+  const rmse = key => Math.sqrt(mean(predictions.map(p => p[key] ** 2)) || 0);
+  const accuracy = key => predictions.length ? predictions.filter(p => p[key]).length / predictions.length : null;
+  const report = {
+    model: "CBB Walk-Forward Backtest",
+    version: "1.0.0",
+    seasonEndingYear: season,
+    generatedAt: new Date().toISOString(),
+    methodology: {
+      validation: "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
+      minimumPriorEfficiencyGamesPerTeam: minPriorGames,
+      homeCourtPoints: homeCourt,
+      neutralSiteHomeCourtPoints: 0,
+      ratingPrediction: "Pregame adjusted-net-efficiency difference multiplied by prior-season-to-date average possessions, plus home-court adjustment.",
+      baseline: "Pregame average scoring-margin difference, shrunk by games played, plus the same home-court adjustment.",
+      note: "Descriptive retrospective validation, not a guarantee of future accuracy."
+    },
+    coverage: {
+      eligibleTeamGameRows: eligible.length,
+      uniqueEvents: events.size,
+      matchedGames: games.length,
+      evaluatedGames: predictions.length,
+      skipped
+    },
+    performance: {
+      ratingMeanAbsoluteError: Number(mae("ratingError")?.toFixed(3) ?? null),
+      baselineMeanAbsoluteError: Number(mae("baselineError")?.toFixed(3) ?? null),
+      ratingRootMeanSquaredError: Number(rmse("ratingError").toFixed(3)),
+      baselineRootMeanSquaredError: Number(rmse("baselineError").toFixed(3)),
+      ratingWinnerAccuracy: Number((accuracy("ratingCorrect") * 100).toFixed(2)),
+      baselineWinnerAccuracy: Number((accuracy("baselineCorrect") * 100).toFixed(2))
+    },
+    predictions
+  };
+  const out = path.join(dir, `cbb-backtest-${season}.json`);
+  const tmp = out + ".tmp";
+  await fs.writeFile(tmp, JSON.stringify(report, null, 2));
+  await fs.rename(tmp, out);
+  console.log(JSON.stringify({ output: out, coverage: report.coverage, performance: report.performance }, null, 2));
+}
+main().catch(err => { console.error("Backtest failed:", err.stack || err.message); process.exitCode = 1; });
