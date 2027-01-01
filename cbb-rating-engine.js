@@ -107,7 +107,7 @@ function buildBase(teamGames) {
     const withPoss = sorted.filter(g => g.oe !== null && g.de !== null);
     result.set(team, {
       team, games: sorted, played: sorted.length,
-      wins: sorted.filter(g => g.points > g.opponentPoints).length,
+    efficiencyGames: withPoss.length,  wins: sorted.filter(g => g.points > g.opponentPoints).length,
       losses: sorted.filter(g => g.points < g.opponentPoints).length,
       rawOE: mean(withPoss.map(g => g.oe)),
       rawDE: mean(withPoss.map(g => g.de)),
