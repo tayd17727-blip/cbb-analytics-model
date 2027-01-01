@@ -1,6 +1,6 @@
 {
   "model": "CBB Historical Season Validation",
-  "generatedAt": "2027-01-01T19:05:31.442Z",
+  "generatedAt": "2027-01-01T19:32:28.233Z",
   "seasons": [
     {
       "seasonEndingYear": 2025,
@@ -24572,6 +24572,223 @@
         "baselineRootMeanSquaredError": 11.974,
         "ratingWinnerAccuracy": 70.63,
         "baselineWinnerAccuracy": 70.23
+      },
+      "experimentalFeaturePerformance": {
+        "methodology": "Experimental signals use only prior games. Dominance margins are opponent-strength adjusted using pregame ratings and venue-neutralized. Common-opponent margins compare only opponents both teams faced before the target game. Fixed blends are reported without tuning on the test season.",
+        "sharedPriorOpponentGames": 3652,
+        "meanSharedPriorOpponents": 4.87,
+        "candidates": {
+          "dominanceBlend15": {
+            "games": 4944,
+            "meanAbsoluteError": 9.179,
+            "rootMeanSquaredError": 11.683,
+            "winnerAccuracy": 70.73
+          },
+          "dominanceBlend30": {
+            "games": 4944,
+            "meanAbsoluteError": 9.152,
+            "rootMeanSquaredError": 11.645,
+            "winnerAccuracy": 70.89
+          },
+          "dominanceBlend45": {
+            "games": 4944,
+            "meanAbsoluteError": 9.133,
+            "rootMeanSquaredError": 11.619,
+            "winnerAccuracy": 70.97
+          },
+          "commonOpponentBlend15": {
+            "games": 3652,
+            "meanAbsoluteError": 8.98,
+            "rootMeanSquaredError": 11.335,
+            "winnerAccuracy": 70.15
+          },
+          "commonOpponentBlend30": {
+            "games": 3652,
+            "meanAbsoluteError": 9.105,
+            "rootMeanSquaredError": 11.48,
+            "winnerAccuracy": 69.93
+          },
+          "commonOpponentBlend45": {
+            "games": 3652,
+            "meanAbsoluteError": 9.303,
+            "rootMeanSquaredError": 11.734,
+            "winnerAccuracy": 69.58
+          },
+          "dominanceCommonBlend15": {
+            "games": 3652,
+            "meanAbsoluteError": 8.968,
+            "rootMeanSquaredError": 11.318,
+            "winnerAccuracy": 70.26
+          },
+          "dominanceCommonBlend25": {
+            "games": 3652,
+            "meanAbsoluteError": 9.04,
+            "rootMeanSquaredError": 11.398,
+            "winnerAccuracy": 70.04
+          }
+        },
+        "sameSampleComparisons": {
+          "dominanceBlend15": {
+            "candidate": {
+              "games": 4944,
+              "meanAbsoluteError": 9.18,
+              "rootMeanSquaredError": 11.68,
+              "winnerAccuracy": 70.73
+            },
+            "ratingOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.21,
+              "rootMeanSquaredError": 11.73,
+              "winnerAccuracy": 70.63
+            },
+            "baselineOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.36,
+              "rootMeanSquaredError": 11.97,
+              "winnerAccuracy": 70.17
+            }
+          },
+          "dominanceBlend30": {
+            "candidate": {
+              "games": 4944,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.64,
+              "winnerAccuracy": 70.89
+            },
+            "ratingOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.21,
+              "rootMeanSquaredError": 11.73,
+              "winnerAccuracy": 70.63
+            },
+            "baselineOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.36,
+              "rootMeanSquaredError": 11.97,
+              "winnerAccuracy": 70.17
+            }
+          },
+          "dominanceBlend45": {
+            "candidate": {
+              "games": 4944,
+              "meanAbsoluteError": 9.13,
+              "rootMeanSquaredError": 11.62,
+              "winnerAccuracy": 70.97
+            },
+            "ratingOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.21,
+              "rootMeanSquaredError": 11.73,
+              "winnerAccuracy": 70.63
+            },
+            "baselineOnSameSample": {
+              "games": 4944,
+              "meanAbsoluteError": 9.36,
+              "rootMeanSquaredError": 11.97,
+              "winnerAccuracy": 70.17
+            }
+          },
+          "commonOpponentBlend15": {
+            "candidate": {
+              "games": 3652,
+              "meanAbsoluteError": 8.98,
+              "rootMeanSquaredError": 11.33,
+              "winnerAccuracy": 70.15
+            },
+            "ratingOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 8.95,
+              "rootMeanSquaredError": 11.3,
+              "winnerAccuracy": 70.13
+            },
+            "baselineOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 9.03,
+              "rootMeanSquaredError": 11.47,
+              "winnerAccuracy": 69.36
+            }
+          },
+          "commonOpponentBlend30": {
+            "candidate": {
+              "games": 3652,
+              "meanAbsoluteError": 9.11,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 69.93
+            },
+            "ratingOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 8.95,
+              "rootMeanSquaredError": 11.3,
+              "winnerAccuracy": 70.13
+            },
+            "baselineOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 9.03,
+              "rootMeanSquaredError": 11.47,
+              "winnerAccuracy": 69.36
+            }
+          },
+          "commonOpponentBlend45": {
+            "candidate": {
+              "games": 3652,
+              "meanAbsoluteError": 9.3,
+              "rootMeanSquaredError": 11.73,
+              "winnerAccuracy": 69.58
+            },
+            "ratingOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 8.95,
+              "rootMeanSquaredError": 11.3,
+              "winnerAccuracy": 70.13
+            },
+            "baselineOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 9.03,
+              "rootMeanSquaredError": 11.47,
+              "winnerAccuracy": 69.36
+            }
+          },
+          "dominanceCommonBlend15": {
+            "candidate": {
+              "games": 3652,
+              "meanAbsoluteError": 8.97,
+              "rootMeanSquaredError": 11.32,
+              "winnerAccuracy": 70.26
+            },
+            "ratingOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 8.95,
+              "rootMeanSquaredError": 11.3,
+              "winnerAccuracy": 70.13
+            },
+            "baselineOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 9.03,
+              "rootMeanSquaredError": 11.47,
+              "winnerAccuracy": 69.36
+            }
+          },
+          "dominanceCommonBlend25": {
+            "candidate": {
+              "games": 3652,
+              "meanAbsoluteError": 9.04,
+              "rootMeanSquaredError": 11.4,
+              "winnerAccuracy": 70.04
+            },
+            "ratingOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 8.95,
+              "rootMeanSquaredError": 11.3,
+              "winnerAccuracy": 70.13
+            },
+            "baselineOnSameSample": {
+              "games": 3652,
+              "meanAbsoluteError": 9.03,
+              "rootMeanSquaredError": 11.47,
+              "winnerAccuracy": 69.36
+            }
+          }
+        }
       },
       "modelMethodology": {
         "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
@@ -49174,6 +49391,223 @@
         "ratingWinnerAccuracy": 69.61,
         "baselineWinnerAccuracy": 69.29
       },
+      "experimentalFeaturePerformance": {
+        "methodology": "Experimental signals use only prior games. Dominance margins are opponent-strength adjusted using pregame ratings and venue-neutralized. Common-opponent margins compare only opponents both teams faced before the target game. Fixed blends are reported without tuning on the test season.",
+        "sharedPriorOpponentGames": 3676,
+        "meanSharedPriorOpponents": 4.84,
+        "candidates": {
+          "dominanceBlend15": {
+            "games": 4943,
+            "meanAbsoluteError": 9.385,
+            "rootMeanSquaredError": 11.815,
+            "winnerAccuracy": 69.73
+          },
+          "dominanceBlend30": {
+            "games": 4943,
+            "meanAbsoluteError": 9.355,
+            "rootMeanSquaredError": 11.777,
+            "winnerAccuracy": 69.59
+          },
+          "dominanceBlend45": {
+            "games": 4943,
+            "meanAbsoluteError": 9.332,
+            "rootMeanSquaredError": 11.749,
+            "winnerAccuracy": 69.53
+          },
+          "commonOpponentBlend15": {
+            "games": 3676,
+            "meanAbsoluteError": 9.156,
+            "rootMeanSquaredError": 11.501,
+            "winnerAccuracy": 67.95
+          },
+          "commonOpponentBlend30": {
+            "games": 3676,
+            "meanAbsoluteError": 9.259,
+            "rootMeanSquaredError": 11.634,
+            "winnerAccuracy": 68.01
+          },
+          "commonOpponentBlend45": {
+            "games": 3676,
+            "meanAbsoluteError": 9.441,
+            "rootMeanSquaredError": 11.878,
+            "winnerAccuracy": 67.71
+          },
+          "dominanceCommonBlend15": {
+            "games": 3676,
+            "meanAbsoluteError": 9.142,
+            "rootMeanSquaredError": 11.482,
+            "winnerAccuracy": 67.98
+          },
+          "dominanceCommonBlend25": {
+            "games": 3676,
+            "meanAbsoluteError": 9.197,
+            "rootMeanSquaredError": 11.553,
+            "winnerAccuracy": 67.82
+          }
+        },
+        "sameSampleComparisons": {
+          "dominanceBlend15": {
+            "candidate": {
+              "games": 4943,
+              "meanAbsoluteError": 9.39,
+              "rootMeanSquaredError": 11.82,
+              "winnerAccuracy": 69.73
+            },
+            "ratingOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.42,
+              "rootMeanSquaredError": 11.86,
+              "winnerAccuracy": 69.57
+            },
+            "baselineOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.48,
+              "rootMeanSquaredError": 12.13,
+              "winnerAccuracy": 69.29
+            }
+          },
+          "dominanceBlend30": {
+            "candidate": {
+              "games": 4943,
+              "meanAbsoluteError": 9.36,
+              "rootMeanSquaredError": 11.78,
+              "winnerAccuracy": 69.59
+            },
+            "ratingOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.42,
+              "rootMeanSquaredError": 11.86,
+              "winnerAccuracy": 69.57
+            },
+            "baselineOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.48,
+              "rootMeanSquaredError": 12.13,
+              "winnerAccuracy": 69.29
+            }
+          },
+          "dominanceBlend45": {
+            "candidate": {
+              "games": 4943,
+              "meanAbsoluteError": 9.33,
+              "rootMeanSquaredError": 11.75,
+              "winnerAccuracy": 69.53
+            },
+            "ratingOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.42,
+              "rootMeanSquaredError": 11.86,
+              "winnerAccuracy": 69.57
+            },
+            "baselineOnSameSample": {
+              "games": 4943,
+              "meanAbsoluteError": 9.48,
+              "rootMeanSquaredError": 12.13,
+              "winnerAccuracy": 69.29
+            }
+          },
+          "commonOpponentBlend15": {
+            "candidate": {
+              "games": 3676,
+              "meanAbsoluteError": 9.16,
+              "rootMeanSquaredError": 11.5,
+              "winnerAccuracy": 67.95
+            },
+            "ratingOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.68
+            },
+            "baselineOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.07,
+              "rootMeanSquaredError": 11.56,
+              "winnerAccuracy": 67.87
+            }
+          },
+          "commonOpponentBlend30": {
+            "candidate": {
+              "games": 3676,
+              "meanAbsoluteError": 9.26,
+              "rootMeanSquaredError": 11.63,
+              "winnerAccuracy": 68.01
+            },
+            "ratingOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.68
+            },
+            "baselineOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.07,
+              "rootMeanSquaredError": 11.56,
+              "winnerAccuracy": 67.87
+            }
+          },
+          "commonOpponentBlend45": {
+            "candidate": {
+              "games": 3676,
+              "meanAbsoluteError": 9.44,
+              "rootMeanSquaredError": 11.88,
+              "winnerAccuracy": 67.71
+            },
+            "ratingOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.68
+            },
+            "baselineOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.07,
+              "rootMeanSquaredError": 11.56,
+              "winnerAccuracy": 67.87
+            }
+          },
+          "dominanceCommonBlend15": {
+            "candidate": {
+              "games": 3676,
+              "meanAbsoluteError": 9.14,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.98
+            },
+            "ratingOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.68
+            },
+            "baselineOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.07,
+              "rootMeanSquaredError": 11.56,
+              "winnerAccuracy": 67.87
+            }
+          },
+          "dominanceCommonBlend25": {
+            "candidate": {
+              "games": 3676,
+              "meanAbsoluteError": 9.2,
+              "rootMeanSquaredError": 11.55,
+              "winnerAccuracy": 67.82
+            },
+            "ratingOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.15,
+              "rootMeanSquaredError": 11.48,
+              "winnerAccuracy": 67.68
+            },
+            "baselineOnSameSample": {
+              "games": 3676,
+              "meanAbsoluteError": 9.07,
+              "rootMeanSquaredError": 11.56,
+              "winnerAccuracy": 67.87
+            }
+          }
+        }
+      },
       "modelMethodology": {
         "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
         "minimumPriorEfficiencyGamesPerTeam": 4,
@@ -73726,6 +74160,223 @@
         "baselineRootMeanSquaredError": 13.917,
         "ratingWinnerAccuracy": 74.11,
         "baselineWinnerAccuracy": 72.9
+      },
+      "experimentalFeaturePerformance": {
+        "methodology": "Experimental signals use only prior games. Dominance margins are opponent-strength adjusted using pregame ratings and venue-neutralized. Common-opponent margins compare only opponents both teams faced before the target game. Fixed blends are reported without tuning on the test season.",
+        "sharedPriorOpponentGames": 515,
+        "meanSharedPriorOpponents": 0.44,
+        "candidates": {
+          "dominanceBlend15": {
+            "games": 1572,
+            "meanAbsoluteError": 10.414,
+            "rootMeanSquaredError": 12.981,
+            "winnerAccuracy": 74.3
+          },
+          "dominanceBlend30": {
+            "games": 1572,
+            "meanAbsoluteError": 10.321,
+            "rootMeanSquaredError": 12.865,
+            "winnerAccuracy": 74.05
+          },
+          "dominanceBlend45": {
+            "games": 1572,
+            "meanAbsoluteError": 10.25,
+            "rootMeanSquaredError": 12.785,
+            "winnerAccuracy": 73.85
+          },
+          "commonOpponentBlend15": {
+            "games": 515,
+            "meanAbsoluteError": 9.948,
+            "rootMeanSquaredError": 12.634,
+            "winnerAccuracy": 72.43
+          },
+          "commonOpponentBlend30": {
+            "games": 515,
+            "meanAbsoluteError": 10.242,
+            "rootMeanSquaredError": 13.029,
+            "winnerAccuracy": 72.82
+          },
+          "commonOpponentBlend45": {
+            "games": 515,
+            "meanAbsoluteError": 10.81,
+            "rootMeanSquaredError": 13.742,
+            "winnerAccuracy": 71.84
+          },
+          "dominanceCommonBlend15": {
+            "games": 515,
+            "meanAbsoluteError": 9.858,
+            "rootMeanSquaredError": 12.529,
+            "winnerAccuracy": 73.01
+          },
+          "dominanceCommonBlend25": {
+            "games": 515,
+            "meanAbsoluteError": 9.958,
+            "rootMeanSquaredError": 12.718,
+            "winnerAccuracy": 73.01
+          }
+        },
+        "sameSampleComparisons": {
+          "dominanceBlend15": {
+            "candidate": {
+              "games": 1572,
+              "meanAbsoluteError": 10.41,
+              "rootMeanSquaredError": 12.98,
+              "winnerAccuracy": 74.3
+            },
+            "ratingOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.52,
+              "rootMeanSquaredError": 13.13,
+              "winnerAccuracy": 74.11
+            },
+            "baselineOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.98,
+              "rootMeanSquaredError": 13.92,
+              "winnerAccuracy": 72.84
+            }
+          },
+          "dominanceBlend30": {
+            "candidate": {
+              "games": 1572,
+              "meanAbsoluteError": 10.32,
+              "rootMeanSquaredError": 12.86,
+              "winnerAccuracy": 74.05
+            },
+            "ratingOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.52,
+              "rootMeanSquaredError": 13.13,
+              "winnerAccuracy": 74.11
+            },
+            "baselineOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.98,
+              "rootMeanSquaredError": 13.92,
+              "winnerAccuracy": 72.84
+            }
+          },
+          "dominanceBlend45": {
+            "candidate": {
+              "games": 1572,
+              "meanAbsoluteError": 10.25,
+              "rootMeanSquaredError": 12.79,
+              "winnerAccuracy": 73.85
+            },
+            "ratingOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.52,
+              "rootMeanSquaredError": 13.13,
+              "winnerAccuracy": 74.11
+            },
+            "baselineOnSameSample": {
+              "games": 1572,
+              "meanAbsoluteError": 10.98,
+              "rootMeanSquaredError": 13.92,
+              "winnerAccuracy": 72.84
+            }
+          },
+          "commonOpponentBlend15": {
+            "candidate": {
+              "games": 515,
+              "meanAbsoluteError": 9.95,
+              "rootMeanSquaredError": 12.63,
+              "winnerAccuracy": 72.43
+            },
+            "ratingOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 9.97,
+              "rootMeanSquaredError": 12.59,
+              "winnerAccuracy": 73.2
+            },
+            "baselineOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 10.39,
+              "rootMeanSquaredError": 13.32,
+              "winnerAccuracy": 72.62
+            }
+          },
+          "commonOpponentBlend30": {
+            "candidate": {
+              "games": 515,
+              "meanAbsoluteError": 10.24,
+              "rootMeanSquaredError": 13.03,
+              "winnerAccuracy": 72.82
+            },
+            "ratingOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 9.97,
+              "rootMeanSquaredError": 12.59,
+              "winnerAccuracy": 73.2
+            },
+            "baselineOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 10.39,
+              "rootMeanSquaredError": 13.32,
+              "winnerAccuracy": 72.62
+            }
+          },
+          "commonOpponentBlend45": {
+            "candidate": {
+              "games": 515,
+              "meanAbsoluteError": 10.81,
+              "rootMeanSquaredError": 13.74,
+              "winnerAccuracy": 71.84
+            },
+            "ratingOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 9.97,
+              "rootMeanSquaredError": 12.59,
+              "winnerAccuracy": 73.2
+            },
+            "baselineOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 10.39,
+              "rootMeanSquaredError": 13.32,
+              "winnerAccuracy": 72.62
+            }
+          },
+          "dominanceCommonBlend15": {
+            "candidate": {
+              "games": 515,
+              "meanAbsoluteError": 9.86,
+              "rootMeanSquaredError": 12.53,
+              "winnerAccuracy": 73.01
+            },
+            "ratingOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 9.97,
+              "rootMeanSquaredError": 12.59,
+              "winnerAccuracy": 73.2
+            },
+            "baselineOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 10.39,
+              "rootMeanSquaredError": 13.32,
+              "winnerAccuracy": 72.62
+            }
+          },
+          "dominanceCommonBlend25": {
+            "candidate": {
+              "games": 515,
+              "meanAbsoluteError": 9.96,
+              "rootMeanSquaredError": 12.72,
+              "winnerAccuracy": 73.01
+            },
+            "ratingOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 9.97,
+              "rootMeanSquaredError": 12.59,
+              "winnerAccuracy": 73.2
+            },
+            "baselineOnSameSample": {
+              "games": 515,
+              "meanAbsoluteError": 10.39,
+              "rootMeanSquaredError": 13.32,
+              "winnerAccuracy": 72.62
+            }
+          }
+        }
       },
       "modelMethodology": {
         "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
