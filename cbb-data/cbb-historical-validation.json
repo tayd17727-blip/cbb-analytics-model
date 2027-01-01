@@ -1,0 +1,1499 @@
+{
+  "model": "CBB Historical Season Validation",
+  "generatedAt": "2027-01-01T18:44:31.033Z",
+  "seasons": [
+    {
+      "seasonEndingYear": 2025,
+      "coverage": {
+        "divisionITeams": 364,
+        "completedD1Games": 5764,
+        "teamsWithResults": 364,
+        "walkForward": {
+          "eligibleTeamGameRows": 11528,
+          "uniqueEvents": 5764,
+          "matchedGames": 5764,
+          "evaluatedGames": 4944,
+          "skipped": {
+            "insufficientHistory": 808,
+            "missingRatings": 0,
+            "unmatchedEvents": 0
+          }
+        }
+      },
+      "seasonDominance": {
+        "averageTeamMargin": -0.324,
+        "medianTeamAvgMargin": -0.11,
+        "top15": [
+          {
+            "team": "Duke Blue Devils",
+            "games": 39,
+            "avgMargin": 20.46,
+            "medianMargin": 21,
+            "wins10": 29,
+            "wins20": 22,
+            "wins30": 10,
+            "losses20": 0
+          },
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 16.49,
+            "medianMargin": 16,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Florida Gators",
+            "games": 40,
+            "avgMargin": 15.18,
+            "medianMargin": 16,
+            "wins10": 26,
+            "wins20": 14,
+            "wins30": 5,
+            "losses20": 1
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 40,
+            "avgMargin": 15,
+            "medianMargin": 11,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "UC San Diego Tritons",
+            "games": 33,
+            "avgMargin": 14.55,
+            "medianMargin": 14,
+            "wins10": 21,
+            "wins20": 11,
+            "wins30": 4,
+            "losses20": 0
+          },
+          {
+            "team": "Maryland Terrapins",
+            "games": 36,
+            "avgMargin": 13.92,
+            "medianMargin": 9,
+            "wins10": 17,
+            "wins20": 13,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Auburn Tigers",
+            "games": 38,
+            "avgMargin": 13.55,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "VCU Rams",
+            "games": 34,
+            "avgMargin": 13.15,
+            "medianMargin": 16,
+            "wins10": 19,
+            "wins20": 10,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "St. John's Red Storm",
+            "games": 36,
+            "avgMargin": 12.69,
+            "medianMargin": 13,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 2,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Tech Red Raiders",
+            "games": 37,
+            "avgMargin": 12.43,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 35,
+            "avgMargin": 12,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Saint Mary's Gaels",
+            "games": 34,
+            "avgMargin": 10.97,
+            "medianMargin": 10,
+            "wins10": 17,
+            "wins20": 8,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "Tennessee Volunteers",
+            "games": 38,
+            "avgMargin": 10.95,
+            "medianMargin": 12,
+            "wins10": 21,
+            "wins20": 9,
+            "wins30": 4,
+            "losses20": 1
+          },
+          {
+            "team": "Michigan State Spartans",
+            "games": 37,
+            "avgMargin": 10.54,
+            "medianMargin": 9,
+            "wins10": 18,
+            "wins20": 6,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "High Point Panthers",
+            "games": 33,
+            "avgMargin": 10.48,
+            "medianMargin": 9,
+            "wins10": 16,
+            "wins20": 8,
+            "wins30": 2,
+            "losses20": 0
+          }
+        ],
+        "most20PointWins": [
+          {
+            "team": "Duke Blue Devils",
+            "games": 39,
+            "avgMargin": 20.46,
+            "medianMargin": 21,
+            "wins10": 29,
+            "wins20": 22,
+            "wins30": 10,
+            "losses20": 0
+          },
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 16.49,
+            "medianMargin": 16,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Florida Gators",
+            "games": 40,
+            "avgMargin": 15.18,
+            "medianMargin": 16,
+            "wins10": 26,
+            "wins20": 14,
+            "wins30": 5,
+            "losses20": 1
+          },
+          {
+            "team": "Maryland Terrapins",
+            "games": 36,
+            "avgMargin": 13.92,
+            "medianMargin": 9,
+            "wins10": 17,
+            "wins20": 13,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 40,
+            "avgMargin": 15,
+            "medianMargin": 11,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "St. John's Red Storm",
+            "games": 36,
+            "avgMargin": 12.69,
+            "medianMargin": 13,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 2,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 35,
+            "avgMargin": 12,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "UC San Diego Tritons",
+            "games": 33,
+            "avgMargin": 14.55,
+            "medianMargin": 14,
+            "wins10": 21,
+            "wins20": 11,
+            "wins30": 4,
+            "losses20": 0
+          },
+          {
+            "team": "Auburn Tigers",
+            "games": 38,
+            "avgMargin": 13.55,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Tech Red Raiders",
+            "games": 37,
+            "avgMargin": 12.43,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "UCLA Bruins",
+            "games": 34,
+            "avgMargin": 8.97,
+            "medianMargin": 4,
+            "wins10": 13,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 35,
+            "avgMargin": 8.8,
+            "medianMargin": 8,
+            "wins10": 15,
+            "wins20": 11,
+            "wins30": 7,
+            "losses20": 4
+          },
+          {
+            "team": "SMU Mustangs",
+            "games": 35,
+            "avgMargin": 8.63,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 11,
+            "wins30": 3,
+            "losses20": 2
+          },
+          {
+            "team": "VCU Rams",
+            "games": 34,
+            "avgMargin": 13.15,
+            "medianMargin": 16,
+            "wins10": 19,
+            "wins20": 10,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "Alabama Crimson Tide",
+            "games": 37,
+            "avgMargin": 9.41,
+            "medianMargin": 8,
+            "wins10": 15,
+            "wins20": 10,
+            "wins30": 2,
+            "losses20": 2
+          }
+        ],
+        "most30PointWins": [
+          {
+            "team": "Duke Blue Devils",
+            "games": 39,
+            "avgMargin": 20.46,
+            "medianMargin": 21,
+            "wins10": 29,
+            "wins20": 22,
+            "wins30": 10,
+            "losses20": 0
+          },
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 16.49,
+            "medianMargin": 16,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 40,
+            "avgMargin": 15,
+            "medianMargin": 11,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Maryland Terrapins",
+            "games": 36,
+            "avgMargin": 13.92,
+            "medianMargin": 9,
+            "wins10": 17,
+            "wins20": 13,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 35,
+            "avgMargin": 8.8,
+            "medianMargin": 8,
+            "wins10": 15,
+            "wins20": 11,
+            "wins30": 7,
+            "losses20": 4
+          },
+          {
+            "team": "Auburn Tigers",
+            "games": 38,
+            "avgMargin": 13.55,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Tech Red Raiders",
+            "games": 37,
+            "avgMargin": 12.43,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "UConn Huskies",
+            "games": 35,
+            "avgMargin": 9,
+            "medianMargin": 6,
+            "wins10": 12,
+            "wins20": 6,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Santa Clara Broncos",
+            "games": 34,
+            "avgMargin": 8.97,
+            "medianMargin": 7,
+            "wins10": 16,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 1
+          },
+          {
+            "team": "UCLA Bruins",
+            "games": 34,
+            "avgMargin": 8.97,
+            "medianMargin": 4,
+            "wins10": 13,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Longhorns",
+            "games": 35,
+            "avgMargin": 5.86,
+            "medianMargin": 4,
+            "wins10": 9,
+            "wins20": 9,
+            "wins30": 6,
+            "losses20": 3
+          },
+          {
+            "team": "Utah Utes",
+            "games": 33,
+            "avgMargin": 2.94,
+            "medianMargin": -2,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 6,
+            "losses20": 4
+          },
+          {
+            "team": "Florida Gators",
+            "games": 40,
+            "avgMargin": 15.18,
+            "medianMargin": 16,
+            "wins10": 26,
+            "wins20": 14,
+            "wins30": 5,
+            "losses20": 1
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 35,
+            "avgMargin": 12,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Arizona Wildcats",
+            "games": 37,
+            "avgMargin": 9.22,
+            "medianMargin": 9,
+            "wins10": 16,
+            "wins20": 7,
+            "wins30": 5,
+            "losses20": 0
+          }
+        ]
+      },
+      "walkForwardPerformance": {
+        "ratingMeanAbsoluteError": 9.214,
+        "baselineMeanAbsoluteError": 9.356,
+        "ratingRootMeanSquaredError": 11.733,
+        "baselineRootMeanSquaredError": 11.974,
+        "ratingWinnerAccuracy": 70.63,
+        "baselineWinnerAccuracy": 70.23
+      },
+      "modelMethodology": {
+        "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
+        "minimumPriorEfficiencyGamesPerTeam": 4,
+        "homeCourtPoints": 3,
+        "neutralSiteHomeCourtPoints": 0,
+        "ratingPrediction": "Pregame adjusted-net-efficiency difference multiplied by prior-season-to-date average possessions, plus home-court adjustment.",
+        "baseline": "Pregame average scoring-margin difference, shrunk by games played, plus the same home-court adjustment.",
+        "note": "Descriptive retrospective validation, not a guarantee of future accuracy."
+      }
+    },
+    {
+      "seasonEndingYear": 2026,
+      "coverage": {
+        "divisionITeams": 365,
+        "completedD1Games": 5752,
+        "teamsWithResults": 365,
+        "walkForward": {
+          "eligibleTeamGameRows": 11504,
+          "uniqueEvents": 5752,
+          "matchedGames": 5752,
+          "evaluatedGames": 4943,
+          "skipped": {
+            "insufficientHistory": 798,
+            "missingRatings": 0,
+            "unmatchedEvents": 0
+          }
+        }
+      },
+      "seasonDominance": {
+        "averageTeamMargin": -0.327,
+        "medianTeamAvgMargin": -0.2,
+        "top15": [
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 18.11,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 16,
+            "wins30": 9,
+            "losses20": 1
+          },
+          {
+            "team": "Duke Blue Devils",
+            "games": 38,
+            "avgMargin": 18,
+            "medianMargin": 15,
+            "wins10": 24,
+            "wins20": 14,
+            "wins30": 9,
+            "losses20": 0
+          },
+          {
+            "team": "Michigan Wolverines",
+            "games": 40,
+            "avgMargin": 17.82,
+            "medianMargin": 14,
+            "wins10": 29,
+            "wins20": 16,
+            "wins30": 11,
+            "losses20": 0
+          },
+          {
+            "team": "Arizona Wildcats",
+            "games": 39,
+            "avgMargin": 16.77,
+            "medianMargin": 16,
+            "wins10": 25,
+            "wins20": 18,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 37,
+            "avgMargin": 16.35,
+            "medianMargin": 18,
+            "wins10": 25,
+            "wins20": 17,
+            "wins30": 11,
+            "losses20": 1
+          },
+          {
+            "team": "Florida Gators",
+            "games": 35,
+            "avgMargin": 15.6,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Saint Louis Billikens",
+            "games": 34,
+            "avgMargin": 14.88,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 6,
+            "losses20": 2
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 37,
+            "avgMargin": 14.54,
+            "medianMargin": 13,
+            "wins10": 21,
+            "wins20": 13,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 37,
+            "avgMargin": 14.46,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "High Point Panthers",
+            "games": 33,
+            "avgMargin": 13.61,
+            "medianMargin": 12,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "Louisville Cardinals",
+            "games": 35,
+            "avgMargin": 11.74,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 2
+          },
+          {
+            "team": "Virginia Cavaliers",
+            "games": 36,
+            "avgMargin": 11.61,
+            "medianMargin": 9,
+            "wins10": 17,
+            "wins20": 11,
+            "wins30": 3,
+            "losses20": 1
+          },
+          {
+            "team": "Saint Mary's Gaels",
+            "games": 32,
+            "avgMargin": 11.53,
+            "medianMargin": 13,
+            "wins10": 19,
+            "wins20": 10,
+            "wins30": 3,
+            "losses20": 1
+          },
+          {
+            "team": "UConn Huskies",
+            "games": 40,
+            "avgMargin": 11.4,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 10,
+            "wins30": 3,
+            "losses20": 1
+          },
+          {
+            "team": "Akron Zips",
+            "games": 33,
+            "avgMargin": 11.39,
+            "medianMargin": 13,
+            "wins10": 22,
+            "wins20": 9,
+            "wins30": 3,
+            "losses20": 1
+          }
+        ],
+        "most20PointWins": [
+          {
+            "team": "Arizona Wildcats",
+            "games": 39,
+            "avgMargin": 16.77,
+            "medianMargin": 16,
+            "wins10": 25,
+            "wins20": 18,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 37,
+            "avgMargin": 16.35,
+            "medianMargin": 18,
+            "wins10": 25,
+            "wins20": 17,
+            "wins30": 11,
+            "losses20": 1
+          },
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 18.11,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 16,
+            "wins30": 9,
+            "losses20": 1
+          },
+          {
+            "team": "Michigan Wolverines",
+            "games": 40,
+            "avgMargin": 17.82,
+            "medianMargin": 14,
+            "wins10": 29,
+            "wins20": 16,
+            "wins30": 11,
+            "losses20": 0
+          },
+          {
+            "team": "Saint Louis Billikens",
+            "games": 34,
+            "avgMargin": 14.88,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 6,
+            "losses20": 2
+          },
+          {
+            "team": "Duke Blue Devils",
+            "games": 38,
+            "avgMargin": 18,
+            "medianMargin": 15,
+            "wins10": 24,
+            "wins20": 14,
+            "wins30": 9,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 37,
+            "avgMargin": 14.54,
+            "medianMargin": 13,
+            "wins10": 21,
+            "wins20": 13,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Florida Gators",
+            "games": 35,
+            "avgMargin": 15.6,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 37,
+            "avgMargin": 14.46,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "High Point Panthers",
+            "games": 33,
+            "avgMargin": 13.61,
+            "medianMargin": 12,
+            "wins10": 21,
+            "wins20": 12,
+            "wins30": 3,
+            "losses20": 0
+          },
+          {
+            "team": "Virginia Cavaliers",
+            "games": 36,
+            "avgMargin": 11.61,
+            "medianMargin": 9,
+            "wins10": 17,
+            "wins20": 11,
+            "wins30": 3,
+            "losses20": 1
+          },
+          {
+            "team": "St. John's Red Storm",
+            "games": 37,
+            "avgMargin": 11.27,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 11,
+            "wins30": 4,
+            "losses20": 1
+          },
+          {
+            "team": "Purdue Boilermakers",
+            "games": 39,
+            "avgMargin": 11.1,
+            "medianMargin": 8,
+            "wins10": 18,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 1
+          },
+          {
+            "team": "Utah State Aggies",
+            "games": 35,
+            "avgMargin": 10.17,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 11,
+            "wins30": 4,
+            "losses20": 1
+          },
+          {
+            "team": "Arkansas Razorbacks",
+            "games": 37,
+            "avgMargin": 9.16,
+            "medianMargin": 7,
+            "wins10": 16,
+            "wins20": 11,
+            "wins30": 4,
+            "losses20": 3
+          }
+        ],
+        "most30PointWins": [
+          {
+            "team": "Michigan Wolverines",
+            "games": 40,
+            "avgMargin": 17.82,
+            "medianMargin": 14,
+            "wins10": 29,
+            "wins20": 16,
+            "wins30": 11,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 37,
+            "avgMargin": 16.35,
+            "medianMargin": 18,
+            "wins10": 25,
+            "wins20": 17,
+            "wins30": 11,
+            "losses20": 1
+          },
+          {
+            "team": "Gonzaga Bulldogs",
+            "games": 35,
+            "avgMargin": 18.11,
+            "medianMargin": 12,
+            "wins10": 22,
+            "wins20": 16,
+            "wins30": 9,
+            "losses20": 1
+          },
+          {
+            "team": "Duke Blue Devils",
+            "games": 38,
+            "avgMargin": 18,
+            "medianMargin": 15,
+            "wins10": 24,
+            "wins20": 14,
+            "wins30": 9,
+            "losses20": 0
+          },
+          {
+            "team": "Arizona Wildcats",
+            "games": 39,
+            "avgMargin": 16.77,
+            "medianMargin": 16,
+            "wins10": 25,
+            "wins20": 18,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Florida Gators",
+            "games": 35,
+            "avgMargin": 15.6,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 37,
+            "avgMargin": 14.54,
+            "medianMargin": 13,
+            "wins10": 21,
+            "wins20": 13,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 37,
+            "avgMargin": 14.46,
+            "medianMargin": 10,
+            "wins10": 20,
+            "wins20": 12,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Louisville Cardinals",
+            "games": 35,
+            "avgMargin": 11.74,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 2
+          },
+          {
+            "team": "Georgia Bulldogs",
+            "games": 33,
+            "avgMargin": 9.58,
+            "medianMargin": 6,
+            "wins10": 15,
+            "wins20": 8,
+            "wins30": 7,
+            "losses20": 3
+          },
+          {
+            "team": "Texas A&M Aggies",
+            "games": 34,
+            "avgMargin": 7.15,
+            "medianMargin": 4,
+            "wins10": 13,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 3
+          },
+          {
+            "team": "Saint Louis Billikens",
+            "games": 34,
+            "avgMargin": 14.88,
+            "medianMargin": 14,
+            "wins10": 22,
+            "wins20": 15,
+            "wins30": 6,
+            "losses20": 2
+          },
+          {
+            "team": "Purdue Boilermakers",
+            "games": 39,
+            "avgMargin": 11.1,
+            "medianMargin": 8,
+            "wins10": 18,
+            "wins20": 11,
+            "wins30": 6,
+            "losses20": 1
+          },
+          {
+            "team": "Vanderbilt Commodores",
+            "games": 36,
+            "avgMargin": 10.75,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 9,
+            "wins30": 6,
+            "losses20": 1
+          },
+          {
+            "team": "Nebraska Cornhuskers",
+            "games": 35,
+            "avgMargin": 10.83,
+            "medianMargin": 10,
+            "wins10": 18,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 1
+          }
+        ]
+      },
+      "walkForwardPerformance": {
+        "ratingMeanAbsoluteError": 9.423,
+        "baselineMeanAbsoluteError": 9.48,
+        "ratingRootMeanSquaredError": 11.865,
+        "baselineRootMeanSquaredError": 12.131,
+        "ratingWinnerAccuracy": 69.61,
+        "baselineWinnerAccuracy": 69.29
+      },
+      "modelMethodology": {
+        "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
+        "minimumPriorEfficiencyGamesPerTeam": 4,
+        "homeCourtPoints": 3,
+        "neutralSiteHomeCourtPoints": 0,
+        "ratingPrediction": "Pregame adjusted-net-efficiency difference multiplied by prior-season-to-date average possessions, plus home-court adjustment.",
+        "baseline": "Pregame average scoring-margin difference, shrunk by games played, plus the same home-court adjustment.",
+        "note": "Descriptive retrospective validation, not a guarantee of future accuracy."
+      }
+    },
+    {
+      "seasonEndingYear": 2027,
+      "coverage": {
+        "divisionITeams": 365,
+        "completedD1Games": 2384,
+        "teamsWithResults": 365,
+        "walkForward": {
+          "eligibleTeamGameRows": 4768,
+          "uniqueEvents": 2384,
+          "matchedGames": 2384,
+          "evaluatedGames": 1572,
+          "skipped": {
+            "insufficientHistory": 811,
+            "missingRatings": 0,
+            "unmatchedEvents": 0
+          }
+        }
+      },
+      "seasonDominance": {
+        "averageTeamMargin": -0.416,
+        "medianTeamAvgMargin": -0.62,
+        "top15": [
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 13,
+            "avgMargin": 33,
+            "medianMargin": 23,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Vanderbilt Commodores",
+            "games": 14,
+            "avgMargin": 29.29,
+            "medianMargin": 27,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Longhorns",
+            "games": 14,
+            "avgMargin": 26.36,
+            "medianMargin": 31,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Miami Hurricanes",
+            "games": 15,
+            "avgMargin": 25.67,
+            "medianMargin": 28,
+            "wins10": 11,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Utah State Aggies",
+            "games": 14,
+            "avgMargin": 24.79,
+            "medianMargin": 32,
+            "wins10": 11,
+            "wins20": 9,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Ole Miss Rebels",
+            "games": 14,
+            "avgMargin": 24.5,
+            "medianMargin": 29,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "UCLA Bruins",
+            "games": 14,
+            "avgMargin": 24.5,
+            "medianMargin": 15,
+            "wins10": 9,
+            "wins20": 6,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Nebraska Cornhuskers",
+            "games": 14,
+            "avgMargin": 24.36,
+            "medianMargin": 29,
+            "wins10": 9,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Texas A&M Aggies",
+            "games": 14,
+            "avgMargin": 24,
+            "medianMargin": 22,
+            "wins10": 9,
+            "wins20": 7,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Murray State Racers",
+            "games": 15,
+            "avgMargin": 21.93,
+            "medianMargin": 22,
+            "wins10": 13,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 14,
+            "avgMargin": 21.79,
+            "medianMargin": 23,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 4,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 14,
+            "avgMargin": 21.57,
+            "medianMargin": 22,
+            "wins10": 11,
+            "wins20": 7,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "LSU Tigers",
+            "games": 14,
+            "avgMargin": 21.29,
+            "medianMargin": 23,
+            "wins10": 10,
+            "wins20": 7,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Indiana Hoosiers",
+            "games": 14,
+            "avgMargin": 20.86,
+            "medianMargin": 23,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Baylor Bears",
+            "games": 12,
+            "avgMargin": 20.17,
+            "medianMargin": 22,
+            "wins10": 7,
+            "wins20": 6,
+            "wins30": 3,
+            "losses20": 0
+          }
+        ],
+        "most20PointWins": [
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 13,
+            "avgMargin": 33,
+            "medianMargin": 23,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Vanderbilt Commodores",
+            "games": 14,
+            "avgMargin": 29.29,
+            "medianMargin": 27,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Miami Hurricanes",
+            "games": 15,
+            "avgMargin": 25.67,
+            "medianMargin": 28,
+            "wins10": 11,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Ole Miss Rebels",
+            "games": 14,
+            "avgMargin": 24.5,
+            "medianMargin": 29,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Utah State Aggies",
+            "games": 14,
+            "avgMargin": 24.79,
+            "medianMargin": 32,
+            "wins10": 11,
+            "wins20": 9,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Nebraska Cornhuskers",
+            "games": 14,
+            "avgMargin": 24.36,
+            "medianMargin": 29,
+            "wins10": 9,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Murray State Racers",
+            "games": 15,
+            "avgMargin": 21.93,
+            "medianMargin": 22,
+            "wins10": 13,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Auburn Tigers",
+            "games": 14,
+            "avgMargin": 20,
+            "medianMargin": 25,
+            "wins10": 10,
+            "wins20": 9,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Longhorns",
+            "games": 14,
+            "avgMargin": 26.36,
+            "medianMargin": 31,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Iowa State Cyclones",
+            "games": 14,
+            "avgMargin": 21.79,
+            "medianMargin": 23,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 4,
+            "losses20": 0
+          },
+          {
+            "team": "Indiana Hoosiers",
+            "games": 14,
+            "avgMargin": 20.86,
+            "medianMargin": 23,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Kansas Jayhawks",
+            "games": 14,
+            "avgMargin": 19.14,
+            "medianMargin": 23,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Oklahoma State Cowboys",
+            "games": 14,
+            "avgMargin": 19.07,
+            "medianMargin": 25,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Texas State Bobcats",
+            "games": 15,
+            "avgMargin": 15.4,
+            "medianMargin": 20,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 2,
+            "losses20": 1
+          },
+          {
+            "team": "Texas A&M Aggies",
+            "games": 14,
+            "avgMargin": 24,
+            "medianMargin": 22,
+            "wins10": 9,
+            "wins20": 7,
+            "wins30": 6,
+            "losses20": 0
+          }
+        ],
+        "most30PointWins": [
+          {
+            "team": "Utah State Aggies",
+            "games": 14,
+            "avgMargin": 24.79,
+            "medianMargin": 32,
+            "wins10": 11,
+            "wins20": 9,
+            "wins30": 8,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Longhorns",
+            "games": 14,
+            "avgMargin": 26.36,
+            "medianMargin": 31,
+            "wins10": 10,
+            "wins20": 8,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Miami Hurricanes",
+            "games": 15,
+            "avgMargin": 25.67,
+            "medianMargin": 28,
+            "wins10": 11,
+            "wins20": 10,
+            "wins30": 7,
+            "losses20": 0
+          },
+          {
+            "team": "Illinois Fighting Illini",
+            "games": 13,
+            "avgMargin": 33,
+            "medianMargin": 23,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Vanderbilt Commodores",
+            "games": 14,
+            "avgMargin": 29.29,
+            "medianMargin": 27,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Ole Miss Rebels",
+            "games": 14,
+            "avgMargin": 24.5,
+            "medianMargin": 29,
+            "wins10": 12,
+            "wins20": 10,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "UCLA Bruins",
+            "games": 14,
+            "avgMargin": 24.5,
+            "medianMargin": 15,
+            "wins10": 9,
+            "wins20": 6,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas A&M Aggies",
+            "games": 14,
+            "avgMargin": 24,
+            "medianMargin": 22,
+            "wins10": 9,
+            "wins20": 7,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Houston Cougars",
+            "games": 14,
+            "avgMargin": 21.57,
+            "medianMargin": 22,
+            "wins10": 11,
+            "wins20": 7,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Auburn Tigers",
+            "games": 14,
+            "avgMargin": 20,
+            "medianMargin": 25,
+            "wins10": 10,
+            "wins20": 9,
+            "wins30": 6,
+            "losses20": 0
+          },
+          {
+            "team": "Texas Tech Red Raiders",
+            "games": 13,
+            "avgMargin": 19.15,
+            "medianMargin": 18,
+            "wins10": 7,
+            "wins20": 6,
+            "wins30": 6,
+            "losses20": 1
+          },
+          {
+            "team": "Nebraska Cornhuskers",
+            "games": 14,
+            "avgMargin": 24.36,
+            "medianMargin": 29,
+            "wins10": 9,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Murray State Racers",
+            "games": 15,
+            "avgMargin": 21.93,
+            "medianMargin": 22,
+            "wins10": 13,
+            "wins20": 9,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "LSU Tigers",
+            "games": 14,
+            "avgMargin": 21.29,
+            "medianMargin": 23,
+            "wins10": 10,
+            "wins20": 7,
+            "wins30": 5,
+            "losses20": 0
+          },
+          {
+            "team": "Indiana Hoosiers",
+            "games": 14,
+            "avgMargin": 20.86,
+            "medianMargin": 23,
+            "wins10": 11,
+            "wins20": 8,
+            "wins30": 5,
+            "losses20": 0
+          }
+        ]
+      },
+      "walkForwardPerformance": {
+        "ratingMeanAbsoluteError": 10.524,
+        "baselineMeanAbsoluteError": 10.979,
+        "ratingRootMeanSquaredError": 13.134,
+        "baselineRootMeanSquaredError": 13.917,
+        "ratingWinnerAccuracy": 74.11,
+        "baselineWinnerAccuracy": 72.9
+      },
+      "modelMethodology": {
+        "validation": "Strict chronological walk-forward; each game is predicted using only games dated before its date.",
+        "minimumPriorEfficiencyGamesPerTeam": 4,
+        "homeCourtPoints": 3,
+        "neutralSiteHomeCourtPoints": 0,
+        "ratingPrediction": "Pregame adjusted-net-efficiency difference multiplied by prior-season-to-date average possessions, plus home-court adjustment.",
+        "baseline": "Pregame average scoring-margin difference, shrunk by games played, plus the same home-court adjustment.",
+        "note": "Descriptive retrospective validation, not a guarantee of future accuracy."
+      }
+    }
+  ],
+  "notes": [
+    "All margins retain their full value; no blowout cap is applied.",
+    "Season dominance tables are descriptive. Prediction performance comes from chronological walk-forward backtests.",
+    "Compare seasons only after checking game coverage and box-score completeness."
+  ]
+}
